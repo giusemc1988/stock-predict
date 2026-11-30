@@ -1,14 +1,25 @@
 #!/usr/bin/env node
-// Atlas trade ledger: where do the closed practice trades win or lose? Pure script, no AI, no network.
-// usage: node scripts/ledger.mjs <practice.json> [outDir]   (file = KV backup with .state, or a bare practice state)
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+// Atlas trade ledger: where do the closed practice trades win or lose, and do they beat SPY? Script, no AI.
+// usage: node scripts/ledger.mjs <practice.json> [outDir] [--no-net]   (file = KV backup with .state, or a bare practice state)
+// Network: one Yahoo request for SPY 15-minute bars (60 days), kept in <outDir>/spy-15m.json so older trades stay
+// covered; if Yahoo fails, the saved bars and the backup's own spy_bars_SPY are used. --no-net skips the request.
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { mergeBars, spyCompare, spyMarkdown, yahooBars } from './ledgerSpy.mjs'
 
-const [, , file, outDir = 'ledger'] = process.argv
+const args = process.argv.slice(2)
+const noNet = args.includes('--no-net')
+const [file, outDir = 'ledger'] = args.filter((a) => a !== '--no-net')
 if (!file) {
   console.error('usage: node scripts/ledger.mjs <practice.json> [outDir]')
   process.exit(1)
 }
 let raw = JSON.parse(readFileSync(file, 'utf8'))
+let backupSpy = []
+try {
+  backupSpy = typeof raw.spy_bars_SPY === 'string' ? JSON.parse(raw.spy_bars_SPY) : (raw.spy_bars_SPY ?? [])
+} catch {
+  backupSpy = []
+}
 if (raw.state) raw = typeof raw.state === 'string' ? JSON.parse(raw.state) : raw.state
 const trades = Array.isArray(raw.trades) ? raw.trades : []
 
@@ -77,6 +88,28 @@ for (const [name, f] of Object.entries(dims)) {
   out.dims[name] = [...g].map(([k, l]) => ({ key: k, ...agg(l) })).sort((a, b) => a.net - b.net)
 }
 
+// SPY bars: saved history + the backup's cached bars + a fresh Yahoo pull (newest wins)
+const spyFile = `${outDir}/spy-15m.json`
+let saved = []
+try {
+  if (existsSync(spyFile)) saved = JSON.parse(readFileSync(spyFile, 'utf8'))
+} catch {
+  saved = []
+}
+let fresh = []
+if (!noNet) {
+  try {
+    const res = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=15m&range=60d', { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(15000) })
+    if (res.ok) fresh = yahooBars(await res.json())
+    else console.error(`SPY bars: Yahoo ${res.status}, using saved bars`)
+  } catch (e) {
+    console.error(`SPY bars: ${e instanceof Error ? e.message : e}, using saved bars`)
+  }
+}
+const spyBars = mergeBars(saved, backupSpy, fresh)
+out.spy = spyCompare(trades, spyBars)
+out.spyLast50 = spyCompare(trades.slice(-50), spyBars)
+
 // Go-live gate (paper -> real money is never allowed unless ALL pass). Bootstrap = 2000 seeded resamples of the trades.
 function pfOf(l) { let a = 0; let b = 0; for (const t of l) { const p = num(t.pnl) ?? 0; p > 0 ? (a += p) : (b -= p) } return b ? a / b : a ? 99 : 0 }
 let seed = 12345
@@ -96,11 +129,13 @@ out.gate = [
   { test: 'profit factor lower bound (5% bootstrap) above 1', value: pfLow, ok: pfLow > 1 },
   { test: 'at least 90 days of history', value: Math.round(days), ok: days >= 90 },
   { test: 'max drawdown under $3,000', value: +maxDd.toFixed(0), ok: maxDd < 3000 },
+  { test: 'beats SPY in the same minutes after costs (avg excess above 0, t at least 2)', value: `${out.spy.avgExcessPct}% t ${out.spy.tStat}`, ok: out.spy.covered >= 200 && out.spy.avgExcessPct > 0 && out.spy.tStat >= 2 },
 ]
 out.gatePass = out.gate.every((g) => g.ok)
 
 const row = (r) => `| ${r.key} | ${r.n} | ${r.wr}% | ${r.pf} | ${r.net} | ${r.cost} |`
 let md = `# Atlas ledger (auto, no AI)\n\nAs of ${out.asOf}. All: ${out.all.n} trades, WR ${out.all.wr}%, PF ${out.all.pf}, net $${out.all.net}, costs $${out.all.cost}. Last 50: WR ${out.last50.wr}%, PF ${out.last50.pf}, net $${out.last50.net}.\n\nBuckets under 30 trades are noise. Sorted worst net first.\n`
+md += spyMarkdown(out.spy, out.spyLast50)
 md += `\n## Go-live gate: ${out.gatePass ? 'PASS' : 'NOT READY'} (real money stays off unless every line is ok; trades counted are all-time, so re-baseline when rules change)\n${out.gate.map((g) => `- ${g.ok ? 'OK ' : 'NO '} ${g.test}: ${g.value}`).join('\n')}\n`
 for (const [name, rows] of Object.entries(out.dims)) {
   md += `\n## ${name}\n| bucket | n | WR | PF | net $ | costs $ |\n|---|---|---|---|---|---|\n${rows.map(row).join('\n')}\n`
@@ -108,4 +143,5 @@ for (const [name, rows] of Object.entries(out.dims)) {
 mkdirSync(outDir, { recursive: true })
 writeFileSync(`${outDir}/ledger.json`, JSON.stringify(out, null, 1))
 writeFileSync(`${outDir}/LEDGER.md`, md)
+if (spyBars.length) writeFileSync(spyFile, JSON.stringify(spyBars))
 console.log(md.split('\n').slice(0, 3).join('\n'))

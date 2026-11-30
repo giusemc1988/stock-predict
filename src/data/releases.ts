@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.47'
+export const APP_VERSION = '2.0.48'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.48',
+    date: '2026-11-30',
+    changes: ['Atlas: the daily ledger now compares every trade with SPY over exactly the same minutes, after Atlas’s costs, and shows the whole account against SPY buy-and-hold. A new go-live line needs Atlas to beat SPY (average excess above 0, t at least 2). Also fixed: the server scan never read any news (a page-only web address failed there), so the catalyst tag had recorded nothing; the cron now reads Alpaca news directly with the saved paper data key. Record only, trading rules unchanged.'],
+    changesVi: ['Atlas: sổ cái hằng ngày giờ so từng lệnh với SPY trong đúng những phút lệnh đang mở, sau phí của Atlas, và so cả tài khoản với mua-và-giữ SPY. Cổng go-live có thêm một dòng: Atlas phải thắng SPY (trung bình vượt trên 0, t từ 2 trở lên). Sửa thêm: bộ quét trên server chưa bao giờ đọc được tin (địa chỉ chỉ chạy trên trang web), nên nhãn catalyst chưa ghi được gì; giờ cron đọc tin Alpaca trực tiếp bằng key paper đã lưu. Chỉ ghi, luật giao dịch không đổi.'],
+  },
   {
     version: '2.0.47',
     date: '2026-11-21',
