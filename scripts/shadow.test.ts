@@ -5,6 +5,7 @@ import { classifyCatalyst } from '../src/lib/newsSentiment'
 import { scanCycle } from '../src/lib/practiceScan'
 import { DEFAULT_AI_RULES } from '../src/lib/aiRules'
 import { emptyPractice } from '../src/lib/practice'
+import { fetchAlpacaNewsDirect } from '../src/lib/newsProvider'
 
 // rule 1 (#271): volume below 1.5x normal is skipped in shadow; unknown volume is not
 assert.equal(shadowTag({ kind: 'day', source: 'gainer', volVsAvg: 0.4 }).pass, false)
@@ -105,5 +106,30 @@ assert.ok(opened > 0, 'synthetic scan should open a position')
 assert.equal(tagged, opened, 'every position a scan opens carries a shadow tag')
 
 assert.equal(against, opened, 'a Kronos forecast of -3% marks the buy as objected')
+
+// v2.0.48: the cron passes its own news fetch (the relative /api/news call fails on the server), so catalyst tags record
+let newsOpened = 0, newsTagged = 0, newsCount = { checked: 0, found: 0 }
+const hl = [{ id: '1', headline: 'TEST Q3 earnings beat, raises guidance', created_at: new Date(now - 3 * 3600_000).toISOString(), url: '' }]
+for (let seed = 1; seed < 40 && !newsOpened; seed++) {
+  let x = seed * 7919, p = 100
+  const rnd = () => ((x = (x * 48271) % 2147483647) / 2147483647)
+  const bars = Array.from({ length: 200 }, (_, i) => { const o = p; p = p * (1 + (rnd() - 0.47) * 0.01); return { time: Math.floor(now / 1000) - (199 - i) * 900, open: o, high: Math.max(o, p) * 1.002, low: Math.min(o, p) * 0.998, close: p, volume: 1e6 * (0.5 + rnd() * 2) } })
+  const r = await scanCycle({ markets: [{ symbol: 'TEST', asset: 'stock', source: 'gainer' } as never], fetchBars: async () => bars, fetchNews: async () => hl, rules: { ...DEFAULT_AI_RULES, dataGuardOn: false, practiceMinStop2: false, practiceVolFloor15: false }, journal: [], killSwitch: false, maxTradesPerDay: 50, lastBars: {}, now, dayEnd: now + 3 * 3600_000, sourceFor: () => 'Yahoo Finance', skills: [] } as never)
+  newsCount = r.news ?? newsCount
+  const s = r.apply(emptyPractice())
+  newsOpened += s.open.length; newsTagged += s.open.filter((q) => q.info.shadow?.catalyst?.hard && q.info.shadow.catalyst.kind === 'earnings').length
+}
+assert.ok(newsOpened > 0, 'synthetic scan with news should open a position')
+assert.equal(newsTagged, newsOpened, 'the injected news fetch reaches the catalyst tag')
+assert.deepEqual(newsCount, { checked: 1, found: 1 })
+
+// direct Alpaca call: key in headers only, empty on error or with no key
+let seenUrl = '', seenKey = ''
+const fakeFetch = (async (u: string, init: { headers: Record<string, string> }) => { seenUrl = u; seenKey = init.headers['APCA-API-KEY-ID']; return new Response(JSON.stringify({ news: [...hl, ...hl, ...hl, ...hl, ...hl, ...hl] })) }) as unknown as typeof fetch
+assert.equal((await fetchAlpacaNewsDirect('TEST', { keyId: 'PKX', secret: 's' }, fakeFetch)).length, 5)
+assert.ok(seenUrl.includes('symbols=TEST') && !seenUrl.includes('PKX'))
+assert.equal(seenKey, 'PKX')
+assert.deepEqual(await fetchAlpacaNewsDirect('TEST', { keyId: '', secret: '' }, fakeFetch), [])
+assert.deepEqual(await fetchAlpacaNewsDirect('TEST', { keyId: 'PKX', secret: 's' }, (async () => new Response('no', { status: 403 })) as unknown as typeof fetch), [])
 
 console.log('shadow ok')

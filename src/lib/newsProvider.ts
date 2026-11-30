@@ -45,3 +45,26 @@ export async function fetchAlpacaNews(symbol: string): Promise<NewsItem[]> {
     return [];
   }
 }
+
+export interface AlpacaNewsKeys {
+  keyId: string
+  secret: string
+}
+
+/**
+ * Server-side news (v2.0.48): the Worker cron has no page origin, so the relative `/api/news/...` call above always
+ * failed there and every server scan saw no news (catalyst tags never recorded). The cron calls Alpaca directly with
+ * the hub's paper data key instead. Same result shape; the key never goes into a message or log.
+ */
+export async function fetchAlpacaNewsDirect(symbol: string, keys: AlpacaNewsKeys, f: typeof fetch = fetch): Promise<NewsItem[]> {
+  if (!symbol || !keys.keyId || !keys.secret) return []
+  try {
+    const url = `https://data.alpaca.markets/v1beta1/news?symbols=${encodeURIComponent(symbol)}&limit=10&sort=desc`
+    const res = await f(url, { headers: { 'APCA-API-KEY-ID': keys.keyId, 'APCA-API-SECRET-KEY': keys.secret }, signal: AbortSignal.timeout(5000) })
+    if (!res.ok) return []
+    const data = (await res.json()) as { news?: NewsItem[] }
+    return Array.isArray(data.news) ? data.news.slice(0, 5) : []
+  } catch {
+    return []
+  }
+}

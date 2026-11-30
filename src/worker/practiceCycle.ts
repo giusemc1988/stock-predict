@@ -17,6 +17,7 @@ import { leadsReport, parseLeads } from '../lib/shadowLeads'
 import type { JournalEntry } from '../lib/journal'
 import { dayKey, emptyPractice, kindOf, nextBaseline, parsePractice, PENNY_MIN_PRICE, PENNY_PRICE, sessionEnd, type PracticeState } from '../lib/practice'
 import { parseLiveScan, parseScannerFile, SCANNER_URL, TV_SCAN_BODY, TV_SCAN_URL } from '../lib/scannerList'
+import { fetchAlpacaNewsDirect, type AlpacaNewsKeys } from '../lib/newsProvider'
 import { cryptoMovers, scanCycle, scanMarkets, withOpenMarkets, type Mover, type ScanMarket } from '../lib/practiceScan'
 
 /** Buy-and-hold yardstick for the scoreboard. */
@@ -129,6 +130,21 @@ export interface WorkerEnv {
   ASSETS?: { fetch: (r: Request) => Promise<Response> }
   /** Hub settings; the shadow L4 lead reads the Alpaca paper data key (`brainkey:alpaca_paper`) from it. */
   SETTINGS?: { get(key: string): Promise<string | null> }
+  /** Worker secrets used by /api/news; the cron falls back to them when the hub has no saved paper key. */
+  ALPACA_API_KEY_ID?: string
+  ALPACA_API_SECRET_KEY?: string
+}
+
+/** Alpaca data key for server-side news: the hub's saved paper key first (same one the L4 shadow uses), then Worker secrets. */
+export async function newsKeys(env: WorkerEnv): Promise<AlpacaNewsKeys | null> {
+  try {
+    const raw = await env.SETTINGS?.get('brainkey:alpaca_paper')
+    const k = raw ? (JSON.parse(raw) as Partial<AlpacaNewsKeys>) : null
+    if (k?.keyId && k.secret) return { keyId: k.keyId, secret: k.secret }
+  } catch {
+    /* fall through to Worker secrets */
+  }
+  return env.ALPACA_API_KEY_ID && env.ALPACA_API_SECRET_KEY ? { keyId: env.ALPACA_API_KEY_ID, secret: env.ALPACA_API_SECRET_KEY } : null
 }
 
 async function getCachedBars(env: WorkerEnv, key: string): Promise<Candle[] | null> {
@@ -317,9 +333,11 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
   // Kelly sizing (src/lib/kelly.ts): half size while the last 100 trades show no edge
   const kellyMult = kellyMultiplier(prev.trades)
 
+  const nk = await newsKeys(env)
   const r = await scanCycle({
     markets: withOpenMarkets(markets, prev),
     fetchBars: (m) => yahoo15m(m.symbol),
+    fetchNews: async (sym) => (nk ? fetchAlpacaNewsDirect(sym, nk) : []),
     rules,
     journal,
     killSwitch: false,
@@ -409,7 +427,7 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
   const learningStatus = pauseLearning ? `PAUSED (WR ${(wr! * 100).toFixed(0)}% < 40%)` : wr != null ? `active (WR ${(wr * 100).toFixed(0)}%)` : 'n/a'
   const brakeStatus = brakeMult === 1 ? 'normal' : brakeMult === 0.5 ? 'HALF (-3%)' : brakeMult === 0.25 ? 'QUARTER (-6%)' : 'STOPPED (-15%)'
   const kellyStatus = kellyMult < 1 ? `size x${kellyMult.toFixed(2)} (Kelly)` : 'Kelly n/a'
-  const msg = `scanned ${r.candidates.length} markets (${r.failed.length} failed); best: ${top.join(', ') || 'none'}; open ${next.open.length}, closed ${next.trades.length}, realized ${next.realized.toFixed(2)}; learning ${learningStatus}; brakes ${brakeStatus}; sizing ${kellyStatus}`
+  const msg = `scanned ${r.candidates.length} markets (${r.failed.length} failed); best: ${top.join(', ') || 'none'}; open ${next.open.length}, closed ${next.trades.length}, realized ${next.realized.toFixed(2)}; learning ${learningStatus}; brakes ${brakeStatus}; sizing ${kellyStatus}; news ${nk ? `${r.news?.found ?? 0}/${r.news?.checked ?? 0}` : 'no key'}`
   const tg = telegramErrors.length ? `; Telegram failed ${telegramErrors.length}x (${[...new Set(telegramErrors)].join(', ')})` : ''
   return { state: next, message: msg + tg, alerts }
 }

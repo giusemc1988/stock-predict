@@ -15,7 +15,7 @@ import { atrPercent, qualityBlock } from './practiceQuality'
 import { runStrategy } from './strategy'
 import { shadowTag } from './shadowFilters'
 import { baseSymbol } from './kronosView'
-import { fetchAlpacaNews } from './newsProvider'
+import { fetchAlpacaNews, type NewsItem } from './newsProvider'
 import { analyzeSentiment, classifyCatalyst, type CatalystTag } from './newsSentiment'
 
 export const PICK_TF = '15m' as const
@@ -49,6 +49,8 @@ export interface ScanInput {
   dayEnd?: number
   /** Feed name for a market's bars, e.g. "Binance" or "Yahoo Finance"; labels the data real-time, delayed or mock. */
   sourceFor: (m: ScanMarket) => string
+  /** News for a stock; defaults to the page's /api/news route. The Worker cron passes a direct Alpaca call (no page origin there). */
+  fetchNews?: (symbol: string) => Promise<NewsItem[]>
   /** Symbols on the nightly Leaders top 100: they get the day's slots first when practiceLeadersFirst is on. */
   leaders?: string[]
   /** Approved skills, recorded on each decision. */
@@ -69,6 +71,8 @@ export interface ScanResult {
   failed: string[]
   prices: Record<string, number>
   lastBars: Record<string, number>
+  /** Stocks whose news was checked this scan, and how many of them returned at least one headline. */
+  news?: { checked: number; found: number }
 }
 
 export const pickRows = (cs: PracticeCandidate[], max = 15): PickRow[] =>
@@ -115,6 +119,8 @@ export async function scanCycle(input: ScanInput): Promise<ScanResult> {
   const latestTimes: Record<string, number> = {}
   const sentiments: Record<string, number | null> = {}
   const catalysts: Record<string, CatalystTag> = {}
+  const getNews = input.fetchNews ?? fetchAlpacaNews
+  const news = { checked: 0, found: 0 }
   for (const m of input.markets) {
     try {
       const all = await input.fetchBars(m)
@@ -133,11 +139,13 @@ export async function scanCycle(input: ScanInput): Promise<ScanResult> {
       let sentiment: number | null = null
       if (m.asset === 'stock') {
         try {
-          const news = await fetchAlpacaNews(m.symbol)
-          if (news.length > 0) {
-            const headlines = news.map(n => n.headline)
+          news.checked++
+          const items = await getNews(m.symbol)
+          if (items.length > 0) {
+            news.found++
+            const headlines = items.map(n => n.headline)
             sentiment = analyzeSentiment(headlines).sentiment
-            if (rules.shadowCatalyst) catalysts[m.symbol] = classifyCatalyst(news, now)
+            if (rules.shadowCatalyst) catalysts[m.symbol] = classifyCatalyst(items, now)
           }
         } catch {
           // news fetch failed, sentiment stays null
@@ -262,5 +270,5 @@ export async function scanCycle(input: ScanInput): Promise<ScanResult> {
     }
     return s
   }
-  return { apply, candidates: ranked, picks: pickRows(ranked), failed, prices, lastBars }
+  return { apply, candidates: ranked, picks: pickRows(ranked), failed, prices, lastBars, news }
 }
