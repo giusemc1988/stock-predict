@@ -1,0 +1,327 @@
+{
+ "source": "tradingview-screener",
+ "generatedAt": 1796096526441,
+ "matched": 141,
+ "rows": [
+  {
+   "symbol": "LIND",
+   "price": 40.56,
+   "marketCap": 2663084169,
+   "rvol": 16.86,
+   "changePct": 24.84,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "TIGO",
+   "price": 81.25,
+   "marketCap": 13612692118,
+   "rvol": 8.15,
+   "changePct": 2.27,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BA/PA",
+   "price": 54.42,
+   "marketCap": 132529334187,
+   "rvol": 7.52,
+   "changePct": 3.07,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "JBS",
+   "price": 12.77,
+   "marketCap": 13687643285,
+   "rvol": 7.05,
+   "changePct": 2.98,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SMMT",
+   "price": 20.41,
+   "marketCap": 8501490519,
+   "rvol": 6.92,
+   "changePct": 92.0,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "TXT",
+   "price": 83.13,
+   "marketCap": 14082219752,
+   "rvol": 6.81,
+   "changePct": 1.22,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PHVS",
+   "price": 34.77,
+   "marketCap": 2461435315,
+   "rvol": 6.08,
+   "changePct": 1.02,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GEO",
+   "price": 31.61,
+   "marketCap": 4184203959,
+   "rvol": 5.61,
+   "changePct": 2.53,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MRNA",
+   "price": 243.8,
+   "marketCap": 98646592632,
+   "rvol": 4.85,
+   "changePct": 6.63,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "SUNB",
+   "price": 79.79,
+   "marketCap": 32695139607,
+   "rvol": 4.22,
+   "changePct": 4.12,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "FN",
+   "price": 326.07,
+   "marketCap": 11646409663,
+   "rvol": 3.95,
+   "changePct": 6.01,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RBRK",
+   "price": 116.73,
+   "marketCap": 24198646184,
+   "rvol": 3.36,
+   "changePct": 3.4,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TRGP",
+   "price": 289.83,
+   "marketCap": 62184187784,
+   "rvol": 3.3,
+   "changePct": 3.31,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "FFIV",
+   "price": 328.64,
+   "marketCap": 18711475295,
+   "rvol": 3.23,
+   "changePct": 1.79,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ORCL/PD",
+   "price": 37.06,
+   "marketCap": 333167177357,
+   "rvol": 3.14,
+   "changePct": 3.75,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GOOGN",
+   "price": 42.84,
+   "marketCap": 3346907996277,
+   "rvol": 3.06,
+   "changePct": 4.95,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AER",
+   "price": 173.38,
+   "marketCap": 26775084880,
+   "rvol": 3.01,
+   "changePct": 1.27,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AIP",
+   "price": 19.17,
+   "marketCap": 953421147,
+   "rvol": 2.84,
+   "changePct": 6.92,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "SNOW",
+   "price": 291.21,
+   "marketCap": 102738887622,
+   "rvol": 2.76,
+   "changePct": 5.4,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TRLV",
+   "price": 9.18,
+   "marketCap": 1770032052,
+   "rvol": 2.66,
+   "changePct": 2.46,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "OSW",
+   "price": 32.02,
+   "marketCap": 3205359070,
+   "rvol": 2.65,
+   "changePct": 2.14,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ECG",
+   "price": 83.06,
+   "marketCap": 4241389175,
+   "rvol": 2.59,
+   "changePct": 2.76,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GOOGM",
+   "price": 42.9,
+   "marketCap": 3346907996277,
+   "rvol": 2.55,
+   "changePct": 5.12,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "FOX",
+   "price": 59.58,
+   "marketCap": 36104265401,
+   "rvol": 2.53,
+   "changePct": 1.21,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "WST",
+   "price": 370.77,
+   "marketCap": 25828225214,
+   "rvol": 2.52,
+   "changePct": 1.26,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "M",
+   "price": 24.71,
+   "marketCap": 6453674689,
+   "rvol": 2.44,
+   "changePct": 1.19,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RGNX",
+   "price": 8.08,
+   "marketCap": 534270628,
+   "rvol": 2.42,
+   "changePct": 1.13,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "IEX",
+   "price": 231.66,
+   "marketCap": 17016076568,
+   "rvol": 2.42,
+   "changePct": 1.86,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RAPP",
+   "price": 26.67,
+   "marketCap": 1580987731,
+   "rvol": 2.37,
+   "changePct": 3.81,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AXTA",
+   "price": 37.33,
+   "marketCap": 7990303365,
+   "rvol": 2.34,
+   "changePct": 1.72,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "WDC",
+   "price": 321.63,
+   "marketCap": 120393588163,
+   "rvol": 2.28,
+   "changePct": 10.11,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CCI",
+   "price": 85.07,
+   "marketCap": 36195684471,
+   "rvol": 2.27,
+   "changePct": 1.03,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SHAZ",
+   "price": 21.62,
+   "marketCap": 831901497,
+   "rvol": 2.26,
+   "changePct": 25.12,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "LNG",
+   "price": 311.16,
+   "marketCap": 63540088298,
+   "rvol": 2.24,
+   "changePct": 2.01,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AME",
+   "price": 236.09,
+   "marketCap": 54139686440,
+   "rvol": 2.22,
+   "changePct": 2.49,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "FDXF",
+   "price": 125.71,
+   "marketCap": 18796318898,
+   "rvol": 2.22,
+   "changePct": 3.83,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "JBL",
+   "price": 245.94,
+   "marketCap": 25325542047,
+   "rvol": 2.21,
+   "changePct": 4.25,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RGEN",
+   "price": 173.23,
+   "marketCap": 11073509086,
+   "rvol": 2.21,
+   "changePct": 2.62,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BIP",
+   "price": 48.5,
+   "marketCap": 38289782903,
+   "rvol": 2.21,
+   "changePct": 5.71,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "REPL",
+   "price": 24.32,
+   "marketCap": 2305545884,
+   "rvol": 2.17,
+   "changePct": 8.14,
+   "exchange": "NASDAQ"
+  }
+ ]
+}
