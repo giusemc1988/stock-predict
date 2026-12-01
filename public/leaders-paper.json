@@ -1,33 +1,25 @@
 {
- "generated": "2026-11-28T03:30:44.022Z",
- "asOf": "2026-11-27",
+ "generated": "2026-12-01T10:11:26.103Z",
+ "asOf": "2026-11-30",
  "strategy": "leaders-tight-base",
  "score": {
-  "graded": 2,
+  "graded": 3,
   "wins": 0,
   "winRate": 0,
-  "avgPct": -4.87,
-  "avgR": -1.06,
+  "avgPct": -4.7,
+  "avgR": -1.07,
   "profitFactor": 0,
   "status": "testing",
   "need": 20
  },
  "watching": [
   {
-   "symbol": "XERS",
-   "setupDay": "2026-11-20",
-   "entry": 17.28,
-   "stop": 16.47,
-   "adr": 4.67,
-   "age": 4
-  },
-  {
    "symbol": "APPN",
    "setupDay": "2026-11-23",
    "entry": 57.26,
    "stop": 53.62,
    "adr": 6.35,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "VCEL",
@@ -35,7 +27,7 @@
    "entry": 59.75,
    "stop": 57.32,
    "adr": 4.87,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "LTH",
@@ -43,15 +35,7 @@
    "entry": 48.48,
    "stop": 46.47,
    "adr": 4.16,
-   "age": 3
-  },
-  {
-   "symbol": "AEO",
-   "setupDay": "2026-11-23",
-   "entry": 22.5,
-   "stop": 21.48,
-   "adr": 4.51,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "SYRE",
@@ -59,15 +43,7 @@
    "entry": 107.87,
    "stop": 101.65,
    "adr": 5.77,
-   "age": 2
-  },
-  {
-   "symbol": "ASO",
-   "setupDay": "2026-11-24",
-   "entry": 73.82,
-   "stop": 70.84,
-   "adr": 4.03,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "ADMA",
@@ -75,7 +51,7 @@
    "entry": 14.2,
    "stop": 13.43,
    "adr": 5.42,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "AXGN",
@@ -83,7 +59,7 @@
    "entry": 60.11,
    "stop": 56.95,
    "adr": 5.26,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "AMRX",
@@ -91,15 +67,7 @@
    "entry": 22.56,
    "stop": 21.64,
    "adr": 4.09,
-   "age": 1
-  },
-  {
-   "symbol": "VERX",
-   "setupDay": "2026-11-25",
-   "entry": 19.26,
-   "stop": 18.4,
-   "adr": 4.47,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "GKOS",
@@ -107,7 +75,7 @@
    "entry": 265.17,
    "stop": 252.1,
    "adr": 4.93,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "GDYN",
@@ -115,7 +83,7 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "VIA",
@@ -123,7 +91,7 @@
    "entry": 48.36,
    "stop": 45.11,
    "adr": 6.73,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "AZTA",
@@ -131,7 +99,7 @@
    "entry": 49.64,
    "stop": 46.36,
    "adr": 6.6,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "LFST",
@@ -139,7 +107,7 @@
    "entry": 14.78,
    "stop": 13.95,
    "adr": 5.64,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "WWW",
@@ -147,10 +115,93 @@
    "entry": 26.25,
    "stop": 24.91,
    "adr": 5.1,
+   "age": 1
+  },
+  {
+   "symbol": "XERS",
+   "setupDay": "2026-11-30",
+   "entry": 18.1,
+   "stop": 17.2,
+   "adr": 4.97,
+   "age": 0
+  },
+  {
+   "symbol": "CDNA",
+   "setupDay": "2026-11-30",
+   "entry": 80.62,
+   "stop": 75.79,
+   "adr": 5.99,
+   "age": 0
+  },
+  {
+   "symbol": "KNSA",
+   "setupDay": "2026-11-30",
+   "entry": 105,
+   "stop": 100.51,
+   "adr": 4.28,
+   "age": 0
+  },
+  {
+   "symbol": "MANE",
+   "setupDay": "2026-11-30",
+   "entry": 136.1,
+   "stop": 127.59,
+   "adr": 6.26,
+   "age": 0
+  },
+  {
+   "symbol": "SN",
+   "setupDay": "2026-11-30",
+   "entry": 238.99,
+   "stop": 228.77,
+   "adr": 4.28,
+   "age": 0
+  },
+  {
+   "symbol": "AMPL",
+   "setupDay": "2026-11-30",
+   "entry": 17.9,
+   "stop": 16.89,
+   "adr": 5.62,
+   "age": 0
+  },
+  {
+   "symbol": "ADPT",
+   "setupDay": "2026-11-30",
+   "entry": 30.98,
+   "stop": 29.03,
+   "adr": 6.28,
+   "age": 0
+  },
+  {
+   "symbol": "CRL",
+   "setupDay": "2026-11-30",
+   "entry": 353,
+   "stop": 335.93,
+   "adr": 4.83,
+   "age": 0
+  },
+  {
+   "symbol": "FTDR",
+   "setupDay": "2026-11-30",
+   "entry": 97.36,
+   "stop": 93.04,
+   "adr": 4.44,
    "age": 0
   }
  ],
- "open": [],
+ "open": [
+  {
+   "symbol": "AEO",
+   "entryDay": "2026-11-30",
+   "entry": 22.83,
+   "stop": 21.48,
+   "adr": 4.51,
+   "days": 1,
+   "lastClose": 21.95,
+   "openPct": -3.85
+  }
+ ],
  "closed": [
   {
    "symbol": "LION",
@@ -172,6 +223,17 @@
    "retPct": -4.97,
    "r": -1.06,
    "days": 3,
+   "reason": "stop"
+  },
+  {
+   "symbol": "ASO",
+   "entryDay": "2026-11-30",
+   "exitDay": "2026-11-30",
+   "entry": 73.82,
+   "exit": 70.84,
+   "retPct": -4.34,
+   "r": -1.07,
+   "days": 1,
    "reason": "stop"
   }
  ]
