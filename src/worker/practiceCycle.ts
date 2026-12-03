@@ -107,7 +107,7 @@ async function coingeckoMovers(top = 8): Promise<Mover[]> {
 // why a Telegram send failed this run; shown in cronLast so a missing alert is visible (a failed send never stops the cycle)
 let telegramErrors: string[] = []
 
-async function sendTelegram(text: string, token: string, chatId: string): Promise<void> {
+async function sendTelegram(text: string, token: string, chatId: string): Promise<boolean> {
   try {
     const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: 'POST',
@@ -117,10 +117,13 @@ async function sendTelegram(text: string, token: string, chatId: string): Promis
     if (!res.ok) {
       console.log(`Telegram send failed: ${res.status}`)
       telegramErrors.push(`HTTP ${res.status}`)
+      return false
     }
+    return true
   } catch (e) {
     console.log('Telegram error:', e)
     telegramErrors.push(e instanceof Error ? e.message : 'network error')
+    return false
   }
 }
 
@@ -234,10 +237,12 @@ async function sendDailySummary(env: WorkerEnv, s: PracticeState, now: number, c
   if (now < sessionEnd('stock', now) + SUMMARY_DELAY_MS) return
   const day = dayKey(now)
   if ((await env.PRACTICE.get('telegramSummaryDay').catch(() => null)) === day) return
-  await env.PRACTICE.put('telegramSummaryDay', day)
   const report = buildDailyReport(s, day)
-  // market holiday: nothing traded, nothing to say
-  if (!report.trades && !report.opened) return
+  // market holiday: nothing traded, nothing to say (mark the day so it is not rebuilt every 5 minutes)
+  if (!report.trades && !report.opened) {
+    await env.PRACTICE.put('telegramSummaryDay', day)
+    return
+  }
   const trades = s.trades.filter((t) => dayKey(t.closedAt) === day)
   // the shadow leads finish over several ticks after this one, so these lines are as of their last finished day (read only)
   let shadowLeads: string[] | undefined
@@ -248,7 +253,9 @@ async function sendDailySummary(env: WorkerEnv, s: PracticeState, now: number, c
     } catch {
       /* no shadow lines */
     }
-  await sendTelegram(summaryText({ day, report, trades, equity: PRACTICE_START + s.realized, totalRetPct: (s.realized / PRACTICE_START) * 100, learning, brakes, shadow: shadowReport(s.trades).vi, shadowKronos: shadowReport(s.trades).kronosVi, shadowLeads }), cfg.token, cfg.chatId)
+  // marked only after Telegram accepted it, so a failed send is retried on the next run (before, the day was marked first and a failure lost the summary for good)
+  const sent = await sendTelegram(summaryText({ day, report, trades, equity: PRACTICE_START + s.realized, totalRetPct: (s.realized / PRACTICE_START) * 100, learning, brakes, shadow: shadowReport(s.trades).vi, shadowKronos: shadowReport(s.trades).kronosVi, shadowLeads }), cfg.token, cfg.chatId)
+  if (sent) await env.PRACTICE.put('telegramSummaryDay', day)
 }
 
 export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeState; message: string; alerts?: TradeAlert[] }> {
@@ -333,6 +340,23 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
   // Kelly sizing (src/lib/kelly.ts): half size while the last 100 trades show no edge
   const kellyMult = kellyMultiplier(prev.trades)
 
+  // Daily Telegram summary goes out BEFORE the scan. A cron run may make only 50 subrequests (Workers free plan) and the scan
+  // (Yahoo bars + one Alpaca news call per stock, added in 2.0.48) used all 50 after the close, so the summary's own send
+  // failed silently on 1 and 2 Dec. By now every trade of the day is closed (the run before this one forced the exits),
+  // so the state loaded above is complete.
+  let telegramConfig: { token: string; chatId: string } | null = null
+  try {
+    const stored = await env.PRACTICE.get('telegramConfig')
+    if (stored) telegramConfig = JSON.parse(stored)
+  } catch {
+    /* no telegram config */
+  }
+  if (telegramConfig?.token && telegramConfig?.chatId) {
+    const learning = pauseLearning ? `tạm dừng (WR ${Math.round(wr! * 100)}%)` : wr != null ? `đang chạy (WR ${Math.round(wr * 100)}%)` : 'chưa đủ dữ liệu'
+    const brakes = brakeMult === 1 ? 'bình thường' : brakeMult === 0.5 ? 'giảm 1/2 (-3%)' : brakeMult === 0.25 ? 'giảm 3/4 (-6%)' : 'DỪNG (-15%)'
+    await sendDailySummary(env, prev, now, telegramConfig, learning, brakes)
+  }
+
   const nk = await newsKeys(env)
   const r = await scanCycle({
     markets: withOpenMarkets(markets, prev),
@@ -382,14 +406,7 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
     ruleName: trade.info?.pick?.en ?? undefined,
   }))
 
-  // Send Telegram alerts if configured
-  let telegramConfig: { token: string; chatId: string } | null = null
-  try {
-    const stored = await env.PRACTICE.get('telegramConfig')
-    if (stored) telegramConfig = JSON.parse(stored)
-  } catch {
-    /* no telegram config */
-  }
+  // Send Telegram alerts if configured (telegramConfig is read before the scan, see the daily summary above)
   if (telegramConfig?.token && telegramConfig?.chatId) {
     for (const p of newTrades)
       await sendTelegram(
@@ -416,12 +433,6 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
       // If alerts storage fails, still continue
       console.log('Alert storage failed, continuing anyway')
     }
-  }
-
-  if (telegramConfig?.token && telegramConfig?.chatId) {
-    const learning = pauseLearning ? `tạm dừng (WR ${Math.round(wr! * 100)}%)` : wr != null ? `đang chạy (WR ${Math.round(wr * 100)}%)` : 'chưa đủ dữ liệu'
-    const brakes = brakeMult === 1 ? 'bình thường' : brakeMult === 0.5 ? 'giảm 1/2 (-3%)' : brakeMult === 0.25 ? 'giảm 3/4 (-6%)' : 'DỪNG (-15%)'
-    await sendDailySummary(env, next, now, telegramConfig, learning, brakes)
   }
 
   const learningStatus = pauseLearning ? `PAUSED (WR ${(wr! * 100).toFixed(0)}% < 40%)` : wr != null ? `active (WR ${(wr * 100).toFixed(0)}%)` : 'n/a'

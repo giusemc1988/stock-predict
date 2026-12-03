@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.48'
+export const APP_VERSION = '2.0.49'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.49',
+    date: '2026-12-02',
+    changes: ['Atlas: the daily Telegram summary was missing on 1 and 2 Dec. Since 2.0.48 the news lookups used up the 50 calls a cron run is allowed, so the summary’s own send to Telegram was refused. The summary now goes out first in the run, and it is marked as sent only after Telegram accepts it, so a failed send is retried 5 minutes later.'],
+    changesVi: ['Atlas: tin tổng kết hằng ngày trên Telegram bị mất ngày 1 và 2/12. Từ bản 2.0.48, việc tra tin tức dùng hết 50 lượt gọi mà mỗi lần chạy cron được phép, nên lệnh gửi tổng kết sang Telegram bị từ chối. Giờ tổng kết được gửi ngay đầu lượt chạy, và chỉ đánh dấu đã gửi sau khi Telegram nhận, nên nếu lỗi thì 5 phút sau sẽ gửi lại.'],
+  },
   {
     version: '2.0.48',
     date: '2026-11-30',
