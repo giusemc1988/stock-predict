@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T21:12:02.363Z",
- "seconds": 221,
+ "generated": "2026-12-04T10:50:08.183Z",
+ "seconds": 211,
  "run": 2,
  "periods": {
   "discovery": [
@@ -10952,23 +10952,9 @@
    },
    {
     "day": "2026-12-03",
-    "symbol": "TEAM",
-    "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 142.3300018310547,
-    "sl": null,
-    "hold": 1,
-    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
-    "why": {
-     "en": "A market-wide flush: everything is sold together, good or bad.",
-     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
-    }
-   },
-   {
-    "day": "2026-12-03",
     "symbol": "MET",
     "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 99.48999786376953,
+    "close": 99.4800033569336,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
@@ -11036,23 +11022,9 @@
    },
    {
     "day": "2026-12-03",
-    "symbol": "TEAM",
-    "key": "d200>5&rsi2<2|h1|s0",
-    "close": 142.3300018310547,
-    "sl": null,
-    "hold": 1,
-    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-    "why": {
-     "en": "A market-wide flush: everything is sold together, good or bad.",
-     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
-    }
-   },
-   {
-    "day": "2026-12-03",
     "symbol": "MET",
     "key": "d200>5&rsi2<2|h1|s0",
-    "close": 99.48999786376953,
+    "close": 99.4800033569336,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
