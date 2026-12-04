@@ -2,11 +2,11 @@
 
 Kronos-small forecasts the next daily candles for Atlas's symbols after each US close. It is only logged and graded here; it never touches Atlas or any order (paper or real).
 
-Updated 2026-12-03T21:11Z · 473 forecasts logged · verdict needs 20+ graded per horizon.
+Updated 2026-12-04T10:49Z · 477 forecasts logged · verdict needs 20+ graded per horizon.
 
 | Horizon | Graded | Kronos direction right | Always-up baseline | Kronos avg miss | No-change avg miss | Verdict |
 |---|---|---|---|---|---|---|
-| 1 day | 453 | 47% | 49% | 5.06% | 3.72% | no edge |
+| 1 day | 457 | 47% | 49% | 5.09% | 3.74% | no edge |
 | 5 day | 398 | 48% | 40% | 10.29% | 7.39% | no edge |
 
 ## Latest forecasts
@@ -19,10 +19,10 @@ Updated 2026-12-03T21:11Z · 473 forecasts logged · verdict needs 20+ graded pe
 | TSLA | 2026-12-03 | 424.76 | 420.98 (-0.9%) | 429.20 (+1.0%) |
 | MSFT | 2026-12-03 | 467.11 | 466.92 (-0.0%) | 497.17 (+6.4%) |
 | AMZN | 2026-12-03 | 258.78 | 255.94 (-1.1%) | 252.82 (-2.3%) |
-| BTC-USD | 2026-12-02 | 58,867.99 | 61,266.69 (+4.1%) | 62,969.97 (+7.0%) |
-| ETH-USD | 2026-12-02 | 1,645.02 | 1,712.48 (+4.1%) | 1,803.03 (+9.6%) |
-| SOL-USD | 2026-12-02 | 70.44 | 70.73 (+0.4%) | 75.36 (+7.0%) |
-| BNB-USD | 2026-12-02 | 558.27 | 573.06 (+2.6%) | 593.63 (+6.3%) |
+| BTC-USD | 2026-12-03 | 52,760.89 | 54,008.66 (+2.4%) | 59,227.35 (+12.3%) |
+| ETH-USD | 2026-12-03 | 1,610.95 | 1,585.61 (-1.6%) | 1,694.57 (+5.2%) |
+| SOL-USD | 2026-12-03 | 68.79 | 71.37 (+3.8%) | 73.44 (+6.7%) |
+| BNB-USD | 2026-12-03 | 519.54 | 536.21 (+3.2%) | 564.51 (+8.7%) |
 | HUT | 2026-12-01 | 64.92 | 64.86 (-0.1%) | 67.04 (+3.3%) |
 | ZS | 2026-12-03 | 302.75 | 301.75 (-0.3%) | 197.32 (-34.8%) |
 | COHR | 2026-11-30 | 242.64 | 239.27 (-1.4%) | 274.56 (+13.2%) |
