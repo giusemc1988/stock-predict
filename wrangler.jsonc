@@ -22,6 +22,9 @@
   "triggers": {
     // Cloudflare counts days 1=Sunday..7=Saturday (not like standard cron), so "1-5" meant Sun-Thu and skipped
     // every Friday. Named days avoid the trap. scheduled() in worker.ts re-checks the weekday itself.
-    "crons": ["*/5 13-21 * * MON-FRI"]
+    // The second trigger runs only the shadow job (src/worker/shadowLeads.ts): a cron invocation may make 50 subrequests
+    // (Workers free plan) and the live practice cycle uses them all, so shadow in the same invocation failed every fetch
+    // from 1 Dec. Its own invocation has its own 50. Keep the string equal to SHADOW_CRON in shadowLeads.ts.
+    "crons": ["*/5 13-21 * * MON-FRI", "1-56/5 20-21 * * MON-FRI"]
   }
 }

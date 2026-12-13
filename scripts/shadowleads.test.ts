@@ -10,10 +10,15 @@ import { summaryText } from '../src/lib/telegramText'
 import { L4_NOTIONAL, emptyL4, l4Signals, l4Step, type DayBar } from '../src/lib/shadowLeads'
 import { HIGH_VOL } from '../src/lib/replayUniverse'
 import { addMonths, emptyL1, emptyLeads, etfCompact, l1Rank, l1Step, l2Candidates, l2Shadow, l2Step, l3Step, l3Weights, leadsReport, parseLeads, vixGateOpen, type EtfData, type Px } from '../src/lib/shadowLeads'
-import { BATCHES, FETCH_BUDGET, runAlpacaBars, shadowGuarded, shadowStep } from '../src/worker/shadowLeads'
+import { readFileSync } from 'node:fs'
+import { BATCHES, FETCH_BUDGET, SHADOW_CRON, runAlpacaBars, shadowGuarded, shadowStep } from '../src/worker/shadowLeads'
 
 const costs = costsFrom(DEFAULT_AI_RULES)
 assert.ok(costs, 'default rules have costs on')
+
+// the shadow job has its own cron trigger (own subrequest budget): wrangler.jsonc must list exactly SHADOW_CRON
+assert.ok(readFileSync('wrangler.jsonc', 'utf8').includes(`"${SHADOW_CRON}"`), 'wrangler.jsonc lists SHADOW_CRON')
+assert.ok(!readFileSync('src/worker.ts', 'utf8').match(/await practiceCycle\(env\)[\s\S]*shadowGuarded[\s\S]*return\s*\}\s*\}/), 'shadow not run inside the main trigger')
 
 // ---- switch: on by default, EN + VI label ----
 assert.equal(DEFAULT_AI_RULES.shadowLeads, true)

@@ -24,6 +24,8 @@ import type { WorkerEnv } from './practiceCycle'
 const UA = { 'User-Agent': 'Mozilla/5.0 (arc-analyst practice)' }
 const SPARK_MAX = 20
 /** External requests per cron tick, kept small so the live cycle's own ~40 stay clear of the 50-request cap. */
+/** Second cron trigger in wrangler.jsonc: shadow gets its own invocation (and its own 50-subrequest budget). 20-21 UTC covers the close in summer and winter. */
+export const SHADOW_CRON = '1-56/5 20-21 * * MON-FRI'
 export const FETCH_BUDGET = 5
 const MAX_TRIES = 3
 /** Runs this long after the 15:55 ET live close (same delay as the Telegram summary) so the day's bar is final. */
