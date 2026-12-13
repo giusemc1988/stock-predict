@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.49'
+export const APP_VERSION = '2.0.50'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.50',
+    date: '2026-12-13',
+    changes: ['Atlas: when a stock is bought, one free real-time (IEX) price check is now recorded next to the trade (record only, nothing is blocked). The ledger shows how far the price had already moved from our 15-minute Yahoo data, to prove or disprove that late entries cause the stop-outs.'],
+    changesVi: ['Atlas: khi mua một cổ phiếu, giờ có thêm một lần kiểm tra giá thời gian thực miễn phí (IEX), chỉ ghi lại, không chặn lệnh nào. Sổ cái cho thấy giá đã chạy bao xa so với dữ liệu Yahoo 15 phút của Atlas, để biết có đúng là vào muộn khiến lệnh bị quét stop hay không.'],
+  },
   {
     version: '2.0.49',
     date: '2026-12-02',

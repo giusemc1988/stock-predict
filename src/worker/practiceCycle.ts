@@ -17,6 +17,7 @@ import { leadsReport, parseLeads } from '../lib/shadowLeads'
 import type { JournalEntry } from '../lib/journal'
 import { dayKey, emptyPractice, kindOf, nextBaseline, parsePractice, PENNY_MIN_PRICE, PENNY_PRICE, sessionEnd, type PracticeState } from '../lib/practice'
 import { parseLiveScan, parseScannerFile, SCANNER_URL, TV_SCAN_BODY, TV_SCAN_URL } from '../lib/scannerList'
+import { fetchIexSnapshots, rtTag } from '../lib/rtGap'
 import { fetchAlpacaNewsDirect, type AlpacaNewsKeys } from '../lib/newsProvider'
 import { cryptoMovers, scanCycle, scanMarkets, withOpenMarkets, type Mover, type ScanMarket } from '../lib/practiceScan'
 
@@ -393,6 +394,18 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
   // Find new trades by comparing open positions before and after
   const prevSymbols = new Set(prev.open.map((p) => p.id))
   const newTrades = next.open.filter((p) => !prevSymbols.has(p.id))
+
+  // record only: one real-time (IEX) price check for the stocks just bought, to measure how late the 15-minute Yahoo data is.
+  // A single subrequest, and only on runs that open a stock (the run is capped at 50).
+  const rtStocks = newTrades.filter((p) => !p.symbol.includes('/'))
+  if (nk && rtStocks.length) {
+    const snaps = await fetchIexSnapshots(rtStocks.map((p) => p.symbol), nk)
+    for (const p of rtStocks) {
+      const lastBar = r.lastBars[p.symbol]
+      const tag = rtTag(p.entry, snaps[p.symbol], now, typeof lastBar === 'number' ? (lastBar + 900) * 1000 : null)
+      if (tag) p.info = { ...(p.info ?? {}), rt: tag } as typeof p.info
+    }
+  }
   const alerts: TradeAlert[] = newTrades.map((trade) => ({
     id: trade.id,
     symbol: trade.symbol,

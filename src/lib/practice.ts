@@ -65,6 +65,8 @@ export interface PracticeEntryInfo {
   newsSentiment?: number
   /** Shadow filters: what the proposed rules would have said. Recorded only, never blocks (src/lib/shadowFilters.ts). */
   shadow?: import('./shadowFilters').ShadowTag
+  /** Real-time price check at entry (Alpaca IEX), record only (src/lib/rtGap.ts). */
+  rt?: import('./rtGap').RtTag
 }
 
 export interface PracticePickInfo {
