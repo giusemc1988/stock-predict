@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.50'
+export const APP_VERSION = '2.0.51'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.51',
+    date: '2026-12-13',
+    changes: ['Atlas: the shadow tests (D1+VIX gate, ETF trend, overnight winners, red-to-green) recorded nothing since 30 Nov. The live trading run uses all 50 outside calls a cron run may make, so the shadow fetches in the same run were refused. The shadow job now has its own cron trigger after the close, with its own 50 calls.'],
+    changesVi: ['Atlas: các bài thử bóng (cổng D1+VIX, ETF xu hướng, giữ qua đêm, red-to-green) không ghi được gì từ 30/11. Lượt chạy giao dịch dùng hết 50 lượt gọi ra ngoài mà một lần cron được phép, nên các lệnh lấy dữ liệu bóng trong cùng lượt bị từ chối. Giờ việc chạy bóng có lịch cron riêng sau giờ đóng cửa, với 50 lượt gọi riêng.'],
+  },
   {
     version: '2.0.50',
     date: '2026-12-13',
