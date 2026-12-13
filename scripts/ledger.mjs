@@ -48,6 +48,7 @@ const dims = {
   'exit reason': (t) => t.exitReason ?? 'unknown',
   regime: (t) => t.info?.regime ?? 'unknown',
   grade: (t) => t.info?.grade ?? 'unknown',
+  'real-time gap at entry': (t) => { const g = t.info?.rt?.gapPct; return g == null ? 'untagged' : g < -0.3 ? 'price fell >0.3% since our data' : g <= 0.3 ? 'within 0.3%' : g <= 1 ? 'ran +0.3..1%' : 'ran >1% already' },
   catalyst: (t) => { const c = t.info?.shadow?.catalyst; return c ? (c.hard ? `news: ${c.kind}` : 'no company news') : 'untagged' },
   'passes filters': (t) => (t.info?.shadow ? (t.info.shadow.pass ? 'yes' : 'no') : 'untagged'),
 }
