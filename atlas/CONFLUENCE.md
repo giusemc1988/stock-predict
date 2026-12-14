@@ -52,3 +52,31 @@ TradingView percentile (the backtest used Yahoo bars). A failure keeps the old f
 ## Also fixed in 2.0.52
 `tradingview-screener==3.2.2` vanished from PyPI (~1 Dec), so `leaders.yml` and `scanner-candidates.yml` failed every run and the live
 scanner fell back to Yahoo movers. `scripts/tv_scan.py` posts to the screener directly with the standard library.
+
+## Round 2 (14/12, same night): setups picked for a HIGH WIN RATE, rules fixed from published work before the run
+`npm run setups:backtest -- <universe.json> <cacheDir> <earningsDir> out.json [--robust]`. Earnings dates: Nasdaq earnings calendar
+(free, `api.nasdaq.com/api/calendar/earnings?date=`), 2,855 weekdays 2016-2026, 158,582 rows, EPS surprise included.
+Control = a random liquid stock above its SMA200 on the same day with the same entry and exit; t = Newey-West over days.
+
+| Setup | Period | n | Win rate | PF | %/trade | vs random control (t) | vs SPY same days (t) |
+|---|---|---|---|---|---|---|---|
+| P pullback in uptrend (RSI2<10, >SMA200, exit close>SMA5, max 10d) | DEV | 70,596 | 64.3% | 1.09 | +0.11 | +0.05 (0.39) | -0.20 (-2.0) |
+| | OOS | 71,463 | 63.3% | 1.17 | +0.22 | +0.15 (2.77) | -0.12 (-1.56) |
+| **PL same, only RS leaders (RS >= 80)** | DEV | 18,651 | 65.0% | 1.14 | +0.24 | +0.18 (1.35) | -0.03 (-0.27) |
+| | OOS | 18,824 | **66.6%** | **1.48** | **+0.77** | **+0.45 (3.80)** | +0.11 (0.91) |
+| | ALL | 37,475 | 65.8% | 1.31 | +0.50 (2x cost +0.30) | +0.29 (3.12) | +0.03 (0.31) |
+| E earnings beat (surprise > 0, +4% over 2 days, 2x volume), hold 20d | ALL | 6,189 | 54.5% | 1.25 | +0.87 | +0.02 (0.06) | -0.27 (-1.26) |
+| E same, hold 60d | DEV / OOS | 2,995 / 3,194 | 58.8% / 56.7% | 1.56 / 1.66 | +2.86 / +3.68 | +0.51 / -1.11 | +1.06 (1.7) / -1.51 (-2.34) |
+
+PL robustness (not used to choose anything): every neighbour (RSI2 < 5 / 15, RS >= 70 / 90) beats the control in both halves
+(DEV t 0.8-1.7, OOS t 2.1-3.5) with win rate 65-68%. Positive vs control in 7 of 10 years (2018, 2019, 2022 flat or negative).
+Weak when SPY < SMA200 in DEV (PF 0.95). Worst 1% of trades about -21% (no stop), and survivorship hides some of the worst ones.
+
+Verdict round 2:
+- PL is the first Atlas idea that wins ~2 trades in 3 AND beats random entries out of sample (t 3.8). It does NOT beat SPY over the same days
+  (t 0.3): most of the gain is the market's own bounce after dips. Honest label: "high win rate timing, edge vs random stocks, no proven edge vs SPY".
+- PEAD with real earnings dates: no edge (dead, do not retry with these rules).
+- Number of ideas tested tonight: 8 factors + counts (round 1), 4 setups + 5 neighbours (round 2). PL's OOS t 3.8 survives a rough Bonferroni
+  for ~20 tests (needs t > ~3.0); DEV t 1.35 does not.
+- Shadow from 2.0.53: `public/confluence.json` -> `pullback` (signals each night, exit rule graded, vs SPY). Promotion to paper slot only after
+  >= 60 graded signals with win rate >= 60% and average vs SPY > 0, and Chanh's OK.

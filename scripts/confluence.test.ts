@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import {
   CFG, FACTORS, buildList, countOf, factorsAt, forwardRet, gradeList, ledgerSummary, makeReport, neweyWest, onCalendar,
-  parseReport, percentileRanks, prepare, regimeOk, rolling, rsRaw, tradeRule, tradeStats, type Factors, type LedgerRow,
+  parseReport, percentileRanks, prepare, pullbackAt, pullbackExit, pullbackStats, regimeOk, rolling, rsRaw, rsiWilder, tradeRule,
+  tradeStats, type Factors, type LedgerRow,
 } from '../src/lib/confluence'
 
 const days = Array.from({ length: 400 }, (_, i) => new Date(Date.UTC(2024, 0, 1) + i * 864e5).toISOString().slice(0, 10))
@@ -116,5 +117,26 @@ assert.equal(rep.shadowOnly, true)
 assert.equal(rep.graded.h10.n, 2)
 assert.deepEqual(parseReport(JSON.parse(JSON.stringify(rep))), JSON.parse(JSON.stringify(rep)))
 assert.equal(parseReport({ generated: 'x' }), null)
+
+// RSI(2): all up = 100, all down = 0, NaN before warm
+const rUp = rsiWilder(Float64Array.from([1, 2, 3, 4]), 2)
+assert.ok(Number.isNaN(rUp[1]))
+assert.equal(rUp[3], 100)
+assert.equal(rsiWilder(Float64Array.from([4, 3, 2, 1]), 2)[3], 0)
+
+// pullback: uptrend leader, two down days at the end -> signal; then a bounce above SMA5 closes it
+const dip = series((i) => (i >= last - 1 ? 20 + (last - 3) * 0.1 - (i - (last - 2)) * 1.5 : 20 + i * 0.1))
+const dipInd = prepare(dip)
+const dipRsi = rsiWilder(dip.c, 2)
+assert.ok(dipRsi[last] < 10)
+assert.equal(pullbackAt(dip, dipInd, dipRsi, last, 90), true)
+assert.equal(pullbackAt(dip, dipInd, dipRsi, last, 50), false, 'not a leader')
+assert.equal(pullbackAt(up, upInd, rsiWilder(up.c, 2), last, 90), false, 'no dip')
+assert.equal(pullbackExit(dip, last), null, 'still open: no bars after the signal')
+const v = series((i) => (i === 300 ? 40 : i === 301 ? 39 : i >= 302 ? 50 : 50))
+const vx = pullbackExit(v, 300)!
+assert.equal(vx.days, 2, 'first close above SMA5 two days later')
+assert.ok(vx.retPct > 0)
+assert.deepEqual(pullbackStats([{ symbol: 'A', day: 'd', close: 1, rs: 90, rsi2: 5, retPct: 1, days: 2, vsSpy: 0.5 }, { symbol: 'B', day: 'd', close: 1, rs: 90, rsi2: 5 }]).n, 1)
 
 console.log('confluence tests passed')

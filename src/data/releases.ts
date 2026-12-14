@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.52'
+export const APP_VERSION = '2.0.53'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.53',
+    date: '2026-12-14',
+    changes: ['Atlas: second shadow setup in confluence.json, "pullback in a leader": a top-20% relative-strength stock above its 200-day average that closes after a sharp 2-day dip (RSI(2) under 10), sold at the first close above its 5-day average. In 11 years of free data it won 66% of trades and beat random stocks out of sample (t 3.8), but not SPY over the same days. Recorded and graded every night; nothing is bought. Also tested and dropped: buying after earnings beats (no edge with real earnings dates).'],
+    changesVi: ['Atlas: thêm setup bóng thứ hai trong confluence.json, "mã mạnh bị giảm ngắn hạn": cổ phiếu thuộc top 20% sức mạnh tương đối, trên đường 200 ngày, đóng cửa sau 2 ngày giảm mạnh (RSI(2) dưới 10), bán ở lần đóng cửa đầu tiên trên đường 5 ngày. Trong 11 năm dữ liệu miễn phí, setup này thắng 66% số lệnh và hơn mã chọn ngẫu nhiên ở giai đoạn kiểm tra (t 3,8), nhưng chưa hơn SPY cùng ngày. Ghi và chấm mỗi tối, không mua gì. Đã thử và bỏ: mua sau khi báo cáo lợi nhuận vượt kỳ vọng (không có lợi thế với ngày báo cáo thật).'],
+  },
   {
     version: '2.0.52',
     date: '2026-12-14',

@@ -11,8 +11,8 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { inUniverse, percentiles, rsScore, type TvRow } from '../src/lib/leaders'
 import {
-  REPORT, FACTORS, buildList, factorsAt, gradeList, makeReport, onCalendar, parseReport, prepare, regimeOk,
-  type LedgerRow, type ListDay, type Series,
+  REPORT, FACTORS, PULLBACK, buildList, factorsAt, gradeList, makeReport, onCalendar, parseReport, prepare, pullbackAt,
+  pullbackExit, regimeOk, rsiWilder, type LedgerRow, type ListDay, type PullbackPick, type Series,
 } from '../src/lib/confluence'
 
 const OUT = 'public/confluence.json'
@@ -43,7 +43,10 @@ const prev = existsSync(OUT) ? parseReport(JSON.parse(readFileSync(OUT, 'utf8'))
 const raw = (JSON.parse(readFileSync(rawFile, 'utf8')) as TvRow[]).filter(inUniverse)
 if (raw.length < 1500) throw new Error(`only ${raw.length} liquid names in ${rawFile}; keeping the old file`)
 const rsPct = new Map(percentiles(raw.map(rsScore)).map((p, i) => [raw[i].symbol, p]))
-const tonight = raw.filter((r) => r.sma50 != null && r.close > r.sma50).map((r) => r.symbol)
+// names above SMA50 (confluence) plus RS leaders above SMA200 (pullback setup: a dip can take them under SMA50)
+const tonight = raw
+  .filter((r) => (r.sma50 != null && r.close > r.sma50) || (r.sma200 != null && r.close > r.sma200 && (rsPct.get(r.symbol) ?? 0) >= PULLBACK.rsMin))
+  .map((r) => r.symbol)
 
 // Atlas's closed stock trades not labelled yet
 type Trade = { id: string; symbol: string; asset: string; openedAt: number; retPct: number }
@@ -56,7 +59,11 @@ if (practiceFile && existsSync(practiceFile)) {
 }
 
 const history: ListDay[] = (prev?.history ?? []).slice(-REPORT.keepDays)
-const toGrade = history.flatMap((d) => d.picks.filter((p) => p.r21 === undefined).map((p) => p.symbol))
+const pbHistory: PullbackPick[] = (prev?.pullback?.history ?? []).filter((p) => p.day >= (history[0]?.day ?? '0000'))
+const toGrade = [
+  ...history.flatMap((d) => d.picks.filter((p) => p.r21 === undefined).map((p) => p.symbol)),
+  ...pbHistory.filter((p) => p.retPct === undefined).map((p) => p.symbol),
+]
 const symbols = [...new Set(['SPY', ...tonight, ...toGrade, ...trades.map((t) => t.symbol)])]
 
 const fetched = new Map<string, Bar[]>()
@@ -92,6 +99,25 @@ for (const sym of tonight) {
   if (f) scored.push({ symbol: sym, f, close: s.c[D - 1], atr: ind.atr14[D - 1], rs: rsPct.get(sym) ?? 0 })
 }
 const today = buildList(days[D - 1], scored)
+
+// round 2 shadow setup: pullback in an RS leader (signals tonight, results of older signals once their exit fired)
+const pbToday: PullbackPick[] = []
+for (const sym of tonight) {
+  const s = series.get(sym)
+  if (!s) continue
+  const rsi2 = rsiWilder(s.c, 2)
+  if (pullbackAt(s, prepare(s), rsi2, D - 1, rsPct.get(sym) ?? NaN))
+    pbToday.push({ symbol: sym, day: days[D - 1], close: Math.round(s.c[D - 1] * 100) / 100, rs: Math.round(rsPct.get(sym) ?? 0), rsi2: Math.round(rsi2[D - 1] * 10) / 10 })
+}
+const pbAll = [...pbHistory.filter((p) => p.day !== days[D - 1]), ...pbToday].map((p) => {
+  if (p.retPct !== undefined) return p
+  const s = series.get(p.symbol)
+  const i = days.indexOf(p.day)
+  const x = s && i >= 0 ? pullbackExit(s, i) : null
+  if (!x) return p
+  const sp = ((spy.c[x.exitIdx] - spy.o[i + 1]) / spy.o[i + 1]) * 100
+  return { ...p, retPct: x.retPct, days: x.days, vsSpy: Math.round((x.retPct - sp) * 100) / 100 }
+})
 const lists = history.filter((d) => d.day !== today.day)
 lists.push(today)
 const graded = lists.map((d) => gradeList(d, days, series, spy))
@@ -115,6 +141,6 @@ for (const t of trades) {
   ledger.push({ id: t.id, symbol: t.symbol, day: td, n, factors: fs, retPct: Math.round(t.retPct * 100) / 100, forward: td >= REPORT.forwardFrom })
 }
 
-const rep = makeReport(prev, today, graded, ledger, regime, new Date().toISOString())
+const rep = makeReport(prev, today, graded, ledger, regime, new Date().toISOString(), { today: pbToday, history: pbAll })
 writeFileSync(OUT, JSON.stringify(rep, null, 1))
-console.log(`confluence: ${today.day} scored ${today.scored}, list ${today.picks.length}, counts ${today.counts.join('/')}, regime ${regime ? 'up' : 'down'}, graded10 ${rep.graded.h10.n}, ledger ${ledger.length} (+${trades.length}), fetch failures ${failed}`)
+console.log(`confluence: ${today.day} scored ${today.scored}, list ${today.picks.length}, counts ${today.counts.join('/')}, regime ${regime ? 'up' : 'down'}, graded10 ${rep.graded.h10.n}, pullbacks ${pbToday.length} (graded ${rep.pullback!.graded.n}), ledger ${ledger.length} (+${trades.length}), fetch failures ${failed}`)
