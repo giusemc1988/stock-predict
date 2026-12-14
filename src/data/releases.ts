@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.51'
+export const APP_VERSION = '2.0.52'
 
 export interface Release {
   version: string
@@ -13,6 +13,18 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.52',
+    date: '2026-12-14',
+    changes: [
+      'Atlas: new nightly confluence screener, shadow only. Every liquid US stock is scored on 8 daily chart factors (trend, relative strength, breakout, volume, tight range, gap catalyst, market regime, near the 52-week high); names with 5+ are listed in confluence.json and graded 10 and 21 days later against SPY. Atlas’s own stock trades get the same label so the forward test can show whether high-count names win more. Nothing is bought and live rules are unchanged. The 11-year backtest found no edge from the count alone (see atlas/CONFLUENCE.md).',
+      'Fixed: the nightly Leaders scan and the 15-minute scanner list had stopped since about 1 Dec because the TradingView screener library was removed from PyPI. Both now call the screener directly with no library.',
+    ],
+    changesVi: [
+      'Atlas: thêm bộ lọc "hội tụ" chạy mỗi tối, chỉ ghi bóng. Mỗi cổ phiếu Mỹ đủ thanh khoản được chấm 8 yếu tố trên nến ngày (xu hướng, sức mạnh tương đối, vượt đỉnh, khối lượng, nền chặt, gap tin, thị trường chung, gần đỉnh 52 tuần); mã có từ 5 yếu tố được ghi vào confluence.json và chấm lại sau 10 và 21 ngày so với SPY. Các lệnh cổ phiếu của Atlas cũng được gắn nhãn này để thử tiếp xem mã nhiều yếu tố có thắng nhiều hơn không. Không mua gì, luật live không đổi. Backtest 11 năm cho thấy chỉ đếm yếu tố thì chưa có lợi thế (xem atlas/CONFLUENCE.md).',
+      'Sửa: quét Leaders buổi tối và danh sách scanner 15 phút ngừng từ khoảng 1/12 vì thư viện TradingView screener bị gỡ khỏi PyPI. Giờ cả hai gọi thẳng screener, không cần thư viện.',
+    ],
+  },
   {
     version: '2.0.51',
     date: '2026-12-13',
