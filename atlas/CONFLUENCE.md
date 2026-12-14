@@ -100,3 +100,22 @@ Verdict round 2:
 - V6 and V8 beat SPY out of sample (t 2.7 / 2.4) but were NOT the DEV winner; picking them now would be choosing on the test data.
   They are recorded as labels (`rsRank`, `spyDip`) on every shadow signal so the forward data decides.
 - Shadow exit switched to V3 in 2.0.54 (no graded signals existed yet under the old exit).
+
+## Round 3b (14/12): the whole account, the real bar (`--portfolio`)
+$100k from 2017; idle money in SPY; up to 10 slots of 10% for pullback-leader signals (V3 exit); seeded random pick when signals
+outnumber free slots; 0.1% a side on stock trades. Same sleeve fed random uptrend stocks as control.
+
+| Period | SPY CAGR / Sharpe / max DD | SPY + pullback slots | SPY + random-stock slots |
+|---|---|---|---|
+| 2017-2022 | 9.2% / 0.54 / -34% | 0.3% / 0.15 / -47% | 1.4% / 0.17 / -46% |
+| 2023-2026 | 16.9% / 1.09 / -19% | 18.4% / 0.77 / -21% | 11.1% / 0.62 / -24% |
+| 2017-2026 | **12.2% / 0.72 / -34%** | **7.1% / 0.39 / -47%** | 5.2% / 0.34 / -46% |
+
+- The account LOSES to SPY. Trades taken by the account averaged only +0.14% (4,911 trades, WR 63.6%) vs +0.59% for all signals:
+  signals bunch up in sell-offs, the 10 slots fill on the first dip days (which keep falling, e.g. March 2020: ZG, Z, LW -35..-42%)
+  and are full when the better late signals come. Per-trade averages over all signals overstate what an account can capture.
+- Turnover cost is the other killer: a slot that trades every ~4 days pays 0.2% about 60 times a year, roughly 12% a year per slot
+  before any edge. Short-hold setups need a much bigger per-trade edge than +0.1-0.3% to beat buy-and-hold.
+- Final verdict after 3 rounds: no setup tested tonight beats SPY at the account level with free daily data. Keep SPY as the core
+  (plan of 30/11). Pullback stays a shadow label: its edge over random stocks is real in the data (t 3.4) but too small and too
+  crash-exposed to beat simply holding SPY.
