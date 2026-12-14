@@ -159,6 +159,67 @@ if (process.argv.includes('--robust')) {
   results.push(...grid)
 }
 
+// round 3 (--variants): try to beat SPY, not just random stocks. The list below was written before the run; the winner is
+// chosen on DEV only (best average vs SPY, n >= 1000), then its OOS line is read once.
+if (process.argv.includes('--variants')) {
+  const spyInd = prepare(spy)
+  const atrStopExit = (x: Sym, i: number, mult: number): Trade | null => {
+    const e = x.s.o[i + 1]
+    const atr = x.ind.atr14[i]
+    if (!Number.isFinite(e) || e <= 0 || !Number.isFinite(atr)) return null
+    const stop = e - mult * atr
+    for (let d = 1; d <= 10; d++) {
+      const j = i + d
+      if (j >= D || !Number.isFinite(x.s.c[j])) return null
+      let px = NaN
+      if (d > 1 && x.s.o[j] <= stop) px = x.s.o[j]
+      else if (x.s.l[j] <= stop) px = stop
+      else if (x.s.c[j] > x.sma5[j] || d === 10) px = x.s.c[j]
+      if (Number.isFinite(px)) return { i, retPct: (100 * (px - e)) / e - CFG.costPct, r: 0, days: d, spyPct: (100 * (spy.c[j] - spy.o[i + 1])) / spy.o[i + 1] }
+    }
+    return null
+  }
+  const highExit = (x: Sym, i: number): Trade | null => {
+    const e = x.s.o[i + 1]
+    if (!Number.isFinite(e) || e <= 0) return null
+    for (let d = 1; d <= 10; d++) {
+      const j = i + d
+      if (j >= D || !Number.isFinite(x.s.c[j])) return null
+      if (x.s.c[j] > x.s.h[j - 1] || d === 10) return { i, retPct: (100 * (x.s.c[j] - e)) / e - CFG.costPct, r: 0, days: d, spyPct: (100 * (spy.c[j] - spy.o[i + 1])) / spy.o[i + 1] }
+    }
+    return null
+  }
+  const base = (rmax: number, rsMin: number, extra: (x: Sym, i: number) => boolean = () => true) => {
+    const sig: { k: number; i: number }[] = []
+    S.forEach((x, k) => {
+      for (let i = 0; i + 11 < D; i++) if (upTrend(x, i) && x.rsi2[i] < rmax && rsPct[k][i] >= rsMin && extra(x, i)) sig.push({ k, i })
+    })
+    return sig
+  }
+  const topN = (sig: { k: number; i: number }[], n: number, key: (k: number, i: number) => number) => {
+    const by = new Map<number, { k: number; i: number }[]>()
+    for (const g of sig) (by.get(g.i) ?? by.set(g.i, []).get(g.i)!).push(g)
+    return [...by.values()].flatMap((l) => l.sort((a, b) => key(a.k, a.i) - key(b.k, b.i)).slice(0, n))
+  }
+  const pl = base(10, 80)
+  const variants: [string, { k: number; i: number }[], (x: Sym, i: number) => Trade | null][] = [
+    ['V0 PL as is', pl, (x, i) => mrExit(x, i)],
+    ['V1 + SPY above SMA200', base(10, 80, (_x, i) => spy.c[i] > spyInd.sma200[i]), (x, i) => mrExit(x, i)],
+    ['V2 + stop 3 x ATR14', pl, (x, i) => atrStopExit(x, i, 3)],
+    ['V3 exit on close above yesterday high', pl, highExit],
+    ['V4 stricter: RSI2<5 and RS>=90', base(5, 90), (x, i) => mrExit(x, i)],
+    ['V5 top 3 a day by lowest RSI2', topN(pl, 3, (k, i) => S[k].rsi2[i]), (x, i) => mrExit(x, i)],
+    ['V6 top 3 a day by highest RS', topN(pl, 3, (k, i) => -rsPct[k][i]), (x, i) => mrExit(x, i)],
+    ['V7 + still above SMA50', base(10, 80, (x, i) => x.s.c[i] > x.ind.sma50[i]), (x, i) => mrExit(x, i)],
+    ['V8 + SPY itself down (SPY RSI2 < 30)', (() => { const r = rsiWilder(spy.c, 2); return base(10, 80, (_x, i) => r[i] < 30) })(), (x, i) => mrExit(x, i)],
+  ]
+  const vr = variants.map(([n, sig, ex]) => evaluate(n, sig, ex))
+  const pickable = vr.filter((v) => v.DEV.picks.n >= 1000)
+  const best = pickable.sort((a, b) => b.DEV.exSpy - a.DEV.exSpy)[0]
+  console.log(`\nchosen on DEV (best vs SPY): ${best.name}`)
+  results.push(...vr, { chosen: best.name })
+}
+
 // E: earnings beat that held
 if (earnDir && existsSync(earnDir)) {
   const files = readdirSync(earnDir).filter((f) => f.endsWith('.json')).sort()
