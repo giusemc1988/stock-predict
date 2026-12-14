@@ -354,6 +354,8 @@ export interface ConfluenceReport {
   history: ListDay[]
   graded: { h10: TradeStats & { avgVsSpy: number }; h21: TradeStats & { avgVsSpy: number } }
   ledger: { rows: LedgerRow[]; forward: { hi: TradeStats; lo: TradeStats }; inSample: { hi: TradeStats; lo: TradeStats } }
+  /** Round 2 shadow setup: tonight's pullback signals, past ones with results, and their score. */
+  pullback?: { today: PullbackPick[]; history: PullbackPick[]; graded: TradeStats & { avgVsSpy: number } }
 }
 
 const round2 = (x: number) => Math.round(x * 100) / 100
@@ -408,8 +410,12 @@ export function ledgerSummary(rows: LedgerRow[]) {
   return { forward: { hi: pick(true, true), lo: pick(true, false) }, inSample: { hi: pick(false, true), lo: pick(false, false) } }
 }
 
-export function makeReport(prev: ConfluenceReport | null, today: ListDay | null, history: ListDay[], ledger: LedgerRow[], regime: boolean, generated: string): ConfluenceReport {
+export function makeReport(
+  prev: ConfluenceReport | null, today: ListDay | null, history: ListDay[], ledger: LedgerRow[], regime: boolean, generated: string,
+  pullback?: { today: PullbackPick[]; history: PullbackPick[] },
+): ConfluenceReport {
   return {
+    ...(pullback ? { pullback: { ...pullback, graded: pullbackStats(pullback.history) } } : {}),
     generated,
     asOf: today?.day ?? prev?.asOf ?? null,
     shadowOnly: true,
@@ -426,4 +432,81 @@ export function parseReport(raw: unknown): ConfluenceReport | null {
   const f = raw as Partial<ConfluenceReport> | null
   if (!f || typeof f.generated !== 'string' || !Array.isArray(f.history) || !f.ledger || !Array.isArray(f.ledger.rows)) return null
   return f as ConfluenceReport
+}
+
+// ---------- round 2: "pullback in a leader" (shadow) ----------
+/**
+ * The only setup of round 2 (atlas/CONFLUENCE.md) that beat random entries in both halves of the 11-year test:
+ * a liquid stock above its SMA200 with RS percentile >= 80 closes with RSI(2) < 10. Buy the next open; sell at the first
+ * close above SMA5, or after 10 days. No stop (as published; the worst 1% of trades lost about 20%).
+ * Backtest: win rate 65.8%, PF 1.31, +0.50% a trade after 0.2% cost, +0.30% over a random liquid uptrend stock (t 3.2),
+ * but only +0.03% over SPY in the same days (t 0.3). Shadow: listed and graded, never bought.
+ */
+export const PULLBACK = { rsiMax: 10, rsMin: 80, maxDays: 10 }
+
+/** Wilder RSI over n bars, NaN until warm (and again after a gap). */
+export function rsiWilder(c: Float64Array, n: number): Float64Array {
+  const out = new Float64Array(c.length).fill(NaN)
+  let up = 0
+  let dn = 0
+  let warm = 0
+  for (let i = 1; i < c.length; i++) {
+    if (!ok(c[i]) || !ok(c[i - 1])) {
+      warm = 0
+      continue
+    }
+    const ch = c[i] - c[i - 1]
+    const u = Math.max(ch, 0)
+    const d = Math.max(-ch, 0)
+    if (warm < n) {
+      up = warm === 0 ? u : up + u
+      dn = warm === 0 ? d : dn + d
+      if (++warm < n) continue
+      up /= n
+      dn /= n
+    } else {
+      up = (up * (n - 1) + u) / n
+      dn = (dn * (n - 1) + d) / n
+    }
+    out[i] = dn === 0 ? 100 : 100 - 100 / (1 + up / dn)
+  }
+  return out
+}
+
+export function pullbackAt(s: Series, ind: Ind, rsi2: Float64Array, i: number, rsPct: number): boolean {
+  return (
+    ind.age[i] >= CFG.minBars && liquid(s, ind, i) && ok(ind.sma200[i]) && s.c[i] > ind.sma200[i] &&
+    rsi2[i] < PULLBACK.rsiMax && ok(rsPct) && rsPct >= PULLBACK.rsMin
+  )
+}
+
+/** Result of a pullback signal at day i: buy next open, sell the first close above SMA5 or after 10 days; null while open. */
+export function pullbackExit(s: Series, i: number): { retPct: number; days: number; exitIdx: number } | null {
+  const e = s.o[i + 1]
+  if (!ok(e) || e <= 0) return null
+  const sma5 = rolling(s.c, 5)
+  for (let d = 1; d <= PULLBACK.maxDays; d++) {
+    const j = i + d
+    if (j >= s.c.length || !ok(s.c[j])) return null
+    if (s.c[j] > sma5[j] || d === PULLBACK.maxDays) return { retPct: round2((100 * (s.c[j] - e)) / e - CFG.costPct), days: d, exitIdx: j }
+  }
+  return null
+}
+
+export interface PullbackPick {
+  symbol: string
+  day: string
+  close: number
+  rs: number
+  rsi2: number
+  /** Filled once the exit rule has fired. */
+  retPct?: number
+  days?: number
+  vsSpy?: number
+}
+
+export function pullbackStats(ps: PullbackPick[]) {
+  const done = ps.filter((p) => p.retPct !== undefined)
+  const st = tradeStats(done.map((p) => ({ retPct: p.retPct!, r: 0, days: p.days ?? 0 })))
+  return { ...st, avgVsSpy: done.length ? round2(done.reduce((a, p) => a + (p.vsSpy ?? 0), 0) / done.length) : 0 }
 }

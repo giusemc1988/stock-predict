@@ -1,7 +1,7 @@
 {
   "name": "stock-predict",
   "private": true,
-  "version": "2.0.52",
+  "version": "2.0.53",
   "type": "module",
   "scripts": {
     "replay": "vite build --ssr scripts/replay-lab.ts --outDir .learn/replay --emptyOutDir --logLevel warn && node .learn/replay/replay-lab.js",
@@ -13,6 +13,7 @@
     "leaders": "vite build --ssr scripts/leaders.ts --outDir .learn/leaders --emptyOutDir --logLevel warn && node .learn/leaders/leaders.js",
     "confluence": "vite build --ssr scripts/confluence.ts --outDir .learn/confluence --emptyOutDir --logLevel warn && node .learn/confluence/confluence.js",
     "confluence:backtest": "vite build --ssr scripts/confluence-backtest.ts --outDir .learn/confluence-bt --emptyOutDir --logLevel warn && node --max-old-space-size=10000 .learn/confluence-bt/confluence-backtest.js",
+    "setups:backtest": "vite build --ssr scripts/setups-backtest.ts --outDir .learn/setups-bt --emptyOutDir --logLevel warn && node --max-old-space-size=10000 .learn/setups-bt/setups-backtest.js",
     "leaders:paper": "vite build --ssr scripts/leaders-paper.ts --outDir .learn/leaders-paper --emptyOutDir --logLevel warn && node .learn/leaders-paper/leaders-paper.js",
     "ideas": "vite build --ssr scripts/idea-factory.ts --outDir .learn/ideas --emptyOutDir --logLevel warn && node .learn/ideas/idea-factory.js",
     "lab:audit": "vite build --ssr scripts/lab-audit.ts --outDir .learn/lab-audit --emptyOutDir --logLevel warn && node .learn/lab-audit/lab-audit.js",

@@ -1,0 +1,200 @@
+/**
+ * Round 2 backtest (2026-12-14): two setups chosen for a HIGH WIN RATE with a published basis, rules fixed before the run.
+ * Research only, no orders. Same data and protocol as confluence-backtest.ts (Yahoo daily, today's liquid universe with
+ * point-in-time liquidity, DEV <= 2022 / OOS >= 2023, 0.2% round trip, Newey-West t over days, random-entry control).
+ *   npm run setups:backtest -- <universe.json> <cacheDir> [earningsDir] [out.json]
+ *
+ *  P  "Pullback in an uptrend" (Connors RSI(2) family): close > SMA200, RSI(2) < 10 at the close. Buy next open.
+ *     Exit at the first close above SMA5, or after 10 days. No stop (as published); the worst trades are reported.
+ *  PL same, but only relative-strength leaders (RS percentile >= 80): "a strong stock that dipped".
+ *  E  "Earnings beat that held" (post-earnings drift, Bernard-Thomas): Nasdaq earnings calendar day d with EPS surprise
+ *     > 0; from the close before d to the close of d+1 the stock is up >= 4%, with volume >= 2x its 50-day average on d or
+ *     d+1. Buy the open of d+2 (safe for both before-open and after-close reports). Hold 20 days (also 60 reported).
+ * Control: for every signal, a random liquid stock that is above its SMA200 on the same day, same entry and exit rule.
+ */
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import {
+  CFG, forwardRet, liquid, neweyWest, onCalendar, percentileRanks, prepare, rolling, rsRaw, rsiWilder, tradeStats, type Ind, type Series,
+} from '../src/lib/confluence'
+
+const [uniFile, cacheDir, earnDir, outFile = 'setups-backtest.json'] = process.argv.slice(2)
+if (!uniFile || !cacheDir) throw new Error('usage: npm run setups:backtest -- <universe.json> <cacheDir> [earningsDir] [out.json]')
+const OOS_FROM = '2023-01-01'
+type Raw = { t: number[]; o: (number | null)[]; h: (number | null)[]; l: (number | null)[]; c: (number | null)[]; v: (number | null)[] }
+const dayOf = (t: number) => new Date((t - 5 * 3600) * 1000).toISOString().slice(0, 10)
+const load = (s: string): Raw | null => (existsSync(`${cacheDir}/${s}.json`) ? JSON.parse(readFileSync(`${cacheDir}/${s}.json`, 'utf8')) : null)
+const toBars = (r: Raw) => r.t.map((t, k) => ({ day: dayOf(t), o: r.o[k] ?? NaN, h: r.h[k] ?? NaN, l: r.l[k] ?? NaN, c: r.c[k] ?? NaN, v: r.v[k] ?? 0 }))
+
+const spyRaw = load('SPY')!
+const days = [...new Set(spyRaw.t.map(dayOf))].sort()
+const D = days.length
+const spy = onCalendar(days, toBars(spyRaw))
+const symbols = [...new Set((JSON.parse(readFileSync(uniFile, 'utf8')) as { symbol: string }[]).map((u) => u.symbol))].filter((s) => s !== 'SPY')
+
+interface Sym { sym: string; s: Series; ind: Ind; sma5: Float64Array; rsi2: Float64Array }
+const S: Sym[] = []
+for (const sym of symbols) {
+  const r = load(sym)
+  if (!r?.t?.length) continue
+  const s = onCalendar(days, toBars(r))
+  S.push({ sym, s, ind: prepare(s), sma5: rolling(s.c, 5), rsi2: rsiWilder(s.c, 2) })
+}
+const idx = new Map(S.map((x, k) => [x.sym, k]))
+console.log(`loaded ${S.length} names, ${days[0]} .. ${days[D - 1]}`)
+
+// RS percentile per day among liquid names
+const rsPct = S.map(() => new Float64Array(D).fill(NaN))
+for (let i = 0; i < D; i++) percentileRanks(S.map(({ s, ind }) => (liquid(s, ind, i) ? rsRaw(s, i) : NaN))).forEach((p, k) => (rsPct[k][i] = p))
+const sma200 = (x: Sym, i: number) => x.ind.sma200[i]
+const upTrend = (x: Sym, i: number) => liquid(x.s, x.ind, i) && x.ind.age[i] >= CFG.minBars && Number.isFinite(sma200(x, i)) && x.s.c[i] > sma200(x, i)
+
+interface Trade { i: number; retPct: number; r: number; days: number; spyPct: number }
+/** Buy next open; exit at the first close above SMA5 or after maxDays (mean-reversion exit). */
+function mrExit(x: Sym, i: number, maxDays = 10): Trade | null {
+  const e = x.s.o[i + 1]
+  if (!Number.isFinite(e) || e <= 0) return null
+  for (let d = 1; d <= maxDays; d++) {
+    const j = i + d
+    if (j >= D || !Number.isFinite(x.s.c[j])) return null
+    if (x.s.c[j] > x.sma5[j] || d === maxDays) {
+      const sp = (100 * (spy.c[j] - spy.o[i + 1])) / spy.o[i + 1]
+      return { i, retPct: (100 * (x.s.c[j] - e)) / e - CFG.costPct, r: 0, days: d, spyPct: sp }
+    }
+  }
+  return null
+}
+function holdExit(x: Sym, i: number, h: number): Trade | null {
+  const r = forwardRet(x.s, i, h)
+  const b = forwardRet(spy, i, h)
+  if (r === null || b === null) return null
+  return { i, retPct: r, r: 0, days: h, spyPct: b + CFG.costPct }
+}
+
+let seed = 7
+const rand = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648)
+const pool: number[][] = Array.from({ length: D }, () => [])
+S.forEach((x, k) => {
+  for (let i = 0; i < D; i++) if (upTrend(x, i)) pool[i].push(k)
+})
+
+type Period = 'DEV' | 'OOS' | 'ALL'
+const inP = (i: number, p: Period) => (p === 'ALL' ? true : p === 'DEV' ? days[i] < OOS_FROM : days[i] >= OOS_FROM)
+const r2 = (x: number) => Math.round(x * 100) / 100
+
+function evaluate(name: string, signals: { k: number; i: number }[], exit: (x: Sym, i: number) => Trade | null) {
+  const picks: Trade[] = []
+  const ctrl: Trade[] = []
+  const diff: { i: number; d: number }[] = []
+  for (const { k, i } of signals) {
+    const t = exit(S[k], i)
+    if (!t) continue
+    picks.push(t)
+    const p = pool[i]
+    if (p.length) {
+      const c = exit(S[p[Math.floor(rand() * p.length)]], i)
+      if (c) {
+        ctrl.push(c)
+        diff.push({ i, d: t.retPct - c.retPct })
+      }
+    }
+  }
+  const out: any = { name }
+  for (const per of ['DEV', 'OOS', 'ALL'] as Period[]) {
+    const a = picks.filter((t) => inP(t.i, per))
+    const c = ctrl.filter((t) => inP(t.i, per))
+    const byDay = new Map<number, number[]>()
+    for (const t of a) (byDay.get(t.i) ?? byDay.set(t.i, []).get(t.i)!).push(t.retPct - t.spyPct)
+    const ds = [...byDay.keys()].sort((x, y) => x - y)
+    const nw = neweyWest(ds.map((d) => byDay.get(d)!.reduce((s, v) => s + v, 0) / byDay.get(d)!.length), 10)
+    const sorted = a.map((t) => t.retPct).sort((x, y) => x - y)
+    const dd = new Map<number, number[]>()
+    for (const x of diff) if (inP(x.i, per)) (dd.get(x.i) ?? dd.set(x.i, []).get(x.i)!).push(x.d)
+    const dk = [...dd.keys()].sort((x, y) => x - y)
+    const vc = neweyWest(dk.map((d) => dd.get(d)!.reduce((s, v) => s + v, 0) / dd.get(d)!.length), 10)
+    out[per] = {
+      picks: tradeStats(a), cost2x: tradeStats(a.map((t) => ({ ...t, retPct: t.retPct - CFG.costPct }))), control: tradeStats(c),
+      exSpy: r2(nw.mean), tSpy: r2(nw.t), signalDays: ds.length, exCtrl: r2(vc.mean), tCtrl: r2(vc.t), worst1pct: sorted.length ? r2(sorted[Math.floor(sorted.length * 0.01)]) : 0,
+    }
+  }
+  return out
+}
+
+const results: any[] = []
+// P and PL
+const sigP: { k: number; i: number }[] = []
+const sigPL: { k: number; i: number }[] = []
+S.forEach((x, k) => {
+  for (let i = 0; i + 11 < D; i++) {
+    if (!upTrend(x, i) || !(x.rsi2[i] < 10)) continue
+    sigP.push({ k, i })
+    if (rsPct[k][i] >= 80) sigPL.push({ k, i })
+  }
+})
+results.push(evaluate('P pullback in uptrend (RSI2<10, exit close>SMA5, max 10d)', sigP, (x, i) => mrExit(x, i)))
+results.push(evaluate('PL pullback in RS leader (RS>=80)', sigPL, (x, i) => mrExit(x, i)))
+
+// robustness of PL (not used to pick anything): neighbours of the two thresholds, market regime, and year by year
+if (process.argv.includes('--robust')) {
+  const spyInd = prepare(spy)
+  const grid: any[] = []
+  for (const [rmax, rsMin] of [[5, 80], [15, 80], [10, 70], [10, 90], [10, 80]] as const) {
+    const sig: { k: number; i: number }[] = []
+    S.forEach((x, k) => {
+      for (let i = 0; i + 11 < D; i++) if (upTrend(x, i) && x.rsi2[i] < rmax && rsPct[k][i] >= rsMin) sig.push({ k, i })
+    })
+    const e = evaluate(`PL rsi2<${rmax} rs>=${rsMin}`, sig, (x, i) => mrExit(x, i))
+    grid.push(e)
+    if (rmax === 10 && rsMin === 80) {
+      const up = sig.filter(({ i }) => spy.c[i] > spyInd.sma200[i])
+      const dn = sig.filter(({ i }) => !(spy.c[i] > spyInd.sma200[i]))
+      grid.push(evaluate('PL with SPY > SMA200', up, (x, i) => mrExit(x, i)))
+      grid.push(evaluate('PL with SPY < SMA200', dn, (x, i) => mrExit(x, i)))
+      for (const y of [...new Set(days.map((d) => d.slice(0, 4)))].filter((y) => y >= '2017')) {
+        const ys = sig.filter(({ i }) => days[i].startsWith(y))
+        const r = evaluate(`PL ${y}`, ys, (x, i) => mrExit(x, i))
+        console.log(`${y}: n ${r.ALL.picks.n} WR ${r.ALL.picks.winRate}% exp ${r.ALL.picks.expectancy}% vs control ${r.ALL.exCtrl}% (t ${r.ALL.tCtrl}) vs SPY ${r.ALL.exSpy}%`)
+      }
+    }
+  }
+  results.push(...grid)
+}
+
+// E: earnings beat that held
+if (earnDir && existsSync(earnDir)) {
+  const files = readdirSync(earnDir).filter((f) => f.endsWith('.json')).sort()
+  const dayIdx = new Map(days.map((d, i) => [d, i]))
+  const sigE: { k: number; i: number }[] = []
+  let events = 0
+  for (const f of files) {
+    const d = f.slice(0, 10)
+    const i0 = dayIdx.get(d)
+    if (i0 === undefined || i0 < 1 || i0 + 62 >= D) continue
+    for (const row of JSON.parse(readFileSync(`${earnDir}/${f}`, 'utf8')) as { symbol: string; surprise: string | null }[]) {
+      const k = idx.get(row.symbol)
+      if (k === undefined) continue
+      events++
+      const surprise = Number(String(row.surprise ?? '').replace(/[^0-9.-]/g, ''))
+      if (!(surprise > 0)) continue
+      const x = S[k]
+      const i1 = i0 + 1
+      if (!liquid(x.s, x.ind, i0 - 1) || x.ind.age[i1] < 60) continue
+      const pc = x.s.c[i0 - 1]
+      const move = (x.s.c[i1] - pc) / pc
+      const av = x.ind.avgVol50[i0 - 1]
+      if (!(move >= 0.04) || !(Math.max(x.s.v[i0], x.s.v[i1]) >= 2 * av)) continue
+      sigE.push({ k, i: i1 })
+    }
+  }
+  console.log(`earnings rows matched to the universe: ${events}, signals ${sigE.length}`)
+  results.push(evaluate('E earnings beat held, hold 20d', sigE, (x, i) => holdExit(x, i, 20)))
+  results.push(evaluate('E earnings beat held, hold 60d', sigE, (x, i) => holdExit(x, i, 60)))
+}
+
+writeFileSync(outFile, JSON.stringify({ generated: new Date().toISOString(), range: [days[0], days[D - 1]], oosFrom: OOS_FROM, results }, null, 1))
+for (const r of results) {
+  console.log(`\n== ${r.name}`)
+  for (const p of ['DEV', 'OOS', 'ALL']) {
+    const x = r[p]
+    console.log(`${p}: n ${x.picks.n} WR ${x.picks.winRate}% PF ${x.picks.profitFactor} exp ${x.picks.expectancy}% days ${x.picks.avgDays} | 2x cost exp ${x.cost2x.expectancy} | vs SPY ${x.exSpy}% (t ${x.tSpy}) | vs control ${x.exCtrl}% (t ${x.tCtrl}) | control WR ${x.control.winRate}% PF ${x.control.profitFactor} exp ${x.control.expectancy}% | worst 1% ${x.worst1pct}%`)
+  }
+}
