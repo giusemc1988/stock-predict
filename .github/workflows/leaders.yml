@@ -19,13 +19,12 @@ concurrency:
 jobs:
   leaders:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install tradingview-screener==3.2.2
       - run: python scripts/tv-leaders.py "$RUNNER_TEMP/leaders-raw.json"
       - uses: actions/setup-node@v4
         with:
@@ -34,11 +33,19 @@ jobs:
       - run: npm ci
       - run: npm run leaders -- "$RUNNER_TEMP/leaders-raw.json" public/leaders.json
       - run: npm run leaders:paper # paper strategy on the new list: Yahoo daily bars, moves the paper book forward
+      - name: Confluence shadow list (record only, src/lib/confluence.ts)
+        run: |
+          # latest KV backup (written 20:00 UTC) so Atlas's closed trades get their confluence label
+          if git fetch --depth=1 origin backups; then
+            LAST=$(git ls-tree -d --name-only FETCH_HEAD backups/ | sort | tail -1)
+            [ -n "$LAST" ] && git show "FETCH_HEAD:$LAST/practice.json" > "$RUNNER_TEMP/practice.json" || true
+          fi
+          npm run confluence -- "$RUNNER_TEMP/leaders-raw.json" "$RUNNER_TEMP/practice.json" || echo "confluence failed; the old file is kept"
       - name: Commit result
         run: |
           git config user.email "replay@stock-predict"
           git config user.name "Atlas Leaders"
-          git add public/leaders.json public/leaders-paper.json
+          git add public/leaders.json public/leaders-paper.json public/confluence.json
           git diff --cached --quiet && exit 0
           git commit -m "Atlas leaders $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do

@@ -1,0 +1,4520 @@
+{
+ "generated": "2026-12-14T04:22:14.818Z",
+ "asOf": "2026-12-11",
+ "shadowOnly": true,
+ "regime": false,
+ "today": {
+  "day": "2026-12-11",
+  "scored": 652,
+  "counts": [
+   205,
+   124,
+   127,
+   151,
+   39,
+   5,
+   1,
+   0,
+   0
+  ],
+  "picks": [
+   {
+    "symbol": "ULCC",
+    "n": 6,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "close": 9.17,
+    "stop": 7.91,
+    "rs": 97
+   },
+   {
+    "symbol": "LIND",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "catalyst",
+     "nearHigh"
+    ],
+    "close": 40.37,
+    "stop": 37.93,
+    "rs": 99
+   },
+   {
+    "symbol": "NAVN",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "close": 32.21,
+    "stop": 28.41,
+    "rs": 99
+   },
+   {
+    "symbol": "VAC",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "close": 127.36,
+    "stop": 117.92,
+    "rs": 96
+   },
+   {
+    "symbol": "RELY",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "close": 25.34,
+    "stop": 23.04,
+    "rs": 92
+   },
+   {
+    "symbol": "CPA",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "close": 158.18,
+    "stop": 147.74,
+    "rs": 86
+   }
+  ]
+ },
+ "history": [
+  {
+   "day": "2026-12-11",
+   "scored": 652,
+   "counts": [
+    205,
+    124,
+    127,
+    151,
+    39,
+    5,
+    1,
+    0,
+    0
+   ],
+   "picks": [
+    {
+     "symbol": "ULCC",
+     "n": 6,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "volume",
+      "catalyst",
+      "nearHigh"
+     ],
+     "close": 9.17,
+     "stop": 7.91,
+     "rs": 97
+    },
+    {
+     "symbol": "LIND",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "catalyst",
+      "nearHigh"
+     ],
+     "close": 40.37,
+     "stop": 37.93,
+     "rs": 99
+    },
+    {
+     "symbol": "NAVN",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "volume",
+      "catalyst",
+      "nearHigh"
+     ],
+     "close": 32.21,
+     "stop": 28.41,
+     "rs": 99
+    },
+    {
+     "symbol": "VAC",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "volume",
+      "catalyst",
+      "nearHigh"
+     ],
+     "close": 127.36,
+     "stop": 117.92,
+     "rs": 96
+    },
+    {
+     "symbol": "RELY",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "volume",
+      "nearHigh"
+     ],
+     "close": 25.34,
+     "stop": 23.04,
+     "rs": 92
+    },
+    {
+     "symbol": "CPA",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "volume",
+      "nearHigh"
+     ],
+     "close": 158.18,
+     "stop": 147.74,
+     "rs": 86
+    }
+   ]
+  }
+ ],
+ "graded": {
+  "h10": {
+   "n": 0,
+   "winRate": 0,
+   "profitFactor": 0,
+   "expectancy": 0,
+   "avgR": 0,
+   "avgDays": 0,
+   "avgVsSpy": 0
+  },
+  "h21": {
+   "n": 0,
+   "winRate": 0,
+   "profitFactor": 0,
+   "expectancy": 0,
+   "avgR": 0,
+   "avgDays": 0,
+   "avgVsSpy": 0
+  }
+ },
+ "ledger": {
+  "rows": [
+   {
+    "id": "mvjlyqdv0",
+    "symbol": "KSS",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 3.68,
+    "forward": false
+   },
+   {
+    "id": "mvjllrda7",
+    "symbol": "WCN",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 2.51,
+    "forward": false
+   },
+   {
+    "id": "mvjm4zey3",
+    "symbol": "BMI",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -2.23,
+    "forward": false
+   },
+   {
+    "id": "mvjllrdae",
+    "symbol": "TSLA",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1,
+    "forward": false
+   },
+   {
+    "id": "mvjl2exlb",
+    "symbol": "PG",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 0.59,
+    "forward": false
+   },
+   {
+    "id": "mvjl2exlh",
+    "symbol": "QGEN",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -0.36,
+    "forward": false
+   },
+   {
+    "id": "mvjpw0pd2",
+    "symbol": "ZG",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1.34,
+    "forward": false
+   },
+   {
+    "id": "mvjls55d0",
+    "symbol": "ZGN",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.15,
+    "forward": false
+   },
+   {
+    "id": "mvjls55d5",
+    "symbol": "CELC",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.75,
+    "forward": false
+   },
+   {
+    "id": "mvjm4zey6",
+    "symbol": "SPOT",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.02,
+    "forward": false
+   },
+   {
+    "id": "mvjrhwes0",
+    "symbol": "BL",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": -1.37,
+    "forward": false
+   },
+   {
+    "id": "mvjnxbzj1",
+    "symbol": "CSGP",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.3,
+    "forward": false
+   },
+   {
+    "id": "mvjnqx9z4",
+    "symbol": "RTO",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.4,
+    "forward": false
+   },
+   {
+    "id": "mvjn7l0k5",
+    "symbol": "FSV",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.13,
+    "forward": false
+   },
+   {
+    "id": "mvjnxbzj3",
+    "symbol": "QXO",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1.37,
+    "forward": false
+   },
+   {
+    "id": "mvjon4tj1",
+    "symbol": "LEN",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.18,
+    "forward": false
+   },
+   {
+    "id": "mvjoa5dx2",
+    "symbol": "POOL",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.28,
+    "forward": false
+   },
+   {
+    "id": "mvjotgr42",
+    "symbol": "AAL",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.09,
+    "forward": false
+   },
+   {
+    "id": "mvjpj5tk0",
+    "symbol": "Z",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.62,
+    "forward": false
+   },
+   {
+    "id": "mvjppljh1",
+    "symbol": "BOBS",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.39,
+    "forward": false
+   },
+   {
+    "id": "mvjpcqln0",
+    "symbol": "MNDY",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.19,
+    "forward": false
+   },
+   {
+    "id": "mvjpcqln2",
+    "symbol": "KSS",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.75,
+    "forward": false
+   },
+   {
+    "id": "mvjpw0pd4",
+    "symbol": "ALLE",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": -0.03,
+    "forward": false
+   },
+   {
+    "id": "mvjs16ko1",
+    "symbol": "ZGN",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.43,
+    "forward": false
+   },
+   {
+    "id": "mvjqs6d41",
+    "symbol": "ROP",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.12,
+    "forward": false
+   },
+   {
+    "id": "mvjqfbxr1",
+    "symbol": "WCN",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 1.59,
+    "forward": false
+   },
+   {
+    "id": "mvjvs7rc7",
+    "symbol": "MNDY",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1.12,
+    "forward": false
+   },
+   {
+    "id": "mvjucrtp1",
+    "symbol": "CNXC",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 2.6,
+    "forward": false
+   },
+   {
+    "id": "mvjrocqd1",
+    "symbol": "PG",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -0.25,
+    "forward": false
+   },
+   {
+    "id": "mvjrocqd4",
+    "symbol": "QGEN",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 0.01,
+    "forward": false
+   },
+   {
+    "id": "mvjs16ko4",
+    "symbol": "CELC",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.64,
+    "forward": false
+   },
+   {
+    "id": "mvjski5c3",
+    "symbol": "AAPL",
+    "day": "2026-10-22",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 0.53,
+    "forward": false
+   },
+   {
+    "id": "mvjxe39k0",
+    "symbol": "CNXC",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.61,
+    "forward": false
+   },
+   {
+    "id": "mvjv2ice0",
+    "symbol": "BMI",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 3.35,
+    "forward": false
+   },
+   {
+    "id": "mvjupo0c4",
+    "symbol": "POOL",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 2.83,
+    "forward": false
+   },
+   {
+    "id": "mvjvs7rca",
+    "symbol": "KSS",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.16,
+    "forward": false
+   },
+   {
+    "id": "mvjwbjat1",
+    "symbol": "ALLE",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": 1.5,
+    "forward": false
+   },
+   {
+    "id": "mvjski5c1",
+    "symbol": "SPOT",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.33,
+    "forward": false
+   },
+   {
+    "id": "mvjwuvqs4",
+    "symbol": "WCN",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -0.33,
+    "forward": false
+   },
+   {
+    "id": "mvjwuvqs1",
+    "symbol": "ROP",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.44,
+    "forward": false
+   },
+   {
+    "id": "mvjv8y5d4",
+    "symbol": "AAL",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.18,
+    "forward": false
+   },
+   {
+    "id": "mvjt3u3h1",
+    "symbol": "BL",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": 0.81,
+    "forward": false
+   },
+   {
+    "id": "mvjt3u3h3",
+    "symbol": "ZG",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.14,
+    "forward": false
+   },
+   {
+    "id": "mvjucrtp4",
+    "symbol": "CSGP",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.75,
+    "forward": false
+   },
+   {
+    "id": "mvjucrtp7",
+    "symbol": "RTO",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.32,
+    "forward": false
+   },
+   {
+    "id": "mvjucrtpa",
+    "symbol": "FSV",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": 1.44,
+    "forward": false
+   },
+   {
+    "id": "mvjupo0c1",
+    "symbol": "LEN",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.29,
+    "forward": false
+   },
+   {
+    "id": "mvjvs7rc1",
+    "symbol": "Z",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1,
+    "forward": false
+   },
+   {
+    "id": "mvjvs7rc4",
+    "symbol": "BOBS",
+    "day": "2026-10-22",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.31,
+    "forward": false
+   },
+   {
+    "id": "mvjwodgg1",
+    "symbol": "RIG",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mvjx187j1",
+    "symbol": "MNDY",
+    "day": "2026-10-22",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.38,
+    "forward": false
+   },
+   {
+    "id": "mvjxxeg61",
+    "symbol": "PG",
+    "day": "2026-10-22",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -0.39,
+    "forward": false
+   },
+   {
+    "id": "mvpc99ui0",
+    "symbol": "LQDA",
+    "day": "2026-10-26",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -4.08,
+    "forward": false
+   },
+   {
+    "id": "mvpatu781",
+    "symbol": "NOK",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 2.57,
+    "forward": false
+   },
+   {
+    "id": "mvpcyzi82",
+    "symbol": "ORKA",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 4.59,
+    "forward": false
+   },
+   {
+    "id": "mvpb6qsp0",
+    "symbol": "ERAS",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.63,
+    "forward": false
+   },
+   {
+    "id": "mvpgwgn00",
+    "symbol": "NN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.22,
+    "forward": false
+   },
+   {
+    "id": "mvphslad1",
+    "symbol": "NN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 6.81,
+    "forward": false
+   },
+   {
+    "id": "mvpg6pgq1",
+    "symbol": "ORKA",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.71,
+    "forward": false
+   },
+   {
+    "id": "mvpcskj10",
+    "symbol": "TENB",
+    "day": "2026-10-26",
+    "n": 3,
+    "factors": [
+     "trend",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": 0.33,
+    "forward": false
+   },
+   {
+    "id": "mvpcm4431",
+    "symbol": "LEGN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.42,
+    "forward": false
+   },
+   {
+    "id": "mvpdv4wn0",
+    "symbol": "VICR",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 2.92,
+    "forward": false
+   },
+   {
+    "id": "mvpdi9fv2",
+    "symbol": "TSLA",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.05,
+    "forward": false
+   },
+   {
+    "id": "mvpf44v10",
+    "symbol": "RRC",
+    "day": "2026-10-26",
+    "n": 3,
+    "factors": [
+     "trend",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": 1.13,
+    "forward": false
+   },
+   {
+    "id": "mvpf44v12",
+    "symbol": "SGRY",
+    "day": "2026-10-26",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.42,
+    "forward": false
+   },
+   {
+    "id": "mvph9azu1",
+    "symbol": "ERAS",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.74,
+    "forward": false
+   },
+   {
+    "id": "mvpiv65k0",
+    "symbol": "NN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -4.82,
+    "forward": false
+   },
+   {
+    "id": "mvpljmvd0",
+    "symbol": "VSAT",
+    "day": "2026-10-26",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -2.06,
+    "forward": false
+   },
+   {
+    "id": "mvpjxrbu4",
+    "symbol": "TSLA",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.89,
+    "forward": false
+   },
+   {
+    "id": "mvpljmvd3",
+    "symbol": "RRC",
+    "day": "2026-10-26",
+    "n": 3,
+    "factors": [
+     "trend",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": -0.31,
+    "forward": false
+   },
+   {
+    "id": "mvpiv65k8",
+    "symbol": "ORKA",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.15,
+    "forward": false
+   },
+   {
+    "id": "mvpjxrbu1",
+    "symbol": "VICR",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.07,
+    "forward": false
+   },
+   {
+    "id": "mvpl0c9f0",
+    "symbol": "INIO",
+    "day": "2026-10-26",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.22,
+    "forward": false
+   },
+   {
+    "id": "mvpiv65k3",
+    "symbol": "TENB",
+    "day": "2026-10-26",
+    "n": 3,
+    "factors": [
+     "trend",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": 0.9,
+    "forward": false
+   },
+   {
+    "id": "mvpktwxm0",
+    "symbol": "NOK",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.9,
+    "forward": false
+   },
+   {
+    "id": "mvpiv65k6",
+    "symbol": "LEGN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.56,
+    "forward": false
+   },
+   {
+    "id": "mvpnot4o2",
+    "symbol": "NN",
+    "day": "2026-10-26",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.78,
+    "forward": false
+   },
+   {
+    "id": "mvqq9nsh0",
+    "symbol": "TSLA",
+    "day": "2026-10-27",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": 1.81,
+    "forward": false
+   },
+   {
+    "id": "mvqrvjmu0",
+    "symbol": "USAR",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 4.08,
+    "forward": false
+   },
+   {
+    "id": "mvqw5uyj0",
+    "symbol": "CHRN",
+    "day": "2026-10-27",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.97,
+    "forward": false
+   },
+   {
+    "id": "mvqrvjmu2",
+    "symbol": "STLA",
+    "day": "2026-10-27",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.26,
+    "forward": false
+   },
+   {
+    "id": "mvqtnuco1",
+    "symbol": "PII",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.38,
+    "forward": false
+   },
+   {
+    "id": "mvqxrqzo0",
+    "symbol": "EQPT",
+    "day": "2026-10-27",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.3,
+    "forward": false
+   },
+   {
+    "id": "mvqvmk8d0",
+    "symbol": "TSLA",
+    "day": "2026-10-27",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": 0.08,
+    "forward": false
+   },
+   {
+    "id": "mvqw5uyj2",
+    "symbol": "USAR",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.2,
+    "forward": false
+   },
+   {
+    "id": "mvqwir042",
+    "symbol": "NOK",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mvqwir040",
+    "symbol": "LEU",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.06,
+    "forward": false
+   },
+   {
+    "id": "mvqxlc2l0",
+    "symbol": "CHRN",
+    "day": "2026-10-27",
+    "n": -1,
+    "factors": [],
+    "retPct": 2,
+    "forward": false
+   },
+   {
+    "id": "mvr221u11",
+    "symbol": "TSLA",
+    "day": "2026-10-27",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mvqxrqzo2",
+    "symbol": "KNSA",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.29,
+    "forward": false
+   },
+   {
+    "id": "mvr2lc861",
+    "symbol": "USAR",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 1.93,
+    "forward": false
+   },
+   {
+    "id": "mvr2lc864",
+    "symbol": "NOK",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.07,
+    "forward": false
+   },
+   {
+    "id": "mvr2rrbd1",
+    "symbol": "LEU",
+    "day": "2026-10-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.66,
+    "forward": false
+   },
+   {
+    "id": "mvs5pig9a",
+    "symbol": "TSLA",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": -0.71,
+    "forward": false
+   },
+   {
+    "id": "mvs5pig92",
+    "symbol": "TEX",
+    "day": "2026-10-28",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.89,
+    "forward": false
+   },
+   {
+    "id": "mvs62din1",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 3.74,
+    "forward": false
+   },
+   {
+    "id": "mvs5pig96",
+    "symbol": "EVR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -1.73,
+    "forward": false
+   },
+   {
+    "id": "mvs5pig90",
+    "symbol": "SKHY",
+    "day": "2026-10-28",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.79,
+    "forward": false
+   },
+   {
+    "id": "mvs5pig98",
+    "symbol": "LH",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -1.6,
+    "forward": false
+   },
+   {
+    "id": "mvs691xn8",
+    "symbol": "SDGR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "trend",
+     "regime"
+    ],
+    "retPct": 4.14,
+    "forward": false
+   },
+   {
+    "id": "mvs691xn4",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 4.24,
+    "forward": false
+   },
+   {
+    "id": "mvs6yifl0",
+    "symbol": "EAT",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 3.88,
+    "forward": false
+   },
+   {
+    "id": "mvs8dyzc0",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 4.75,
+    "forward": false
+   },
+   {
+    "id": "mvs691xn6",
+    "symbol": "SKHY",
+    "day": "2026-10-28",
+    "n": -1,
+    "factors": [],
+    "retPct": 3.58,
+    "forward": false
+   },
+   {
+    "id": "mvs8dyzc2",
+    "symbol": "TXG",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "trend",
+     "regime"
+    ],
+    "retPct": -2.2,
+    "forward": false
+   },
+   {
+    "id": "mvs691xna",
+    "symbol": "EVR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -0.18,
+    "forward": false
+   },
+   {
+    "id": "mvs6s34u1",
+    "symbol": "SDGR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "trend",
+     "regime"
+    ],
+    "retPct": 0.89,
+    "forward": false
+   },
+   {
+    "id": "mvs9gnaz2",
+    "symbol": "EAT",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -1.46,
+    "forward": false
+   },
+   {
+    "id": "mvs9zvi51",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 4.07,
+    "forward": false
+   },
+   {
+    "id": "mvsgfbp41",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -2.14,
+    "forward": false
+   },
+   {
+    "id": "mvsb2ezr2",
+    "symbol": "SKHY",
+    "day": "2026-10-28",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.61,
+    "forward": false
+   },
+   {
+    "id": "mvsbfa8f0",
+    "symbol": "BEAM",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 1.77,
+    "forward": false
+   },
+   {
+    "id": "mvsblp531",
+    "symbol": "TXG",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "trend",
+     "regime"
+    ],
+    "retPct": -1.55,
+    "forward": false
+   },
+   {
+    "id": "mvsfw10r1",
+    "symbol": "EAT",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -1.59,
+    "forward": false
+   },
+   {
+    "id": "mvscoau51",
+    "symbol": "EVR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 0.51,
+    "forward": false
+   },
+   {
+    "id": "mvsd7kpi3",
+    "symbol": "TSLA",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": 0.44,
+    "forward": false
+   },
+   {
+    "id": "mvsgyml51",
+    "symbol": "GMAB",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "trend",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -2,
+    "forward": false
+   },
+   {
+    "id": "mvsgyml53",
+    "symbol": "VRT",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": -0.34,
+    "forward": false
+   },
+   {
+    "id": "mvsd7kpi1",
+    "symbol": "SDGR",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "trend",
+     "regime"
+    ],
+    "retPct": 1.41,
+    "forward": false
+   },
+   {
+    "id": "mvshhwis4",
+    "symbol": "BEAM",
+    "day": "2026-10-28",
+    "n": 2,
+    "factors": [
+     "volume",
+     "regime"
+    ],
+    "retPct": 1.05,
+    "forward": false
+   },
+   {
+    "id": "mvsh51p41",
+    "symbol": "BLCO",
+    "day": "2026-10-28",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.86,
+    "forward": false
+   },
+   {
+    "id": "mvshhwis1",
+    "symbol": "SKHY",
+    "day": "2026-10-28",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.58,
+    "forward": false
+   },
+   {
+    "id": "mvsglr2v0",
+    "symbol": "FLEX",
+    "day": "2026-10-28",
+    "n": 3,
+    "factors": [
+     "volume",
+     "catalyst",
+     "regime"
+    ],
+    "retPct": -0.56,
+    "forward": false
+   },
+   {
+    "id": "mvtlbtqx0",
+    "symbol": "INSM",
+    "day": "2026-10-29",
+    "n": 3,
+    "factors": [
+     "volume",
+     "tight",
+     "regime"
+    ],
+    "retPct": 3.96,
+    "forward": false
+   },
+   {
+    "id": "mvtod6792",
+    "symbol": "INSM",
+    "day": "2026-10-29",
+    "n": 3,
+    "factors": [
+     "volume",
+     "tight",
+     "regime"
+    ],
+    "retPct": -2.2,
+    "forward": false
+   },
+   {
+    "id": "mvtl5d0q7",
+    "symbol": "TSLA",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.42,
+    "forward": false
+   },
+   {
+    "id": "mvtl5d0q5",
+    "symbol": "PCG",
+    "day": "2026-10-29",
+    "n": 2,
+    "factors": [
+     "tight",
+     "regime"
+    ],
+    "retPct": -0.18,
+    "forward": false
+   },
+   {
+    "id": "mvtm1kah0",
+    "symbol": "FTAI",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 2.25,
+    "forward": false
+   },
+   {
+    "id": "mvtlone81",
+    "symbol": "CVNA",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.65,
+    "forward": false
+   },
+   {
+    "id": "mvtmr98u1",
+    "symbol": "NCLH",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 2.17,
+    "forward": false
+   },
+   {
+    "id": "mvts44nt0",
+    "symbol": "PGEN",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.53,
+    "forward": false
+   },
+   {
+    "id": "mvtu2vm01",
+    "symbol": "INSM",
+    "day": "2026-10-29",
+    "n": 3,
+    "factors": [
+     "volume",
+     "tight",
+     "regime"
+    ],
+    "retPct": -1.93,
+    "forward": false
+   },
+   {
+    "id": "mvtu9b9p2",
+    "symbol": "PGEN",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.09,
+    "forward": false
+   },
+   {
+    "id": "mvtrkvs16",
+    "symbol": "TSLA",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.31,
+    "forward": false
+   },
+   {
+    "id": "mvtrkvs11",
+    "symbol": "GKOS",
+    "day": "2026-10-29",
+    "n": 4,
+    "factors": [
+     "trend",
+     "volume",
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": 0.89,
+    "forward": false
+   },
+   {
+    "id": "mvts44nt5",
+    "symbol": "FTAI",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.73,
+    "forward": false
+   },
+   {
+    "id": "mvts44nt2",
+    "symbol": "BHC",
+    "day": "2026-10-29",
+    "n": -1,
+    "factors": [],
+    "retPct": 3.26,
+    "forward": false
+   },
+   {
+    "id": "mvttqfff0",
+    "symbol": "ADT",
+    "day": "2026-10-29",
+    "n": 4,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst",
+     "regime"
+    ],
+    "retPct": -0.45,
+    "forward": false
+   },
+   {
+    "id": "mvtsnfdh0",
+    "symbol": "CVNA",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.05,
+    "forward": false
+   },
+   {
+    "id": "mvtt6q0j1",
+    "symbol": "NCLH",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.48,
+    "forward": false
+   },
+   {
+    "id": "mvtw1nc41",
+    "symbol": "INSM",
+    "day": "2026-10-29",
+    "n": 3,
+    "factors": [
+     "volume",
+     "tight",
+     "regime"
+    ],
+    "retPct": 2.08,
+    "forward": false
+   },
+   {
+    "id": "mvvarqo54",
+    "symbol": "VLTO",
+    "day": "2026-10-30",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -0.9,
+    "forward": false
+   },
+   {
+    "id": "mvvarqo52",
+    "symbol": "OLN",
+    "day": "2026-10-30",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1.49,
+    "forward": false
+   },
+   {
+    "id": "mvvbb10q2",
+    "symbol": "VLTO",
+    "day": "2026-10-30",
+    "n": 2,
+    "factors": [
+     "regime",
+     "nearHigh"
+    ],
+    "retPct": -1.12,
+    "forward": false
+   },
+   {
+    "id": "mvvbb10q0",
+    "symbol": "GDDY",
+    "day": "2026-10-30",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 1.81,
+    "forward": false
+   },
+   {
+    "id": "mvvd3bpi0",
+    "symbol": "BTSG",
+    "day": "2026-10-30",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "regime"
+    ],
+    "retPct": 1.11,
+    "forward": false
+   },
+   {
+    "id": "mvvc0qqc0",
+    "symbol": "CBOE",
+    "day": "2026-10-30",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 0.38,
+    "forward": false
+   },
+   {
+    "id": "mvvcwwk90",
+    "symbol": "AZN",
+    "day": "2026-10-30",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "regime"
+    ],
+    "retPct": -0.23,
+    "forward": false
+   },
+   {
+    "id": "mvzd1xrd8",
+    "symbol": "TSLA",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.24,
+    "forward": false
+   },
+   {
+    "id": "mvzd1xrd0",
+    "symbol": "HSAI",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.72,
+    "forward": false
+   },
+   {
+    "id": "mvzd1xrd2",
+    "symbol": "MAR",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "nearHigh"
+    ],
+    "retPct": -1.32,
+    "forward": false
+   },
+   {
+    "id": "mvtl5d0q2",
+    "symbol": "CVNA",
+    "day": "2026-10-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": 10.56,
+    "forward": false
+   },
+   {
+    "id": "mvzf0oce0",
+    "symbol": "VSEC",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.8,
+    "forward": false
+   },
+   {
+    "id": "mvzeu8tz1",
+    "symbol": "NVDA",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.2,
+    "forward": false
+   },
+   {
+    "id": "mvzf74873",
+    "symbol": "MSFT",
+    "day": "2026-11-02",
+    "n": 2,
+    "factors": [
+     "trend",
+     "nearHigh"
+    ],
+    "retPct": -0.99,
+    "forward": false
+   },
+   {
+    "id": "mvzeu8tz5",
+    "symbol": "SPY",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "nearHigh"
+    ],
+    "retPct": -0.49,
+    "forward": false
+   },
+   {
+    "id": "mvzd1xrd4",
+    "symbol": "COMP",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": 3.51,
+    "forward": false
+   },
+   {
+    "id": "mvzdy3xl0",
+    "symbol": "TEM",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": 5.52,
+    "forward": false
+   },
+   {
+    "id": "mvzg38zz0",
+    "symbol": "PENN",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.56,
+    "forward": false
+   },
+   {
+    "id": "mvzd1xrd6",
+    "symbol": "GDDY",
+    "day": "2026-11-02",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -0.26,
+    "forward": false
+   },
+   {
+    "id": "mvzhc9l12",
+    "symbol": "SPY",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "nearHigh"
+    ],
+    "retPct": -0.47,
+    "forward": false
+   },
+   {
+    "id": "mvzhiqrc1",
+    "symbol": "COMP",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.84,
+    "forward": false
+   },
+   {
+    "id": "mvzdl8dl0",
+    "symbol": "CPRI",
+    "day": "2026-11-02",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 2.61,
+    "forward": false
+   },
+   {
+    "id": "mvzdl8dl4",
+    "symbol": "AMZN",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.1,
+    "forward": false
+   },
+   {
+    "id": "mvzehdrf0",
+    "symbol": "GPGI",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.8,
+    "forward": false
+   },
+   {
+    "id": "mvzdro2b0",
+    "symbol": "MHK",
+    "day": "2026-11-02",
+    "n": 4,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 0.88,
+    "forward": false
+   },
+   {
+    "id": "mvzdl8dl2",
+    "symbol": "XPEV",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": 0,
+    "forward": false
+   },
+   {
+    "id": "mvziy59c0",
+    "symbol": "TEM",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": -2.98,
+    "forward": false
+   },
+   {
+    "id": "mvzeu8tz3",
+    "symbol": "TSLA",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.12,
+    "forward": false
+   },
+   {
+    "id": "mvzf74871",
+    "symbol": "MGRC",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.62,
+    "forward": false
+   },
+   {
+    "id": "mvzhc9l10",
+    "symbol": "NVDA",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.72,
+    "forward": false
+   },
+   {
+    "id": "mvzgmjon0",
+    "symbol": "PHIN",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": 1.12,
+    "forward": false
+   },
+   {
+    "id": "mvzjhf8p1",
+    "symbol": "PENN",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.06,
+    "forward": false
+   },
+   {
+    "id": "mvzk0q114",
+    "symbol": "AMZN",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.04,
+    "forward": false
+   },
+   {
+    "id": "mvzl3bbf4",
+    "symbol": "TSLA",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.03,
+    "forward": false
+   },
+   {
+    "id": "mvzjhf8p4",
+    "symbol": "GDDY",
+    "day": "2026-11-02",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -1.14,
+    "forward": false
+   },
+   {
+    "id": "mvzm5vpr0",
+    "symbol": "ACCO",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.31,
+    "forward": false
+   },
+   {
+    "id": "mvzkdlbd5",
+    "symbol": "XPEV",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -1,
+    "forward": false
+   },
+   {
+    "id": "mvzk0q111",
+    "symbol": "CPRI",
+    "day": "2026-11-02",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -1.72,
+    "forward": false
+   },
+   {
+    "id": "mvzpqhb60",
+    "symbol": "SRAD",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.26,
+    "forward": false
+   },
+   {
+    "id": "mvzkdlbd2",
+    "symbol": "MHK",
+    "day": "2026-11-02",
+    "n": 4,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -0.81,
+    "forward": false
+   },
+   {
+    "id": "mvzohgr00",
+    "symbol": "PHIN",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.57,
+    "forward": false
+   },
+   {
+    "id": "mvzlml3f1",
+    "symbol": "MGRC",
+    "day": "2026-11-02",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.89,
+    "forward": false
+   },
+   {
+    "id": "mvzl3bbf1",
+    "symbol": "TEM",
+    "day": "2026-11-02",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": -0.23,
+    "forward": false
+   },
+   {
+    "id": "mvzp0rcg0",
+    "symbol": "SAM",
+    "day": "2026-11-02",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.6,
+    "forward": false
+   },
+   {
+    "id": "mvvarqo50",
+    "symbol": "GDDY",
+    "day": "2026-10-30",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -3.08,
+    "forward": false
+   },
+   {
+    "id": "mw0sht6m0",
+    "symbol": "TAP",
+    "day": "2026-11-03",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -1.66,
+    "forward": false
+   },
+   {
+    "id": "mw0t13fd6",
+    "symbol": "GPK",
+    "day": "2026-11-03",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": 4.66,
+    "forward": false
+   },
+   {
+    "id": "mw0t13fd4",
+    "symbol": "BETA",
+    "day": "2026-11-03",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.27,
+    "forward": false
+   },
+   {
+    "id": "mw0t13fd2",
+    "symbol": "CIFR",
+    "day": "2026-11-03",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": 2.32,
+    "forward": false
+   },
+   {
+    "id": "mw0t13fd8",
+    "symbol": "TAP",
+    "day": "2026-11-03",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": 0.59,
+    "forward": false
+   },
+   {
+    "id": "mw0t7iqg0",
+    "symbol": "HUT",
+    "day": "2026-11-03",
+    "n": 0,
+    "factors": [],
+    "retPct": 3.16,
+    "forward": false
+   },
+   {
+    "id": "mw0tkdui0",
+    "symbol": "BE",
+    "day": "2026-11-03",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.67,
+    "forward": false
+   },
+   {
+    "id": "mw0vpjms2",
+    "symbol": "BETA",
+    "day": "2026-11-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 2.16,
+    "forward": false
+   },
+   {
+    "id": "mw11lqpg0",
+    "symbol": "TBBB",
+    "day": "2026-11-03",
+    "n": 2,
+    "factors": [
+     "trend",
+     "nearHigh"
+    ],
+    "retPct": -1.84,
+    "forward": false
+   },
+   {
+    "id": "mw0xup2i0",
+    "symbol": "NVDA",
+    "day": "2026-11-03",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.77,
+    "forward": false
+   },
+   {
+    "id": "mw0ztgay0",
+    "symbol": "FISV",
+    "day": "2026-11-03",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": 0.88,
+    "forward": false
+   },
+   {
+    "id": "mw14tgyq0",
+    "symbol": "AMZN",
+    "day": "2026-11-03",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -0.53,
+    "forward": false
+   },
+   {
+    "id": "mw12ob430",
+    "symbol": "ACB",
+    "day": "2026-11-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.02,
+    "forward": false
+   },
+   {
+    "id": "mw14a6uh0",
+    "symbol": "CADL",
+    "day": "2026-11-03",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.38,
+    "forward": false
+   },
+   {
+    "id": "mw11ylm30",
+    "symbol": "EVER",
+    "day": "2026-11-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.5,
+    "forward": false
+   },
+   {
+    "id": "mw12hvi80",
+    "symbol": "CIFR",
+    "day": "2026-11-03",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": 1.93,
+    "forward": false
+   },
+   {
+    "id": "mw27xntu8",
+    "symbol": "CADL",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 3.56,
+    "forward": false
+   },
+   {
+    "id": "mw28gyai0",
+    "symbol": "AMD",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -2.53,
+    "forward": false
+   },
+   {
+    "id": "mw28nd9a3",
+    "symbol": "CADL",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.27,
+    "forward": false
+   },
+   {
+    "id": "mw27xntu2",
+    "symbol": "SIBN",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 4.14,
+    "forward": false
+   },
+   {
+    "id": "mw28gyai8",
+    "symbol": "FSLR",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -2.74,
+    "forward": false
+   },
+   {
+    "id": "mw2am4680",
+    "symbol": "ARRY",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.65,
+    "forward": false
+   },
+   {
+    "id": "mw28gyaic",
+    "symbol": "RUN",
+    "day": "2026-11-04",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -2.9,
+    "forward": false
+   },
+   {
+    "id": "mw27xntu4",
+    "symbol": "TBBB",
+    "day": "2026-11-04",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 2.74,
+    "forward": false
+   },
+   {
+    "id": "mw29jixa4",
+    "symbol": "SPY",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "nearHigh"
+    ],
+    "retPct": -0.58,
+    "forward": false
+   },
+   {
+    "id": "mw27xntu6",
+    "symbol": "EVER",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 5,
+    "forward": false
+   },
+   {
+    "id": "mw27xntua",
+    "symbol": "BLZE",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 4.56,
+    "forward": false
+   },
+   {
+    "id": "mw2b5e5x4",
+    "symbol": "RUN",
+    "day": "2026-11-04",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -3.01,
+    "forward": false
+   },
+   {
+    "id": "mw28gyai2",
+    "symbol": "MSFT",
+    "day": "2026-11-04",
+    "n": 2,
+    "factors": [
+     "trend",
+     "nearHigh"
+    ],
+    "retPct": 0.8,
+    "forward": false
+   },
+   {
+    "id": "mw28gyai4",
+    "symbol": "AMZN",
+    "day": "2026-11-04",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.21,
+    "forward": false
+   },
+   {
+    "id": "mw28gyai6",
+    "symbol": "RIOT",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": 2.99,
+    "forward": false
+   },
+   {
+    "id": "mw28gyaia",
+    "symbol": "LQDA",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": 5.45,
+    "forward": false
+   },
+   {
+    "id": "mw2a2tm03",
+    "symbol": "FSLR",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -1.57,
+    "forward": false
+   },
+   {
+    "id": "mw2a990j0",
+    "symbol": "CSIQ",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.03,
+    "forward": false
+   },
+   {
+    "id": "mw2ayyqa1",
+    "symbol": "MDLN",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": 1.46,
+    "forward": false
+   },
+   {
+    "id": "mw2cku9k0",
+    "symbol": "HELE",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.93,
+    "forward": false
+   },
+   {
+    "id": "mw2bv46z0",
+    "symbol": "FLNC",
+    "day": "2026-11-04",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.64,
+    "forward": false
+   },
+   {
+    "id": "mw2c7z820",
+    "symbol": "SPY",
+    "day": "2026-11-04",
+    "n": 1,
+    "factors": [
+     "nearHigh"
+    ],
+    "retPct": 0.18,
+    "forward": false
+   },
+   {
+    "id": "mw2ceekg0",
+    "symbol": "NXT",
+    "day": "2026-11-04",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 0.15,
+    "forward": false
+   },
+   {
+    "id": "mw2k9c2i0",
+    "symbol": "HELE",
+    "day": "2026-11-04",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.14,
+    "forward": false
+   },
+   {
+    "id": "mw27xntu0",
+    "symbol": "MSFT",
+    "day": "2026-11-04",
+    "n": 2,
+    "factors": [
+     "trend",
+     "nearHigh"
+    ],
+    "retPct": -4.79,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0ga",
+    "symbol": "FLYW",
+    "day": "2026-11-05",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -2.84,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0g6",
+    "symbol": "MSFT",
+    "day": "2026-11-05",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -1.01,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0g4",
+    "symbol": "OPRT",
+    "day": "2026-11-05",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.17,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0g8",
+    "symbol": "ARRY",
+    "day": "2026-11-05",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -5.01,
+    "forward": false
+   },
+   {
+    "id": "mw3razk50",
+    "symbol": "BSY",
+    "day": "2026-11-05",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -2.03,
+    "forward": false
+   },
+   {
+    "id": "mw3ql8lt0",
+    "symbol": "ACAD",
+    "day": "2026-11-05",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "tight"
+    ],
+    "retPct": -1.62,
+    "forward": false
+   },
+   {
+    "id": "mw3nwsvi2",
+    "symbol": "APP",
+    "day": "2026-11-05",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -1.92,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0g2",
+    "symbol": "VRDN",
+    "day": "2026-11-05",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mw3nwsvi7",
+    "symbol": "RYTM",
+    "day": "2026-11-05",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": 0.22,
+    "forward": false
+   },
+   {
+    "id": "mw3r4jyr1",
+    "symbol": "FWONK",
+    "day": "2026-11-05",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": -0.82,
+    "forward": false
+   },
+   {
+    "id": "mw3t9owm0",
+    "symbol": "VYX",
+    "day": "2026-11-05",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.51,
+    "forward": false
+   },
+   {
+    "id": "mw3r4jyr3",
+    "symbol": "FSK",
+    "day": "2026-11-05",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.07,
+    "forward": false
+   },
+   {
+    "id": "mw408h6x0",
+    "symbol": "ARDT",
+    "day": "2026-11-05",
+    "n": -1,
+    "factors": [],
+    "retPct": 1.25,
+    "forward": false
+   },
+   {
+    "id": "mw3z5wd20",
+    "symbol": "APP",
+    "day": "2026-11-05",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": 0.99,
+    "forward": false
+   },
+   {
+    "id": "mw3v20290",
+    "symbol": "ADMA",
+    "day": "2026-11-05",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.79,
+    "forward": false
+   },
+   {
+    "id": "mw3w4kqg0",
+    "symbol": "VERX",
+    "day": "2026-11-05",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.88,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsu8",
+    "symbol": "APP",
+    "day": "2026-11-06",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 5.11,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsua",
+    "symbol": "PTLO",
+    "day": "2026-11-06",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.46,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsu2",
+    "symbol": "ARDT",
+    "day": "2026-11-06",
+    "n": -1,
+    "factors": [],
+    "retPct": 4.54,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsuc",
+    "symbol": "ADMA",
+    "day": "2026-11-06",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -3.06,
+    "forward": false
+   },
+   {
+    "id": "mw54f7un0",
+    "symbol": "CRWV",
+    "day": "2026-11-06",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.74,
+    "forward": false
+   },
+   {
+    "id": "mw58coph0",
+    "symbol": "ARDT",
+    "day": "2026-11-06",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.25,
+    "forward": false
+   },
+   {
+    "id": "mw5869540",
+    "symbol": "FLY",
+    "day": "2026-11-06",
+    "n": 0,
+    "factors": [],
+    "retPct": 6.2,
+    "forward": false
+   },
+   {
+    "id": "mw5f51871",
+    "symbol": "ARDT",
+    "day": "2026-11-06",
+    "n": -1,
+    "factors": [],
+    "retPct": 1.47,
+    "forward": false
+   },
+   {
+    "id": "mw5bxabz0",
+    "symbol": "LION",
+    "day": "2026-11-06",
+    "n": 0,
+    "factors": [],
+    "retPct": 1.28,
+    "forward": false
+   },
+   {
+    "id": "mw52zs5m0",
+    "symbol": "RYTM",
+    "day": "2026-11-06",
+    "n": 0,
+    "factors": [],
+    "retPct": 5.22,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsu4",
+    "symbol": "FWONK",
+    "day": "2026-11-06",
+    "n": 4,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 1.9,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsu6",
+    "symbol": "VCEL",
+    "day": "2026-11-06",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 6.06,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsue",
+    "symbol": "MMYT",
+    "day": "2026-11-06",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": 3.45,
+    "forward": false
+   },
+   {
+    "id": "mw54s39e0",
+    "symbol": "LEU",
+    "day": "2026-11-06",
+    "n": 0,
+    "factors": [],
+    "retPct": 2.57,
+    "forward": false
+   },
+   {
+    "id": "mw52tcsu0",
+    "symbol": "XERS",
+    "day": "2026-11-06",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 12.06,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9v1",
+    "symbol": "VIR",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.75,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9v9",
+    "symbol": "ZLAB",
+    "day": "2026-11-09",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -4.17,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqy6",
+    "symbol": "ABNB",
+    "day": "2026-11-09",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -1.61,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqyc",
+    "symbol": "PAR",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.03,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqy4",
+    "symbol": "FLY",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 5.67,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9v5",
+    "symbol": "TTD",
+    "day": "2026-11-09",
+    "n": 0,
+    "factors": [],
+    "retPct": 3.92,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqya",
+    "symbol": "ARDT",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.56,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqy8",
+    "symbol": "VNT",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 3.11,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqy2",
+    "symbol": "LION",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -2.23,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9v7",
+    "symbol": "CECO",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.4,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9vb",
+    "symbol": "AAL",
+    "day": "2026-11-09",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.43,
+    "forward": false
+   },
+   {
+    "id": "mw9eqs3t1",
+    "symbol": "FLY",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mw9do7f51",
+    "symbol": "ZLAB",
+    "day": "2026-11-09",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -2.02,
+    "forward": false
+   },
+   {
+    "id": "mw9d4wqy0",
+    "symbol": "ETON",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": 5.4,
+    "forward": false
+   },
+   {
+    "id": "mw9dbc9v3",
+    "symbol": "VSEC",
+    "day": "2026-11-09",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": 4.16,
+    "forward": false
+   },
+   {
+    "id": "mw9h8sk00",
+    "symbol": "TIC",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.3,
+    "forward": false
+   },
+   {
+    "id": "mw9gj32i0",
+    "symbol": "TTD",
+    "day": "2026-11-09",
+    "n": 0,
+    "factors": [],
+    "retPct": 0.83,
+    "forward": false
+   },
+   {
+    "id": "mw9edx081",
+    "symbol": "VIR",
+    "day": "2026-11-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.99,
+    "forward": false
+   },
+   {
+    "id": "mw9jdzqi1",
+    "symbol": "JHX",
+    "day": "2026-11-09",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": 0.27,
+    "forward": false
+   },
+   {
+    "id": "mw9oxais1",
+    "symbol": "CECO",
+    "day": "2026-11-09",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -1.68,
+    "forward": false
+   },
+   {
+    "id": "mw9pgkht1",
+    "symbol": "RYTM",
+    "day": "2026-11-09",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -0.38,
+    "forward": false
+   },
+   {
+    "id": "mw3ndi0g0",
+    "symbol": "RYTM",
+    "day": "2026-11-05",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": 4.69,
+    "forward": false
+   },
+   {
+    "id": "mwat41nh0",
+    "symbol": "FG",
+    "day": "2026-11-10",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.12,
+    "forward": false
+   },
+   {
+    "id": "mwat41nh2",
+    "symbol": "PRAX",
+    "day": "2026-11-10",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mwb5fqls0",
+    "symbol": "CLX",
+    "day": "2026-11-10",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": -1.05,
+    "forward": false
+   },
+   {
+    "id": "mwc80m3f4",
+    "symbol": "CSQR",
+    "day": "2026-11-11",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.93,
+    "forward": false
+   },
+   {
+    "id": "mwc9mhbs1",
+    "symbol": "FOSL",
+    "day": "2026-11-11",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mwc80m3f0",
+    "symbol": "TTD",
+    "day": "2026-11-11",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.22,
+    "forward": false
+   },
+   {
+    "id": "mwcjszuz0",
+    "symbol": "CAPR",
+    "day": "2026-11-11",
+    "n": -1,
+    "factors": [],
+    "retPct": 0.36,
+    "forward": false
+   },
+   {
+    "id": "mwckcags0",
+    "symbol": "AZTA",
+    "day": "2026-11-11",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": 1.13,
+    "forward": false
+   },
+   {
+    "id": "mwc80m3f2",
+    "symbol": "PRAX",
+    "day": "2026-11-11",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": 1.95,
+    "forward": false
+   },
+   {
+    "id": "mwdnmw660",
+    "symbol": "DPC",
+    "day": "2026-11-12",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.63,
+    "forward": false
+   },
+   {
+    "id": "mwaskrnd2",
+    "symbol": "PRAX",
+    "day": "2026-11-10",
+    "n": 2,
+    "factors": [
+     "breakout",
+     "volume"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mwdnghod2",
+    "symbol": "ANRO",
+    "day": "2026-11-12",
+    "n": -1,
+    "factors": [],
+    "retPct": 4.75,
+    "forward": false
+   },
+   {
+    "id": "mwdqun1z0",
+    "symbol": "AVEX",
+    "day": "2026-11-12",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.43,
+    "forward": false
+   },
+   {
+    "id": "mwdnghod0",
+    "symbol": "CAPR",
+    "day": "2026-11-12",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.15,
+    "forward": false
+   },
+   {
+    "id": "mwdocnht0",
+    "symbol": "AMD",
+    "day": "2026-11-12",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 2.75,
+    "forward": false
+   },
+   {
+    "id": "mwdoj1jo2",
+    "symbol": "DPC",
+    "day": "2026-11-12",
+    "n": -1,
+    "factors": [],
+    "retPct": 2.37,
+    "forward": false
+   },
+   {
+    "id": "mwf3flwz0",
+    "symbol": "LFTO",
+    "day": "2026-11-13",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.53,
+    "forward": false
+   },
+   {
+    "id": "mwjd7vdz0",
+    "symbol": "CGON",
+    "day": "2026-11-16",
+    "n": 2,
+    "factors": [
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -8.43,
+    "forward": false
+   },
+   {
+    "id": "mwjd7vdz2",
+    "symbol": "LFTO",
+    "day": "2026-11-16",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.51,
+    "forward": false
+   },
+   {
+    "id": "mwjd7vdz6",
+    "symbol": "HAWK",
+    "day": "2026-11-16",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.4,
+    "forward": false
+   },
+   {
+    "id": "mwjd7vdz4",
+    "symbol": "PUBM",
+    "day": "2026-11-16",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.15,
+    "forward": false
+   },
+   {
+    "id": "mwkt70wo0",
+    "symbol": "WWW",
+    "day": "2026-11-17",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.96,
+    "forward": false
+   },
+   {
+    "id": "mwksnqhg0",
+    "symbol": "WWW",
+    "day": "2026-11-17",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.38,
+    "forward": false
+   },
+   {
+    "id": "mwm8zv491",
+    "symbol": "RBLX",
+    "day": "2026-11-18",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.25,
+    "forward": false
+   },
+   {
+    "id": "mwm8mvjp0",
+    "symbol": "BEAM",
+    "day": "2026-11-18",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.4,
+    "forward": false
+   },
+   {
+    "id": "mwnnjflj2",
+    "symbol": "PANW",
+    "day": "2026-11-19",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -2.33,
+    "forward": false
+   },
+   {
+    "id": "mwno2qfz5",
+    "symbol": "AMBA",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.39,
+    "forward": false
+   },
+   {
+    "id": "mwno2qfza",
+    "symbol": "IREN",
+    "day": "2026-11-19",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -2.77,
+    "forward": false
+   },
+   {
+    "id": "mwno2qfz3",
+    "symbol": "PANW",
+    "day": "2026-11-19",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -2.38,
+    "forward": false
+   },
+   {
+    "id": "mwnom0fq2",
+    "symbol": "COHR",
+    "day": "2026-11-19",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -4.25,
+    "forward": false
+   },
+   {
+    "id": "mwnom0fq5",
+    "symbol": "AMBA",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.47,
+    "forward": false
+   },
+   {
+    "id": "mwno2qfz1",
+    "symbol": "RBRK",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.82,
+    "forward": false
+   },
+   {
+    "id": "mwno2qfz7",
+    "symbol": "ZS",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.28,
+    "forward": false
+   },
+   {
+    "id": "mwnpol864",
+    "symbol": "AMBA",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mwnpol866",
+    "symbol": "RBRK",
+    "day": "2026-11-19",
+    "n": 0,
+    "factors": [],
+    "retPct": -2.81,
+    "forward": false
+   },
+   {
+    "id": "mwnnjflj0",
+    "symbol": "WWW",
+    "day": "2026-11-19",
+    "n": 4,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mwnpbqky1",
+    "symbol": "PANW",
+    "day": "2026-11-19",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": 1.93,
+    "forward": false
+   },
+   {
+    "id": "mwp3ikgr0",
+    "symbol": "AXON",
+    "day": "2026-11-20",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.24,
+    "forward": false
+   },
+   {
+    "id": "mwp3ozwd0",
+    "symbol": "BRBR",
+    "day": "2026-11-20",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -3.62,
+    "forward": false
+   },
+   {
+    "id": "mwp2zanj0",
+    "symbol": "BRBR",
+    "day": "2026-11-20",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -11.89,
+    "forward": false
+   },
+   {
+    "id": "mwtdu62k0",
+    "symbol": "KYMR",
+    "day": "2026-11-23",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.46,
+    "forward": false
+   },
+   {
+    "id": "mwtewpkg1",
+    "symbol": "KYMR",
+    "day": "2026-11-23",
+    "n": 0,
+    "factors": [],
+    "retPct": 6.69,
+    "forward": false
+   },
+   {
+    "id": "mwusqowp2",
+    "symbol": "COGT",
+    "day": "2026-11-24",
+    "n": 0,
+    "factors": [],
+    "retPct": -5.6,
+    "forward": false
+   },
+   {
+    "id": "mwusqowp4",
+    "symbol": "INSM",
+    "day": "2026-11-24",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.15,
+    "forward": false
+   },
+   {
+    "id": "mwtdatxh0",
+    "symbol": "ALH",
+    "day": "2026-11-23",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": 4.33,
+    "forward": false
+   },
+   {
+    "id": "mww86iz91",
+    "symbol": "DLTR",
+    "day": "2026-11-25",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -2.79,
+    "forward": false
+   },
+   {
+    "id": "mwz3ry282",
+    "symbol": "NU",
+    "day": "2026-11-27",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.92,
+    "forward": false
+   },
+   {
+    "id": "mwz44tn13",
+    "symbol": "XP",
+    "day": "2026-11-27",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": -0.22,
+    "forward": false
+   },
+   {
+    "id": "mwz3ry287",
+    "symbol": "VERA",
+    "day": "2026-11-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 1.18,
+    "forward": false
+   },
+   {
+    "id": "mwz38o4y3",
+    "symbol": "CTRI",
+    "day": "2026-11-27",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -1.1,
+    "forward": false
+   },
+   {
+    "id": "mwz44tn16",
+    "symbol": "SPCX",
+    "day": "2026-11-27",
+    "n": -1,
+    "factors": [],
+    "retPct": 2.49,
+    "forward": false
+   },
+   {
+    "id": "mwz4ho430",
+    "symbol": "COHR",
+    "day": "2026-11-27",
+    "n": 0,
+    "factors": [],
+    "retPct": 4.75,
+    "forward": false
+   },
+   {
+    "id": "mwz38o4y1",
+    "symbol": "GRDN",
+    "day": "2026-11-27",
+    "n": 5,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": -3.56,
+    "forward": false
+   },
+   {
+    "id": "mx4tpscg5",
+    "symbol": "NBIS",
+    "day": "2026-12-01",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -2.6,
+    "forward": false
+   },
+   {
+    "id": "mx4tcxe10",
+    "symbol": "IREN",
+    "day": "2026-12-01",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.1,
+    "forward": false
+   },
+   {
+    "id": "mx4tw7qbb",
+    "symbol": "MRNA",
+    "day": "2026-12-01",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mx4tcxe16",
+    "symbol": "ANT",
+    "day": "2026-12-01",
+    "n": -1,
+    "factors": [],
+    "retPct": 5.22,
+    "forward": false
+   },
+   {
+    "id": "mx4tcxe14",
+    "symbol": "CBRS",
+    "day": "2026-12-01",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.86,
+    "forward": false
+   },
+   {
+    "id": "mx4tcxe12",
+    "symbol": "HUT",
+    "day": "2026-12-01",
+    "n": 0,
+    "factors": [],
+    "retPct": 5.52,
+    "forward": false
+   },
+   {
+    "id": "mx4tw7qbf",
+    "symbol": "NBIS",
+    "day": "2026-12-01",
+    "n": 1,
+    "factors": [
+     "catalyst"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mx68z7vh0",
+    "symbol": "ANT",
+    "day": "2026-12-02",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.99,
+    "forward": false
+   },
+   {
+    "id": "mx4stn0z0",
+    "symbol": "MRNA",
+    "day": "2026-12-01",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mx68sry29",
+    "symbol": "SMMT",
+    "day": "2026-12-02",
+    "n": 3,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mx695nf14",
+    "symbol": "HUT",
+    "day": "2026-12-02",
+    "n": 1,
+    "factors": [
+     "breakout"
+    ],
+    "retPct": -0.37,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqdk",
+    "symbol": "ANT",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.61,
+    "forward": false
+   },
+   {
+    "id": "mx7of2do5",
+    "symbol": "SMMT",
+    "day": "2026-12-03",
+    "n": 4,
+    "factors": [
+     "breakout",
+     "volume",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 6.55,
+    "forward": false
+   },
+   {
+    "id": "mx689hrs0",
+    "symbol": "AMPL",
+    "day": "2026-12-02",
+    "n": 4,
+    "factors": [
+     "trend",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -3.11,
+    "forward": false
+   },
+   {
+    "id": "mx7of2do3",
+    "symbol": "AMPL",
+    "day": "2026-12-03",
+    "n": 3,
+    "factors": [
+     "trend",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": -2.27,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqdi",
+    "symbol": "LSCC",
+    "day": "2026-12-03",
+    "n": 0,
+    "factors": [],
+    "retPct": 5.45,
+    "forward": false
+   },
+   {
+    "id": "mx7npc6m3",
+    "symbol": "PTRN",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 4.74,
+    "forward": false
+   },
+   {
+    "id": "mx7orxl01",
+    "symbol": "ANT",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 5.38,
+    "forward": false
+   },
+   {
+    "id": "mx7of2do7",
+    "symbol": "ARQQ",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 15.92,
+    "forward": false
+   },
+   {
+    "id": "mx7qk82d0",
+    "symbol": "IONQ",
+    "day": "2026-12-03",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.18,
+    "forward": false
+   },
+   {
+    "id": "mx7qdsnf3",
+    "symbol": "LSCC",
+    "day": "2026-12-03",
+    "n": 0,
+    "factors": [],
+    "retPct": -3.23,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqde",
+    "symbol": "ZS",
+    "day": "2026-12-03",
+    "n": 4,
+    "factors": [
+     "trend",
+     "breakout",
+     "catalyst",
+     "nearHigh"
+    ],
+    "retPct": 4.54,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqdm",
+    "symbol": "NET",
+    "day": "2026-12-03",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": 4.69,
+    "forward": false
+   },
+   {
+    "id": "mx7q7d540",
+    "symbol": "QNT",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": 7.23,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqdc",
+    "symbol": "NTSK",
+    "day": "2026-12-03",
+    "n": 3,
+    "factors": [
+     "trend",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": 1.74,
+    "forward": false
+   },
+   {
+    "id": "mx7npc6m1",
+    "symbol": "MWH",
+    "day": "2026-12-03",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.16,
+    "forward": false
+   },
+   {
+    "id": "mx7o8mqdg",
+    "symbol": "CRWD",
+    "day": "2026-12-03",
+    "n": 0,
+    "factors": [],
+    "retPct": 4.49,
+    "forward": false
+   },
+   {
+    "id": "mx9357313",
+    "symbol": "RGTI",
+    "day": "2026-12-04",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -3.19,
+    "forward": false
+   },
+   {
+    "id": "mx9357316",
+    "symbol": "IONQ",
+    "day": "2026-12-04",
+    "n": 2,
+    "factors": [
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 5.3,
+    "forward": false
+   },
+   {
+    "id": "mxddgrbd3",
+    "symbol": "BV",
+    "day": "2026-12-07",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mxde6gum7",
+    "symbol": "BHVN",
+    "day": "2026-12-07",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": -2.11,
+    "forward": false
+   },
+   {
+    "id": "mxde026y2",
+    "symbol": "RBLX",
+    "day": "2026-12-07",
+    "n": 2,
+    "factors": [
+     "rs",
+     "breakout"
+    ],
+    "retPct": -2.54,
+    "forward": false
+   },
+   {
+    "id": "mxde026y4",
+    "symbol": "ANT",
+    "day": "2026-12-07",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.25,
+    "forward": false
+   },
+   {
+    "id": "mxdf2m891",
+    "symbol": "RBLX",
+    "day": "2026-12-07",
+    "n": 2,
+    "factors": [
+     "rs",
+     "breakout"
+    ],
+    "retPct": -2.59,
+    "forward": false
+   },
+   {
+    "id": "mxdew6qh6",
+    "symbol": "BV",
+    "day": "2026-12-07",
+    "n": -1,
+    "factors": [],
+    "retPct": -3.85,
+    "forward": false
+   },
+   {
+    "id": "mxdew6qh2",
+    "symbol": "BHVN",
+    "day": "2026-12-07",
+    "n": 1,
+    "factors": [
+     "trend"
+    ],
+    "retPct": -1.55,
+    "forward": false
+   },
+   {
+    "id": "mxetfw7vd",
+    "symbol": "SAIL",
+    "day": "2026-12-08",
+    "n": 3,
+    "factors": [
+     "trend",
+     "rs",
+     "catalyst"
+    ],
+    "retPct": -3.09,
+    "forward": false
+   },
+   {
+    "id": "mxddgrbd0",
+    "symbol": "BAH",
+    "day": "2026-12-07",
+    "n": 4,
+    "factors": [
+     "rs",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": 4.74,
+    "forward": false
+   },
+   {
+    "id": "mxeswlrj3",
+    "symbol": "RBLX",
+    "day": "2026-12-08",
+    "n": 4,
+    "factors": [
+     "rs",
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 6.03,
+    "forward": false
+   },
+   {
+    "id": "mxetz6nd2",
+    "symbol": "DDOG",
+    "day": "2026-12-08",
+    "n": 0,
+    "factors": [],
+    "retPct": -0.88,
+    "forward": false
+   },
+   {
+    "id": "mxeuigv1e",
+    "symbol": "SAIL",
+    "day": "2026-12-08",
+    "n": 3,
+    "factors": [
+     "trend",
+     "rs",
+     "catalyst"
+    ],
+    "retPct": 1.49,
+    "forward": false
+   },
+   {
+    "id": "mxf5rkim0",
+    "symbol": "EXTR",
+    "day": "2026-12-08",
+    "n": 1,
+    "factors": [
+     "rs"
+    ],
+    "retPct": -0.69,
+    "forward": false
+   },
+   {
+    "id": "mx9357310",
+    "symbol": "SGHC",
+    "day": "2026-12-04",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -0.95,
+    "forward": false
+   },
+   {
+    "id": "mxeuc1q59",
+    "symbol": "MGNI",
+    "day": "2026-12-08",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": 2.01,
+    "forward": false
+   },
+   {
+    "id": "mxetfw7va",
+    "symbol": "CHTR",
+    "day": "2026-12-08",
+    "n": 2,
+    "factors": [
+     "rs",
+     "breakout"
+    ],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mxg8vqlc4",
+    "symbol": "ARXS",
+    "day": "2026-12-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.1,
+    "forward": false
+   },
+   {
+    "id": "mxg8cga19",
+    "symbol": "SENS",
+    "day": "2026-12-09",
+    "n": -1,
+    "factors": [],
+    "retPct": 8.07,
+    "forward": false
+   },
+   {
+    "id": "mxg8cga10",
+    "symbol": "ARXS",
+    "day": "2026-12-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -4.01,
+    "forward": false
+   },
+   {
+    "id": "mxg8cga12",
+    "symbol": "MOD",
+    "day": "2026-12-09",
+    "n": 3,
+    "factors": [
+     "rs",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.49,
+    "forward": false
+   },
+   {
+    "id": "mxg8cga17",
+    "symbol": "CRTO",
+    "day": "2026-12-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.51,
+    "forward": false
+   },
+   {
+    "id": "mxg9lgpy6",
+    "symbol": "AVAV",
+    "day": "2026-12-09",
+    "n": 1,
+    "factors": [
+     "volume"
+    ],
+    "retPct": -0.3,
+    "forward": false
+   },
+   {
+    "id": "mxg9f18q2",
+    "symbol": "ARXS",
+    "day": "2026-12-09",
+    "n": -1,
+    "factors": [],
+    "retPct": -1.75,
+    "forward": false
+   },
+   {
+    "id": "mxga4rep0",
+    "symbol": "CHWY",
+    "day": "2026-12-09",
+    "n": 2,
+    "factors": [
+     "rs",
+     "volume"
+    ],
+    "retPct": -0.12,
+    "forward": false
+   },
+   {
+    "id": "mxhnsb874",
+    "symbol": "DNTH",
+    "day": "2026-12-10",
+    "n": 3,
+    "factors": [
+     "rs",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -3.11,
+    "forward": false
+   },
+   {
+    "id": "mxhoblae2",
+    "symbol": "PL",
+    "day": "2026-12-10",
+    "n": 2,
+    "factors": [
+     "volume",
+     "tight"
+    ],
+    "retPct": -0.62,
+    "forward": false
+   },
+   {
+    "id": "mxhoblae4",
+    "symbol": "DNTH",
+    "day": "2026-12-10",
+    "n": 3,
+    "factors": [
+     "rs",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": 0.2,
+    "forward": false
+   },
+   {
+    "id": "mxhouw1x0",
+    "symbol": "MGNI",
+    "day": "2026-12-10",
+    "n": 4,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": -0.13,
+    "forward": false
+   },
+   {
+    "id": "mxhnsb870",
+    "symbol": "PL",
+    "day": "2026-12-10",
+    "n": 2,
+    "factors": [
+     "volume",
+     "tight"
+    ],
+    "retPct": -9.52,
+    "forward": false
+   },
+   {
+    "id": "mxj3rfyy3",
+    "symbol": "CORT",
+    "day": "2026-12-11",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": -0.15,
+    "forward": false
+   },
+   {
+    "id": "mxj385fv2",
+    "symbol": "AVEX",
+    "day": "2026-12-11",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.53,
+    "forward": false
+   },
+   {
+    "id": "mxj4h5w00",
+    "symbol": "DNTH",
+    "day": "2026-12-11",
+    "n": 2,
+    "factors": [
+     "rs",
+     "catalyst"
+    ],
+    "retPct": -2.83,
+    "forward": false
+   },
+   {
+    "id": "mxj385fv0",
+    "symbol": "GLUE",
+    "day": "2026-12-11",
+    "n": -1,
+    "factors": [],
+    "retPct": -8.68,
+    "forward": false
+   }
+  ],
+  "forward": {
+   "hi": {
+    "n": 0,
+    "winRate": 0,
+    "profitFactor": 0,
+    "expectancy": 0,
+    "avgR": 0,
+    "avgDays": 0
+   },
+   "lo": {
+    "n": 0,
+    "winRate": 0,
+    "profitFactor": 0,
+    "expectancy": 0,
+    "avgR": 0,
+    "avgDays": 0
+   }
+  },
+  "inSample": {
+   "hi": {
+    "n": 21,
+    "winRate": 52.38,
+    "profitFactor": 2.96,
+    "expectancy": 1.53,
+    "avgR": 0,
+    "avgDays": 0
+   },
+   "lo": {
+    "n": 284,
+    "winRate": 39.08,
+    "profitFactor": 0.9,
+    "expectancy": -0.09,
+    "avgR": 0,
+    "avgDays": 0
+   }
+  }
+ }
+}

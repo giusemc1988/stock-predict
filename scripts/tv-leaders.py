@@ -7,7 +7,7 @@ public/leaders.json). Paper only; nothing here places an order.
 import json
 import sys
 
-from tradingview_screener import Query, col
+from tv_scan import eq, ge, isin, scan
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'leaders-raw.json'
 
@@ -20,22 +20,15 @@ def f(x):
     return v if v == v else None  # NaN -> None
 
 
-q = (
-    Query()
-    .select(
-        'name', 'close', 'market_cap_basic', 'average_volume_30d_calc', 'sector',
-        'Perf.1M', 'Perf.3M', 'Perf.6M', 'Perf.Y', 'SMA50', 'SMA150', 'SMA200',
-        'price_52_week_high', 'price_52_week_low', 'relative_volume_10d_calc',
-    )
-    .where(
-        col('close') >= 5,
-        col('market_cap_basic') >= 300e6,
-        col('exchange').isin(['NASDAQ', 'NYSE', 'AMEX']),
-        col('type') == 'stock',
-    )
-    .limit(10000)
+COLUMNS = [
+    'name', 'close', 'market_cap_basic', 'average_volume_30d_calc', 'sector',
+    'Perf.1M', 'Perf.3M', 'Perf.6M', 'Perf.Y', 'SMA50', 'SMA150', 'SMA200',
+    'price_52_week_high', 'price_52_week_low', 'relative_volume_10d_calc',
+]
+total, found = scan(
+    COLUMNS,
+    [ge('close', 5), ge('market_cap_basic', 300e6), isin('exchange', ['NASDAQ', 'NYSE', 'AMEX']), eq('type', 'stock')],
 )
-total, df = q.get_scanner_data()
 rows = [
     {
         'symbol': r['name'], 'close': f(r['close']), 'marketCap': f(r['market_cap_basic']), 'avgVol30': f(r['average_volume_30d_calc']),
@@ -44,7 +37,7 @@ rows = [
         'sma50': f(r['SMA50']), 'sma150': f(r['SMA150']), 'sma200': f(r['SMA200']),
         'high52': f(r['price_52_week_high']), 'low52': f(r['price_52_week_low']), 'rvol': f(r['relative_volume_10d_calc']),
     }
-    for _, r in df.iterrows()
+    for r in found
 ]
 if len(rows) < 1500:
     sys.exit(f'only {len(rows)} rows (matched {total}): the feed looks broken, keeping the old file')
