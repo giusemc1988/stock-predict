@@ -220,6 +220,104 @@ if (process.argv.includes('--variants')) {
   results.push(...vr, { chosen: best.name })
 }
 
+// --portfolio: the whole account, the real bar. $100k; idle money sits in SPY; up to 10 slots of 10% for pullback-leader
+// signals (V3 exit); when there are more signals than free slots, a seeded random pick (no ranking was chosen on the test).
+// Stock trades pay 0.1% a side. Compared with 100% SPY and with the same sleeve fed random uptrend stocks.
+if (process.argv.includes('--portfolio')) {
+  const exitV3 = (x: Sym, i: number) => {
+    for (let d = 1; d <= 10; d++) {
+      const j = i + d
+      if (j >= D || !Number.isFinite(x.s.c[j])) return j - 1
+      if (x.s.c[j] > x.s.h[j - 1] || d === 10) return j
+    }
+    return i + 10
+  }
+  const sigByDay: number[][] = Array.from({ length: D }, () => [])
+  S.forEach((x, k) => {
+    for (let i = 0; i + 1 < D; i++) if (upTrend(x, i) && x.rsi2[i] < 10 && rsPct[k][i] >= 80) sigByDay[i].push(k)
+  })
+  const trades: { useRandom: boolean; i: number; k: number; ret: number }[] = []
+  function run(useRandom: boolean, slots = 10, seed0 = 11) {
+    let sd = seed0
+    const rnd = () => ((sd = (sd * 1103515245 + 12345) % 2147483648) / 2147483648)
+    const start = days.findIndex((d) => d >= '2017-01-01')
+    let cash = 0
+    let spyShares = 100000 / spy.c[start]
+    const pos: { k: number; sh: number; exit: number; last: number; px: number }[] = []
+    const eq: number[] = []
+    for (let i = start; i < D; i++) {
+      // entries decided at yesterday's close fill at today's open
+      if (i > start) {
+        const free = slots - pos.length
+        let cand = useRandom ? [] as number[] : [...sigByDay[i - 1]]
+        if (useRandom) for (let n = 0; n < sigByDay[i - 1].length; n++) { const p = pool[i - 1]; if (p.length) cand.push(p[Math.floor(rnd() * p.length)]) }
+        cand = cand.filter((k) => !pos.some((p) => p.k === k) && Number.isFinite(S[k].s.o[i]))
+        for (let n = 0; n < free && cand.length; n++) {
+          const k = cand.splice(Math.floor(rnd() * cand.length), 1)[0]
+          const value = spyShares * spy.o[i] + cash + pos.reduce((a, p) => a + p.sh * (Number.isFinite(S[p.k].s.o[i]) ? S[p.k].s.o[i] : p.last), 0)
+          const amt = value / slots
+          const fromSpy = Math.min(amt, spyShares * spy.o[i] + cash)
+          spyShares -= Math.max(0, fromSpy - cash) / spy.o[i]
+          cash = Math.max(0, cash - fromSpy)
+          const px = S[k].s.o[i] * 1.001
+          pos.push({ k, sh: fromSpy / px, exit: exitV3(S[k], i - 1), last: S[k].s.o[i], px })
+        }
+      }
+      // exits at today's close go back into SPY
+      for (let n = pos.length - 1; n >= 0; n--) {
+        const p = pos[n]
+        const c = S[p.k].s.c[i]
+        if (Number.isFinite(c)) p.last = c
+        if (i >= p.exit) {
+          trades.push({ useRandom, i, k: p.k, ret: (100 * (p.last * 0.999 - p.px)) / p.px })
+          spyShares += (p.sh * p.last * 0.999) / spy.c[i]
+          pos.splice(n, 1)
+        }
+      }
+      eq.push(spyShares * spy.c[i] + cash + pos.reduce((a, p) => a + p.sh * p.last, 0))
+    }
+    return { start, eq }
+  }
+  const stats = (eq: number[], from: number, to: number) => {
+    const r: number[] = []
+    for (let i = from + 1; i <= to; i++) r.push(eq[i] / eq[i - 1] - 1)
+    const m = r.reduce((a, b) => a + b, 0) / r.length
+    const sdv = Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / r.length)
+    let peak = -Infinity
+    let dd = 0
+    for (let i = from; i <= to; i++) {
+      peak = Math.max(peak, eq[i])
+      dd = Math.min(dd, eq[i] / peak - 1)
+    }
+    const yrs = (to - from) / 252
+    return { cagr: r2(100 * ((eq[to] / eq[from]) ** (1 / yrs) - 1)), sharpe: r2((m / sdv) * Math.sqrt(252)), maxDD: r2(100 * dd) }
+  }
+  const a = run(false)
+  const b = run(true)
+  const tr = trades
+  for (const u of [false, true]) {
+    const t = tr.filter((x) => x.useRandom === u)
+    const srt = t.map((x) => x.ret).sort((p, q) => p - q)
+    console.log(`trades ${u ? 'random' : 'pullback'}: n ${t.length} mean ${r2(srt.reduce((p, q) => p + q, 0) / t.length)} WR ${r2((100 * srt.filter((x) => x > 0).length) / t.length)} worst ${srt.slice(0, 5).map(r2)} best ${srt.slice(-5).map(r2)}`)
+    const worst = t.sort((p, q) => p.ret - q.ret).slice(0, 5).map((x) => `${S[x.k].sym}@${days[x.i]}`)
+    console.log(worst.join(' '))
+  }
+  const spyEq = a.eq.map((_, n) => spy.c[a.start + n])
+  const oos = days.findIndex((d) => d >= OOS_FROM) - a.start
+  const L = a.eq.length - 1
+  for (const [name, from, to] of [['DEV 2017-2022', 0, oos - 1], ['OOS 2023-2026', oos - 1, L], ['ALL 2017-2026', 0, L]] as const) {
+    console.log(`${name}: SPY ${JSON.stringify(stats(spyEq, from, to))} | SPY + pullback slots ${JSON.stringify(stats(a.eq, from, to))} | SPY + random-stock slots ${JSON.stringify(stats(b.eq, from, to))}`)
+  }
+  // yearly excess
+  const ys = [...new Set(days.slice(a.start).map((d) => d.slice(0, 4)))]
+  console.log(ys.map((y) => {
+    const idx = days.slice(a.start).map((d, n) => (d.startsWith(y) ? n : -1)).filter((n) => n >= 0)
+    const f = Math.max(0, idx[0] - 1)
+    const t = idx[idx.length - 1]
+    return `${y}: pullback ${r2(100 * (a.eq[t] / a.eq[f] - 1))}% vs SPY ${r2(100 * (spyEq[t] / spyEq[f] - 1))}% vs random ${r2(100 * (b.eq[t] / b.eq[f] - 1))}%`
+  }).join('\n'))
+}
+
 // E: earnings beat that held
 if (earnDir && existsSync(earnDir)) {
   const files = readdirSync(earnDir).filter((f) => f.endsWith('.json')).sort()
