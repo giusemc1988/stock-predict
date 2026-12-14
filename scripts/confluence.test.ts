@@ -135,7 +135,7 @@ assert.equal(pullbackAt(up, upInd, rsiWilder(up.c, 2), last, 90), false, 'no dip
 assert.equal(pullbackExit(dip, last), null, 'still open: no bars after the signal')
 const v = series((i) => (i === 300 ? 40 : i === 301 ? 39 : i >= 302 ? 50 : 50))
 const vx = pullbackExit(v, 300)!
-assert.equal(vx.days, 2, 'first close above SMA5 two days later')
+assert.equal(vx.days, 2, 'first close above the previous high two days later')
 assert.ok(vx.retPct > 0)
 assert.deepEqual(pullbackStats([{ symbol: 'A', day: 'd', close: 1, rs: 90, rsi2: 5, retPct: 1, days: 2, vsSpy: 0.5 }, { symbol: 'B', day: 'd', close: 1, rs: 90, rsi2: 5 }]).n, 1)
 

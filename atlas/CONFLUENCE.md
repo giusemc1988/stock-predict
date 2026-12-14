@@ -80,3 +80,23 @@ Verdict round 2:
   for ~20 tests (needs t > ~3.0); DEV t 1.35 does not.
 - Shadow from 2.0.53: `public/confluence.json` -> `pullback` (signals each night, exit rule graded, vs SPY). Promotion to paper slot only after
   >= 60 graded signals with win rate >= 60% and average vs SPY > 0, and Chanh's OK.
+
+## Round 3 (14/12): try to beat SPY, not only random stocks
+`--variants`: 9 variants listed before the run, winner chosen on DEV only (best average vs SPY, n >= 1000), OOS read once.
+
+| Variant | DEV vs SPY (t) | OOS WR | OOS PF | OOS %/trade | OOS vs SPY (t) | OOS vs control (t) |
+|---|---|---|---|---|---|---|
+| V0 PL as is | -0.03 (-0.27) | 66.6% | 1.48 | +0.77 | +0.11 (0.91) | +0.45 (3.75) |
+| V1 + SPY > SMA200 | -0.01 | 66.0% | 1.37 | +0.63 | +0.09 | +0.36 |
+| V2 + stop 3xATR | -0.08 | 66.5% | 1.41 | +0.69 | +0.06 | +0.32 |
+| **V3 exit on close above yesterday's high (CHOSEN)** | **+0.06 (0.45)** | **68.0%** | **1.50** | **+0.84** | **+0.15 (1.17)** | **+0.34 (2.79)** |
+| V4 RSI2<5 and RS>=90 | -0.08 | 67.9% | 1.58 | +1.07 | +0.05 | +0.24 (1.0) |
+| V5 top 3 a day, lowest RSI2 | +0.02 | 63.5% | 1.21 | +0.37 | +0.06 | +0.39 |
+| V6 top 3 a day, highest RS | +0.02 | 66.3% | 1.46 | +0.95 | +0.62 (2.67) | +0.82 (3.33) |
+| V7 + above SMA50 | -0.19 | 66.0% | 1.32 | +0.50 | +0.03 | +0.24 |
+| V8 + SPY RSI2 < 30 | -0.07 | 69.1% | 1.76 | +1.09 | +0.38 (2.44) | +0.63 (4.24) |
+
+- V3 all years: n 37,475, WR 67.0%, PF 1.35, +0.59%/trade (2x cost +0.39), vs control +0.31% (t 3.43), vs SPY +0.10% (t 1.05).
+- V6 and V8 beat SPY out of sample (t 2.7 / 2.4) but were NOT the DEV winner; picking them now would be choosing on the test data.
+  They are recorded as labels (`rsRank`, `spyDip`) on every shadow signal so the forward data decides.
+- Shadow exit switched to V3 in 2.0.54 (no graded signals existed yet under the old exit).

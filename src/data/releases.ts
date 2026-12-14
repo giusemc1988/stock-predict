@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.53'
+export const APP_VERSION = '2.0.54'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.54',
+    date: '2026-12-14',
+    changes: ['Atlas: the shadow "pullback in a leader" setup now sells at the first close above the previous day’s high (picked from 9 variants on 2016-2022 only; 2023-2026: wins 68%, PF 1.50, +0.15% a trade over SPY, not yet proven). Each signal also records whether SPY itself dipped that night and its strength rank, so the next weeks show whether those filters really help. Still shadow only.'],
+    changesVi: ['Atlas: setup bóng "mã mạnh bị giảm ngắn hạn" giờ bán ở lần đóng cửa đầu tiên vượt giá cao nhất hôm trước. Cách bán này được chọn từ 9 biến thể, chỉ dựa trên dữ liệu 2016-2022. Trên 2023-2026: thắng 68%, PF 1,50, hơn SPY +0,15% mỗi lệnh, chưa đủ chắc. Mỗi tín hiệu còn ghi thêm SPY tối đó có giảm không và hạng sức mạnh của mã, để vài tuần tới biết hai bộ lọc này có giúp thật không. Vẫn chỉ ghi bóng.'],
+  },
   {
     version: '2.0.53',
     date: '2026-12-14',

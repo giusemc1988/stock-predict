@@ -438,9 +438,12 @@ export function parseReport(raw: unknown): ConfluenceReport | null {
 /**
  * The only setup of round 2 (atlas/CONFLUENCE.md) that beat random entries in both halves of the 11-year test:
  * a liquid stock above its SMA200 with RS percentile >= 80 closes with RSI(2) < 10. Buy the next open; sell at the first
- * close above SMA5, or after 10 days. No stop (as published; the worst 1% of trades lost about 20%).
- * Backtest: win rate 65.8%, PF 1.31, +0.50% a trade after 0.2% cost, +0.30% over a random liquid uptrend stock (t 3.2),
- * but only +0.03% over SPY in the same days (t 0.3). Shadow: listed and graded, never bought.
+ * close above the previous day's high, or after 10 days. No stop (as published; the worst 1% of trades lost about 20%).
+ * The exit is round 3's variant V3, picked on 2016-2022 only out of 9 listed variants (best average vs SPY there).
+ * Backtest (2.0.54 exit): win rate 67.0%, PF 1.35, +0.59% a trade after 0.2% cost, +0.31% over a random liquid uptrend
+ * stock (t 3.4), +0.10% over SPY in the same days (t 1.05, not proven). Shadow: listed and graded, never bought.
+ * Two labels are recorded for a forward check only (they looked best on 2023-2026, so they were NOT chosen):
+ * spyDip (SPY RSI(2) < 30 the same night) and rsRank (1 = highest RS among that night's signals).
  */
 export const PULLBACK = { rsiMax: 10, rsMin: 80, maxDays: 10 }
 
@@ -480,15 +483,14 @@ export function pullbackAt(s: Series, ind: Ind, rsi2: Float64Array, i: number, r
   )
 }
 
-/** Result of a pullback signal at day i: buy next open, sell the first close above SMA5 or after 10 days; null while open. */
+/** Result of a pullback signal at day i: buy next open, sell the first close above the previous day's high or after 10 days; null while open. */
 export function pullbackExit(s: Series, i: number): { retPct: number; days: number; exitIdx: number } | null {
   const e = s.o[i + 1]
   if (!ok(e) || e <= 0) return null
-  const sma5 = rolling(s.c, 5)
   for (let d = 1; d <= PULLBACK.maxDays; d++) {
     const j = i + d
     if (j >= s.c.length || !ok(s.c[j])) return null
-    if (s.c[j] > sma5[j] || d === PULLBACK.maxDays) return { retPct: round2((100 * (s.c[j] - e)) / e - CFG.costPct), days: d, exitIdx: j }
+    if (s.c[j] > s.h[j - 1] || d === PULLBACK.maxDays) return { retPct: round2((100 * (s.c[j] - e)) / e - CFG.costPct), days: d, exitIdx: j }
   }
   return null
 }
@@ -499,6 +501,9 @@ export interface PullbackPick {
   close: number
   rs: number
   rsi2: number
+  /** Forward-check labels: SPY RSI(2) < 30 that night; rank by RS among that night's signals (1 = strongest). */
+  spyDip?: boolean
+  rsRank?: number
   /** Filled once the exit rule has fired. */
   retPct?: number
   days?: number

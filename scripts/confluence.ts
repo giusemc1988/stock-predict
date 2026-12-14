@@ -109,6 +109,11 @@ for (const sym of tonight) {
   if (pullbackAt(s, prepare(s), rsi2, D - 1, rsPct.get(sym) ?? NaN))
     pbToday.push({ symbol: sym, day: days[D - 1], close: Math.round(s.c[D - 1] * 100) / 100, rs: Math.round(rsPct.get(sym) ?? 0), rsi2: Math.round(rsi2[D - 1] * 10) / 10 })
 }
+const spyRsi2 = rsiWilder(spy.c, 2)[D - 1]
+pbToday.sort((a, b) => b.rs - a.rs).forEach((p, k) => {
+  p.spyDip = spyRsi2 < 30
+  p.rsRank = k + 1
+})
 const pbAll = [...pbHistory.filter((p) => p.day !== days[D - 1]), ...pbToday].map((p) => {
   if (p.retPct !== undefined) return p
   const s = series.get(p.symbol)
