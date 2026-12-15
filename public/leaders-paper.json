@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-14T04:27:38.228Z",
- "asOf": "2026-12-11",
+ "generated": "2026-12-15T15:43:33.319Z",
+ "asOf": "2026-12-14",
  "strategy": "leaders-tight-base",
  "score": {
-  "graded": 7,
+  "graded": 8,
   "wins": 0,
   "winRate": 0,
-  "avgPct": -5.6,
-  "avgR": -1.01,
+  "avgPct": -4.93,
+  "avgR": -0.89,
   "profitFactor": 0,
   "status": "testing",
   "need": 20
@@ -19,14 +19,22 @@
    "entry": 123,
    "stop": 115.65,
    "adr": 5.97,
+   "age": 1
+  },
+  {
+   "symbol": "VRDN",
+   "setupDay": "2026-12-14",
+   "entry": 40.22,
+   "stop": 38.13,
+   "adr": 5.19,
    "age": 0
   },
   {
-   "symbol": "GCT",
-   "setupDay": "2026-12-11",
-   "entry": 73.31,
-   "stop": 69.09,
-   "adr": 5.76,
+   "symbol": "GEO",
+   "setupDay": "2026-12-14",
+   "entry": 35,
+   "stop": 33.55,
+   "adr": 4.14,
    "age": 0
   }
  ],
@@ -37,19 +45,9 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "days": 9,
-   "lastClose": 14.54,
-   "openPct": 0.28
-  },
-  {
-   "symbol": "SN",
-   "entryDay": "2026-12-01",
-   "entry": 238.99,
-   "stop": 228.77,
-   "adr": 4.28,
-   "days": 9,
-   "lastClose": 241.23,
-   "openPct": 0.94
+   "days": 10,
+   "lastClose": 14.75,
+   "openPct": 1.72
   },
   {
    "symbol": "AMPL",
@@ -57,9 +55,9 @@
    "entry": 17.9,
    "stop": 16.89,
    "adr": 5.62,
-   "days": 9,
-   "lastClose": 18.48,
-   "openPct": 3.24
+   "days": 10,
+   "lastClose": 18.46,
+   "openPct": 3.13
   }
  ],
  "closed": [
@@ -138,6 +136,17 @@
    "retPct": -7.65,
    "r": -0.69,
    "days": 4,
+   "reason": "trail"
+  },
+  {
+   "symbol": "SN",
+   "entryDay": "2026-12-01",
+   "exitDay": "2026-12-14",
+   "entry": 238.99,
+   "exit": 239.26,
+   "retPct": -0.19,
+   "r": -0.04,
+   "days": 10,
    "reason": "trail"
   }
  ]
