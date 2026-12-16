@@ -1,709 +1,6 @@
 {
  "pullback": {
-  "today": [
-   {
-    "symbol": "SLS",
-    "day": "2026-12-14",
-    "close": 14.16,
-    "rs": 100,
-    "rsi2": 4.6,
-    "spyDip": true,
-    "rsRank": 1
-   },
-   {
-    "symbol": "MRNA",
-    "day": "2026-12-14",
-    "close": 227.18,
-    "rs": 100,
-    "rsi2": 2.5,
-    "spyDip": true,
-    "rsRank": 2
-   },
-   {
-    "symbol": "ATEX",
-    "day": "2026-12-14",
-    "close": 98.57,
-    "rs": 99,
-    "rsi2": 3.4,
-    "spyDip": true,
-    "rsRank": 3
-   },
-   {
-    "symbol": "SGRY",
-    "day": "2026-12-14",
-    "close": 25.66,
-    "rs": 98,
-    "rsi2": 4.6,
-    "spyDip": true,
-    "rsRank": 4
-   },
-   {
-    "symbol": "SN",
-    "day": "2026-12-14",
-    "close": 239.26,
-    "rs": 98,
-    "rsi2": 3.1,
-    "spyDip": true,
-    "rsRank": 5
-   },
-   {
-    "symbol": "KYMR",
-    "day": "2026-12-14",
-    "close": 153.09,
-    "rs": 97,
-    "rsi2": 2.2,
-    "spyDip": true,
-    "rsRank": 6
-   },
-   {
-    "symbol": "SMMT",
-    "day": "2026-12-14",
-    "close": 23,
-    "rs": 96,
-    "rsi2": 3.7,
-    "spyDip": true,
-    "rsRank": 7
-   },
-   {
-    "symbol": "RNG",
-    "day": "2026-12-14",
-    "close": 67.8,
-    "rs": 96,
-    "rsi2": 7.4,
-    "spyDip": true,
-    "rsRank": 8
-   },
-   {
-    "symbol": "ZS",
-    "day": "2026-12-14",
-    "close": 253.71,
-    "rs": 96,
-    "rsi2": 9.1,
-    "spyDip": true,
-    "rsRank": 9
-   },
-   {
-    "symbol": "BOX",
-    "day": "2026-12-14",
-    "close": 45.37,
-    "rs": 96,
-    "rsi2": 5.7,
-    "spyDip": true,
-    "rsRank": 10
-   },
-   {
-    "symbol": "CRL",
-    "day": "2026-12-14",
-    "close": 321.46,
-    "rs": 95,
-    "rsi2": 1.4,
-    "spyDip": true,
-    "rsRank": 11
-   },
-   {
-    "symbol": "PCOR",
-    "day": "2026-12-14",
-    "close": 74.17,
-    "rs": 95,
-    "rsi2": 2.1,
-    "spyDip": true,
-    "rsRank": 12
-   },
-   {
-    "symbol": "HLF",
-    "day": "2026-12-14",
-    "close": 17.53,
-    "rs": 95,
-    "rsi2": 4.1,
-    "spyDip": true,
-    "rsRank": 13
-   },
-   {
-    "symbol": "PAYC",
-    "day": "2026-12-14",
-    "close": 239,
-    "rs": 94,
-    "rsi2": 3.7,
-    "spyDip": true,
-    "rsRank": 14
-   },
-   {
-    "symbol": "TNGX",
-    "day": "2026-12-14",
-    "close": 24.83,
-    "rs": 94,
-    "rsi2": 9,
-    "spyDip": true,
-    "rsRank": 15
-   },
-   {
-    "symbol": "AMRX",
-    "day": "2026-12-14",
-    "close": 20.91,
-    "rs": 93,
-    "rsi2": 5,
-    "spyDip": true,
-    "rsRank": 16
-   },
-   {
-    "symbol": "MANH",
-    "day": "2026-12-14",
-    "close": 240.07,
-    "rs": 93,
-    "rsi2": 4.9,
-    "spyDip": true,
-    "rsRank": 17
-   },
-   {
-    "symbol": "CROX",
-    "day": "2026-12-14",
-    "close": 145.92,
-    "rs": 93,
-    "rsi2": 1,
-    "spyDip": true,
-    "rsRank": 18
-   },
-   {
-    "symbol": "SAIC",
-    "day": "2026-12-14",
-    "close": 155.88,
-    "rs": 93,
-    "rsi2": 9,
-    "spyDip": true,
-    "rsRank": 19
-   },
-   {
-    "symbol": "PCTY",
-    "day": "2026-12-14",
-    "close": 176.02,
-    "rs": 92,
-    "rsi2": 3,
-    "spyDip": true,
-    "rsRank": 20
-   },
-   {
-    "symbol": "ECO",
-    "day": "2026-12-14",
-    "close": 73.43,
-    "rs": 92,
-    "rsi2": 3.1,
-    "spyDip": true,
-    "rsRank": 21
-   },
-   {
-    "symbol": "RPRX",
-    "day": "2026-12-14",
-    "close": 68.7,
-    "rs": 92,
-    "rsi2": 2.9,
-    "spyDip": true,
-    "rsRank": 22
-   },
-   {
-    "symbol": "CGON",
-    "day": "2026-12-14",
-    "close": 77.43,
-    "rs": 92,
-    "rsi2": 0.6,
-    "spyDip": true,
-    "rsRank": 23
-   },
-   {
-    "symbol": "APLE",
-    "day": "2026-12-14",
-    "close": 19.22,
-    "rs": 91,
-    "rsi2": 5.3,
-    "spyDip": true,
-    "rsRank": 24
-   },
-   {
-    "symbol": "CERT",
-    "day": "2026-12-14",
-    "close": 9.98,
-    "rs": 91,
-    "rsi2": 1.9,
-    "spyDip": true,
-    "rsRank": 25
-   },
-   {
-    "symbol": "PGNY",
-    "day": "2026-12-14",
-    "close": 35.38,
-    "rs": 91,
-    "rsi2": 1.9,
-    "spyDip": true,
-    "rsRank": 26
-   },
-   {
-    "symbol": "LH",
-    "day": "2026-12-14",
-    "close": 375.32,
-    "rs": 91,
-    "rsi2": 9.4,
-    "spyDip": true,
-    "rsRank": 27
-   },
-   {
-    "symbol": "DOCU",
-    "day": "2026-12-14",
-    "close": 80.7,
-    "rs": 91,
-    "rsi2": 8.1,
-    "spyDip": true,
-    "rsRank": 28
-   },
-   {
-    "symbol": "MSGK",
-    "day": "2026-12-14",
-    "close": 323.05,
-    "rs": 90,
-    "rsi2": 9.8,
-    "spyDip": true,
-    "rsRank": 29
-   },
-   {
-    "symbol": "PEB",
-    "day": "2026-12-14",
-    "close": 20.75,
-    "rs": 90,
-    "rsi2": 2.9,
-    "spyDip": true,
-    "rsRank": 30
-   },
-   {
-    "symbol": "EXEL",
-    "day": "2026-12-14",
-    "close": 66.64,
-    "rs": 90,
-    "rsi2": 4.8,
-    "spyDip": true,
-    "rsRank": 31
-   },
-   {
-    "symbol": "FTDR",
-    "day": "2026-12-14",
-    "close": 88.85,
-    "rs": 89,
-    "rsi2": 4.2,
-    "spyDip": true,
-    "rsRank": 32
-   },
-   {
-    "symbol": "EXLS",
-    "day": "2026-12-14",
-    "close": 43.89,
-    "rs": 89,
-    "rsi2": 5.3,
-    "spyDip": true,
-    "rsRank": 33
-   },
-   {
-    "symbol": "CRWD",
-    "day": "2026-12-14",
-    "close": 227.34,
-    "rs": 89,
-    "rsi2": 8.8,
-    "spyDip": true,
-    "rsRank": 34
-   },
-   {
-    "symbol": "GRAL",
-    "day": "2026-12-14",
-    "close": 97.96,
-    "rs": 89,
-    "rsi2": 3.6,
-    "spyDip": true,
-    "rsRank": 35
-   },
-   {
-    "symbol": "CAKE",
-    "day": "2026-12-14",
-    "close": 96.65,
-    "rs": 88,
-    "rsi2": 3.7,
-    "spyDip": true,
-    "rsRank": 36
-   },
-   {
-    "symbol": "LTH",
-    "day": "2026-12-14",
-    "close": 44.64,
-    "rs": 88,
-    "rsi2": 4.7,
-    "spyDip": true,
-    "rsRank": 37
-   },
-   {
-    "symbol": "TGT",
-    "day": "2026-12-14",
-    "close": 162.87,
-    "rs": 88,
-    "rsi2": 2.3,
-    "spyDip": true,
-    "rsRank": 38
-   },
-   {
-    "symbol": "RVTY",
-    "day": "2026-12-14",
-    "close": 146.6,
-    "rs": 88,
-    "rsi2": 2.8,
-    "spyDip": true,
-    "rsRank": 39
-   },
-   {
-    "symbol": "VCTR",
-    "day": "2026-12-14",
-    "close": 112.46,
-    "rs": 88,
-    "rsi2": 3.2,
-    "spyDip": true,
-    "rsRank": 40
-   },
-   {
-    "symbol": "CVLT",
-    "day": "2026-12-14",
-    "close": 163.81,
-    "rs": 88,
-    "rsi2": 9.6,
-    "spyDip": true,
-    "rsRank": 41
-   },
-   {
-    "symbol": "DXC",
-    "day": "2026-12-14",
-    "close": 14.32,
-    "rs": 87,
-    "rsi2": 2.2,
-    "spyDip": true,
-    "rsRank": 42
-   },
-   {
-    "symbol": "A",
-    "day": "2026-12-14",
-    "close": 174.7,
-    "rs": 87,
-    "rsi2": 2.2,
-    "spyDip": true,
-    "rsRank": 43
-   },
-   {
-    "symbol": "NDAQ",
-    "day": "2026-12-14",
-    "close": 109.37,
-    "rs": 87,
-    "rsi2": 7.6,
-    "spyDip": true,
-    "rsRank": 44
-   },
-   {
-    "symbol": "DGX",
-    "day": "2026-12-14",
-    "close": 262.49,
-    "rs": 87,
-    "rsi2": 4.5,
-    "spyDip": true,
-    "rsRank": 45
-   },
-   {
-    "symbol": "EPAM",
-    "day": "2026-12-14",
-    "close": 152.38,
-    "rs": 87,
-    "rsi2": 0.4,
-    "spyDip": true,
-    "rsRank": 46
-   },
-   {
-    "symbol": "ACN",
-    "day": "2026-12-14",
-    "close": 233.94,
-    "rs": 87,
-    "rsi2": 6.1,
-    "spyDip": true,
-    "rsRank": 47
-   },
-   {
-    "symbol": "IDXX",
-    "day": "2026-12-14",
-    "close": 692.53,
-    "rs": 86,
-    "rsi2": 8.2,
-    "spyDip": true,
-    "rsRank": 48
-   },
-   {
-    "symbol": "VLO",
-    "day": "2026-12-14",
-    "close": 331.09,
-    "rs": 86,
-    "rsi2": 2.5,
-    "spyDip": true,
-    "rsRank": 49
-   },
-   {
-    "symbol": "YOU",
-    "day": "2026-12-14",
-    "close": 51.67,
-    "rs": 86,
-    "rsi2": 9.6,
-    "spyDip": true,
-    "rsRank": 50
-   },
-   {
-    "symbol": "GTLB",
-    "day": "2026-12-14",
-    "close": 47.41,
-    "rs": 86,
-    "rsi2": 7.8,
-    "spyDip": true,
-    "rsRank": 51
-   },
-   {
-    "symbol": "RBRK",
-    "day": "2026-12-14",
-    "close": 99.55,
-    "rs": 85,
-    "rsi2": 9,
-    "spyDip": true,
-    "rsRank": 52
-   },
-   {
-    "symbol": "WWW",
-    "day": "2026-12-14",
-    "close": 22.45,
-    "rs": 84,
-    "rsi2": 9.5,
-    "spyDip": true,
-    "rsRank": 53
-   },
-   {
-    "symbol": "SHO",
-    "day": "2026-12-14",
-    "close": 12.83,
-    "rs": 83,
-    "rsi2": 2.8,
-    "spyDip": true,
-    "rsRank": 54
-   },
-   {
-    "symbol": "ROP",
-    "day": "2026-12-14",
-    "close": 456.88,
-    "rs": 83,
-    "rsi2": 0.8,
-    "spyDip": true,
-    "rsRank": 55
-   },
-   {
-    "symbol": "SMA",
-    "day": "2026-12-14",
-    "close": 38.43,
-    "rs": 83,
-    "rsi2": 1.2,
-    "spyDip": true,
-    "rsRank": 56
-   },
-   {
-    "symbol": "ADP",
-    "day": "2026-12-14",
-    "close": 308.4,
-    "rs": 83,
-    "rsi2": 3,
-    "spyDip": true,
-    "rsRank": 57
-   },
-   {
-    "symbol": "RRC",
-    "day": "2026-12-14",
-    "close": 47.64,
-    "rs": 83,
-    "rsi2": 6.2,
-    "spyDip": true,
-    "rsRank": 58
-   },
-   {
-    "symbol": "CCEP",
-    "day": "2026-12-14",
-    "close": 116.65,
-    "rs": 83,
-    "rsi2": 3.3,
-    "spyDip": true,
-    "rsRank": 59
-   },
-   {
-    "symbol": "G",
-    "day": "2026-12-14",
-    "close": 43.31,
-    "rs": 83,
-    "rsi2": 4,
-    "spyDip": true,
-    "rsRank": 60
-   },
-   {
-    "symbol": "BSY",
-    "day": "2026-12-14",
-    "close": 39.85,
-    "rs": 82,
-    "rsi2": 2.5,
-    "spyDip": true,
-    "rsRank": 61
-   },
-   {
-    "symbol": "MAR",
-    "day": "2026-12-14",
-    "close": 409.43,
-    "rs": 82,
-    "rsi2": 3.9,
-    "spyDip": true,
-    "rsRank": 62
-   },
-   {
-    "symbol": "MA",
-    "day": "2026-12-14",
-    "close": 656.65,
-    "rs": 82,
-    "rsi2": 4.7,
-    "spyDip": true,
-    "rsRank": 63
-   },
-   {
-    "symbol": "CAH",
-    "day": "2026-12-14",
-    "close": 265.02,
-    "rs": 82,
-    "rsi2": 7.2,
-    "spyDip": true,
-    "rsRank": 64
-   },
-   {
-    "symbol": "MPC",
-    "day": "2026-12-14",
-    "close": 344.2,
-    "rs": 82,
-    "rsi2": 4.3,
-    "spyDip": true,
-    "rsRank": 65
-   },
-   {
-    "symbol": "CHD",
-    "day": "2026-12-14",
-    "close": 110.07,
-    "rs": 82,
-    "rsi2": 1.4,
-    "spyDip": true,
-    "rsRank": 66
-   },
-   {
-    "symbol": "SIRI",
-    "day": "2026-12-14",
-    "close": 31.84,
-    "rs": 82,
-    "rsi2": 4,
-    "spyDip": true,
-    "rsRank": 67
-   },
-   {
-    "symbol": "INSW",
-    "day": "2026-12-14",
-    "close": 92.34,
-    "rs": 82,
-    "rsi2": 2.2,
-    "spyDip": true,
-    "rsRank": 68
-   },
-   {
-    "symbol": "PG",
-    "day": "2026-12-14",
-    "close": 172.72,
-    "rs": 82,
-    "rsi2": 4.9,
-    "spyDip": true,
-    "rsRank": 69
-   },
-   {
-    "symbol": "PK",
-    "day": "2026-12-14",
-    "close": 16.29,
-    "rs": 81,
-    "rsi2": 6.8,
-    "spyDip": true,
-    "rsRank": 70
-   },
-   {
-    "symbol": "TRMD",
-    "day": "2026-12-14",
-    "close": 33.31,
-    "rs": 81,
-    "rsi2": 4.2,
-    "spyDip": true,
-    "rsRank": 71
-   },
-   {
-    "symbol": "GIB",
-    "day": "2026-12-14",
-    "close": 83.91,
-    "rs": 81,
-    "rsi2": 7.6,
-    "spyDip": true,
-    "rsRank": 72
-   },
-   {
-    "symbol": "PSX",
-    "day": "2026-12-14",
-    "close": 234.33,
-    "rs": 81,
-    "rsi2": 4.2,
-    "spyDip": true,
-    "rsRank": 73
-   },
-   {
-    "symbol": "CDW",
-    "day": "2026-12-14",
-    "close": 166.6,
-    "rs": 80,
-    "rsi2": 2,
-    "spyDip": true,
-    "rsRank": 74
-   },
-   {
-    "symbol": "LMT",
-    "day": "2026-12-14",
-    "close": 610.31,
-    "rs": 80,
-    "rsi2": 9.6,
-    "spyDip": true,
-    "rsRank": 75
-   },
-   {
-    "symbol": "FA",
-    "day": "2026-12-14",
-    "close": 20.31,
-    "rs": 80,
-    "rsi2": 1.8,
-    "spyDip": true,
-    "rsRank": 76
-   },
-   {
-    "symbol": "HUM",
-    "day": "2026-12-14",
-    "close": 408.82,
-    "rs": 80,
-    "rsi2": 6.2,
-    "spyDip": true,
-    "rsRank": 77
-   },
-   {
-    "symbol": "CPAY",
-    "day": "2026-12-14",
-    "close": 434.78,
-    "rs": 80,
-    "rsi2": 0.9,
-    "spyDip": true,
-    "rsRank": 78
-   }
-  ],
+  "today": [],
   "history": [
    {
     "symbol": "SLS",
@@ -1418,68 +715,25 @@
    "avgVsSpy": 0
   }
  },
- "generated": "2026-12-15T15:44:20.077Z",
- "asOf": "2026-12-14",
+ "generated": "2026-12-16T09:38:06.183Z",
+ "asOf": "2026-12-15",
  "shadowOnly": true,
  "regime": false,
  "today": {
-  "day": "2026-12-14",
-  "scored": 604,
+  "day": "2026-12-15",
+  "scored": 0,
   "counts": [
-   176,
-   124,
-   136,
-   144,
-   21,
-   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
   ],
-  "picks": [
-   {
-    "symbol": "ORKA",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "volume",
-     "catalyst",
-     "nearHigh"
-    ],
-    "close": 109.37,
-    "stop": 95.75,
-    "rs": 99
-   },
-   {
-    "symbol": "SHOP",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 164.23,
-    "stop": 146.87,
-    "rs": 93
-   },
-   {
-    "symbol": "RYTM",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 127.75,
-    "stop": 119.17,
-    "rs": 91
-   }
-  ]
+  "picks": []
  },
  "history": [
   {
@@ -1642,6 +896,22 @@
      "rs": 91
     }
    ]
+  },
+  {
+   "day": "2026-12-15",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
   }
  ],
  "graded": {
@@ -5948,14 +5218,39 @@
     ],
     "retPct": -0.08,
     "forward": false
+   },
+   {
+    "id": "mxnqeonh0",
+    "symbol": "ELVN",
+    "day": "2026-12-14",
+    "n": 1,
+    "factors": [
+     "rs"
+    ],
+    "retPct": -0.83,
+    "forward": false
+   },
+   {
+    "id": "mxou252a8",
+    "symbol": "RLAY",
+    "day": "2026-12-15",
+    "n": 4,
+    "factors": [
+     "trend",
+     "rs",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -2.69,
+    "forward": true
    }
   ],
   "forward": {
    "hi": {
-    "n": 0,
+    "n": 1,
     "winRate": 0,
     "profitFactor": 0,
-    "expectancy": 0,
+    "expectancy": -2.69,
     "avgR": 0,
     "avgDays": 0
    },
@@ -5978,9 +5273,9 @@
     "avgDays": 0
    },
    "lo": {
-    "n": 286,
-    "winRate": 38.81,
-    "profitFactor": 0.9,
+    "n": 287,
+    "winRate": 38.68,
+    "profitFactor": 0.89,
     "expectancy": -0.1,
     "avgR": 0,
     "avgDays": 0
