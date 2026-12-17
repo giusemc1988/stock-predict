@@ -1,45 +1,45 @@
 # Atlas ledger (auto, no AI)
 
-As of 2026-12-17T01:29:35.923Z. All: 500 trades, WR 39.6%, PF 0.86, net $-429.82, costs $252.84. Last 50: WR 22%, PF 0.57, net $-216.25.
+As of 2026-12-17T23:43:44.107Z. All: 500 trades, WR 39.6%, PF 0.88, net $-381.04, costs $255.43. Last 50: WR 22%, PF 0.54, net $-207.43.
 
 Buckets under 30 trades are noise. Sorted worst net first.
 
 ## vs SPY (same dates and minutes, Atlas after costs)
-- Whole account 2026-10-22 to 2026-12-16: Atlas -0.43% vs SPY buy-and-hold -9.83%. Atlas keeps most of the account in cash, so this line mostly shows the cash, not the picks.
-- Same money in SPY for the same minutes: Atlas $-429.82 vs SPY $303.27.
-- All: avg per trade -0.033% vs SPY 0.01% in the same minutes = **-0.043%** (t -0.3, 500 trades).
-- Last 50: avg per trade -0.804% vs SPY -0.408% in the same minutes = **-0.396%** (t -0.84, 50 trades).
+- Whole account 2026-10-22 to 2026-12-17: Atlas -0.38% vs SPY buy-and-hold -6.02%. Atlas keeps most of the account in cash, so this line mostly shows the cash, not the picks.
+- Same money in SPY for the same minutes: Atlas $-381.04 vs SPY $360.51.
+- All: avg per trade 0% vs SPY 0.04% in the same minutes = **-0.04%** (t -0.28, 500 trades).
+- Last 50: avg per trade -0.71% vs SPY -0.108% in the same minutes = **-0.602%** (t -1.28, 50 trades).
 - Beats SPY only when the average excess is above 0 with t at least 2 (a few hundred trades at today's noise).
 
 ## Go-live gate: NOT READY (real money stays off unless every line is ok; trades counted are all-time, so re-baseline when rules change)
 - OK  at least 200 trades under the current rules: 500
-- NO  profit factor at least 1.3: 0.86
-- NO  profit factor lower bound (5% bootstrap) above 1: 0.65
-- NO  at least 90 days of history: 55
-- OK  max drawdown under $3,000: 809
-- NO  beats SPY in the same minutes after costs (avg excess above 0, t at least 2): -0.043% t -0.3
+- NO  profit factor at least 1.3: 0.88
+- NO  profit factor lower bound (5% bootstrap) above 1: 0.66
+- NO  at least 90 days of history: 56
+- OK  max drawdown under $3,000: 827
+- NO  beats SPY in the same minutes after costs (avg excess above 0, t at least 2): -0.04% t -0.28
 
 ## kind
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| day | 463 | 40.2% | 0.87 | -344.43 | 240.01 |
+| day | 463 | 40.2% | 0.89 | -295.65 | 242.6 |
 | long | 37 | 32.4% | 0.75 | -85.39 | 12.83 |
 
 ## source
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| gainer | 420 | 39.3% | 0.9 | -274.88 | 220.61 |
+| gainer | 421 | 39.2% | 0.92 | -226.45 | 223.3 |
 | watchlist | 36 | 30.6% | 0.22 | -124.22 | 17.53 |
-| active | 44 | 50% | 0.82 | -30.72 | 14.7 |
+| active | 43 | 51.2% | 0.83 | -30.37 | 14.6 |
 
 ## hour ET
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| 09:00 | 180 | 40% | 0.88 | -183.28 | 101.88 |
-| 11:00 | 50 | 38% | 0.56 | -143.59 | 27.5 |
-| 10:00 | 94 | 36.2% | 0.81 | -101.01 | 44.78 |
+| 09:00 | 184 | 39.1% | 0.87 | -199.12 | 104.84 |
+| 11:00 | 49 | 38.8% | 0.57 | -140.94 | 27.3 |
 | 15:00 | 36 | 36.1% | 0.49 | -69.87 | 25 |
-| 12:00 | 45 | 44.4% | 0.62 | -56.21 | 19.61 |
+| 12:00 | 44 | 45.5% | 0.63 | -53.52 | 19.41 |
+| 10:00 | 92 | 37% | 0.92 | -41.73 | 44.81 |
 | 14:00 | 36 | 47.2% | 0.5 | -29.47 | 5.87 |
 | 13:00 | 39 | 38.5% | 0.85 | -6.92 | 9.08 |
 | 08:00 | 20 | 40% | 1.62 | 160.53 | 19.12 |
@@ -47,8 +47,8 @@ Buckets under 30 trades are noise. Sorted worst net first.
 ## weekday
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| Thu | 139 | 45.3% | 0.74 | -202.79 | 56.2 |
-| Wed | 112 | 42.9% | 0.78 | -184.46 | 77.49 |
+| Thu | 138 | 44.9% | 0.79 | -170.03 | 58.3 |
+| Wed | 113 | 43.4% | 0.8 | -168.44 | 77.98 |
 | Tue | 81 | 38.3% | 0.53 | -165.01 | 34.17 |
 | Fri | 42 | 42.9% | 1.14 | 38.8 | 19.39 |
 | Mon | 126 | 30.2% | 1.11 | 83.64 | 65.59 |
@@ -56,79 +56,80 @@ Buckets under 30 trades are noise. Sorted worst net first.
 ## stop %
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| 2-3% | 165 | 43% | 0.87 | -178.82 | 102.31 |
-| 1-2% | 151 | 41.1% | 0.85 | -94.92 | 77.52 |
-| <1% | 43 | 34.9% | 0.18 | -90.23 | 16.86 |
-| 3%+ | 141 | 35.5% | 0.93 | -65.85 | 56.15 |
+| 2-3% | 169 | 42.6% | 0.88 | -167.05 | 104.54 |
+| <1% | 41 | 31.7% | 0.17 | -91.22 | 16.66 |
+| 1-2% | 145 | 42.1% | 0.86 | -87.3 | 76.52 |
+| 3%+ | 145 | 35.9% | 0.96 | -35.47 | 57.71 |
 
 ## volume x
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| 3x+ | 170 | 38.8% | 0.72 | -393.43 | 104.07 |
-| 1-1.5x | 69 | 44.9% | 0.8 | -71.02 | 37.25 |
-| <1x | 104 | 38.5% | 0.71 | -36.89 | 16.75 |
-| 1.5-3x | 157 | 38.9% | 1.06 | 71.52 | 94.77 |
+| 3x+ | 173 | 37.6% | 0.72 | -409.84 | 106.73 |
+| 1-1.5x | 67 | 46.3% | 0.83 | -57.33 | 36.86 |
+| <1x | 103 | 38.8% | 0.73 | -34.24 | 16.55 |
+| 1.5-3x | 157 | 39.5% | 1.1 | 120.37 | 95.29 |
 
 ## price
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| $10-30 | 133 | 34.6% | 0.55 | -427.94 | 65.35 |
-| $100+ | 165 | 43% | 0.96 | -27.47 | 84.72 |
-| <$10 | 90 | 37.8% | 0.99 | -9.51 | 49.52 |
-| $30-100 | 112 | 42% | 1.06 | 35.1 | 53.25 |
+| $10-30 | 133 | 33.8% | 0.57 | -422.57 | 65.84 |
+| $100+ | 165 | 41.8% | 0.95 | -39.06 | 85.43 |
+| $30-100 | 111 | 43.2% | 1.05 | 30 | 54.21 |
+| <$10 | 91 | 39.6% | 1.07 | 50.59 | 49.95 |
 
 ## held min
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| <30m | 75 | 17.3% | 0.32 | -869.89 | 58.89 |
-| 30-90m | 130 | 34.6% | 0.86 | -127.73 | 63.17 |
-| 4h+ | 58 | 46.6% | 1.89 | 232.25 | 30.9 |
-| 1.5-4h | 237 | 47.7% | 1.52 | 335.55 | 99.88 |
+| <30m | 76 | 17.1% | 0.31 | -888.32 | 59.44 |
+| 30-90m | 129 | 35.7% | 0.89 | -97.9 | 63.14 |
+| 4h+ | 60 | 48.3% | 2.03 | 267.67 | 31.67 |
+| 1.5-4h | 235 | 46.8% | 1.51 | 337.51 | 101.18 |
 
 ## exit reason
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| stop | 194 | 0% | 0 | -2682.64 | 128.34 |
-| time | 122 | 52.5% | 0.75 | -59.17 | 48.88 |
+| stop | 193 | 0% | 0 | -2698.21 | 128.71 |
+| time | 119 | 50.4% | 0.69 | -79.34 | 49.71 |
 | signal | 4 | 25% | 0.09 | -14.38 | 1.34 |
 | hold | 3 | 66.7% | 4.93 | 21.19 | 1.48 |
-| close | 105 | 56.2% | 4.03 | 344.63 | 47.48 |
-| target | 72 | 100% | 99 | 1960.55 | 25.32 |
+| close | 107 | 57% | 4.34 | 380.05 | 48.25 |
+| target | 74 | 100% | 99 | 2009.65 | 25.94 |
 
 ## regime
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| high | 247 | 41.3% | 0.83 | -269.51 | 111.21 |
-| normal | 243 | 38.7% | 0.92 | -112.7 | 136.02 |
+| high | 245 | 40.4% | 0.83 | -272.27 | 111.94 |
+| normal | 245 | 39.6% | 0.96 | -61.16 | 137.88 |
 | calm | 10 | 20% | 0.02 | -47.61 | 5.61 |
 
 ## grade
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| B | 284 | 40.5% | 0.68 | -534.77 | 133.92 |
-| A | 152 | 35.5% | 0.92 | -86.97 | 83.73 |
+| B | 284 | 40.1% | 0.68 | -542.12 | 135.58 |
+| A | 152 | 36.2% | 0.97 | -30.84 | 84.66 |
 | D | 1 | 100% | 99 | 4.6 | 0.47 |
 | C | 63 | 44.4% | 1.64 | 187.32 | 34.72 |
 
 ## real-time gap at entry
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| untagged | 499 | 39.7% | 0.86 | -419.29 | 252.26 |
-| within 0.3% | 1 | 0% | 0 | -10.53 | 0.58 |
+| untagged | 496 | 39.5% | 0.87 | -404 | 253.68 |
+| within 0.3% | 3 | 33.3% | 1.29 | 3.56 | 1.47 |
+| ran +0.3..1% | 1 | 100% | 99 | 19.4 | 0.28 |
 
 ## catalyst
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| untagged | 429 | 41.5% | 0.86 | -353.95 | 211.66 |
-| no company news | 51 | 23.5% | 0.81 | -91.27 | 30.01 |
+| untagged | 421 | 41.8% | 0.88 | -288.23 | 210.79 |
+| no company news | 57 | 24.6% | 0.82 | -92.8 | 32.66 |
 | news: fda | 3 | 0% | 0 | -20.95 | 2.01 |
 | news: earnings | 4 | 50% | 0.58 | -11.65 | 2.59 |
+| news: analyst | 9 | 33.3% | 1.21 | 8.95 | 3.97 |
 | news: deal | 6 | 50% | 1.88 | 23.64 | 3.41 |
-| news: analyst | 7 | 42.9% | 1.93 | 24.36 | 3.16 |
 
 ## passes filters
 | bucket | n | WR | PF | net $ | costs $ |
 |---|---|---|---|---|---|
-| yes | 278 | 33.5% | 0.84 | -418.85 | 186.69 |
+| yes | 288 | 33.7% | 0.85 | -386.69 | 190.77 |
 | no | 35 | 22.9% | 0.6 | -105.7 | 37.74 |
-| untagged | 187 | 51.9% | 1.49 | 94.73 | 28.41 |
+| untagged | 177 | 52.5% | 1.63 | 111.35 | 26.92 |
