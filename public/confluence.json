@@ -666,7 +666,10 @@
     "rs": 80,
     "rsi2": 2,
     "spyDip": true,
-    "rsRank": 74
+    "rsRank": 74,
+    "retPct": 1.6,
+    "days": 1,
+    "vsSpy": 3.39
    },
    {
     "symbol": "LMT",
@@ -706,21 +709,21 @@
    }
   ],
   "graded": {
-   "n": 0,
-   "winRate": 0,
-   "profitFactor": 0,
-   "expectancy": 0,
+   "n": 1,
+   "winRate": 100,
+   "profitFactor": 99,
+   "expectancy": 1.6,
    "avgR": 0,
-   "avgDays": 0,
-   "avgVsSpy": 0
+   "avgDays": 1,
+   "avgVsSpy": 3.39
   }
  },
- "generated": "2026-12-16T09:38:06.183Z",
- "asOf": "2026-12-15",
+ "generated": "2026-12-17T01:56:01.997Z",
+ "asOf": "2026-12-16",
  "shadowOnly": true,
  "regime": false,
  "today": {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "scored": 0,
   "counts": [
    0,
@@ -899,6 +902,22 @@
   },
   {
    "day": "2026-12-15",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
+  },
+  {
+   "day": "2026-12-16",
    "scored": 0,
    "counts": [
     0,
@@ -5243,6 +5262,50 @@
     ],
     "retPct": -2.69,
     "forward": true
+   },
+   {
+    "id": "mxndjpp80",
+    "symbol": "LIFE",
+    "day": "2026-12-14",
+    "n": -1,
+    "factors": [],
+    "retPct": -0.06,
+    "forward": false
+   },
+   {
+    "id": "mxq8ffet1",
+    "symbol": "IRDM",
+    "day": "2026-12-16",
+    "n": 3,
+    "factors": [
+     "rs",
+     "breakout",
+     "volume"
+    ],
+    "retPct": -2.82,
+    "forward": true
+   },
+   {
+    "id": "mxq9hzwm1",
+    "symbol": "IRDM",
+    "day": "2026-12-16",
+    "n": 3,
+    "factors": [
+     "rs",
+     "breakout",
+     "volume"
+    ],
+    "retPct": -1.79,
+    "forward": true
+   },
+   {
+    "id": "mxqladqi0",
+    "symbol": "XENE",
+    "day": "2026-12-16",
+    "n": 0,
+    "factors": [],
+    "retPct": -1.28,
+    "forward": true
    }
   ],
   "forward": {
@@ -5255,10 +5318,10 @@
     "avgDays": 0
    },
    "lo": {
-    "n": 0,
+    "n": 3,
     "winRate": 0,
     "profitFactor": 0,
-    "expectancy": 0,
+    "expectancy": -1.96,
     "avgR": 0,
     "avgDays": 0
    }
