@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17T01:55:16.443Z",
- "asOf": "2026-12-15",
+ "generated": "2026-12-18T00:59:54.310Z",
+ "asOf": "2026-12-17",
  "strategy": "leaders-tight-base",
  "score": {
-  "graded": 8,
-  "wins": 0,
-  "winRate": 0,
-  "avgPct": -4.93,
-  "avgR": -0.89,
-  "profitFactor": 0,
+  "graded": 9,
+  "wins": 1,
+  "winRate": 11.1,
+  "avgPct": -4.15,
+  "avgR": -0.75,
+  "profitFactor": 0.05,
   "status": "testing",
   "need": 20
  },
@@ -19,7 +19,7 @@
    "entry": 40.22,
    "stop": 38.13,
    "adr": 5.19,
-   "age": 1
+   "age": 3
   },
   {
    "symbol": "BB",
@@ -27,7 +27,7 @@
    "entry": 11.49,
    "stop": 10.77,
    "adr": 6.25,
-   "age": 0
+   "age": 2
   },
   {
    "symbol": "HNGE",
@@ -35,7 +35,7 @@
    "entry": 124,
    "stop": 118.08,
    "adr": 4.77,
-   "age": 0
+   "age": 2
   },
   {
    "symbol": "BRBR",
@@ -43,7 +43,7 @@
    "entry": 18,
    "stop": 16.8,
    "adr": 6.66,
-   "age": 0
+   "age": 2
   },
   {
    "symbol": "UFPT",
@@ -51,6 +51,46 @@
    "entry": 323.38,
    "stop": 310,
    "adr": 4.14,
+   "age": 2
+  },
+  {
+   "symbol": "XNCR",
+   "setupDay": "2026-12-17",
+   "entry": 42.19,
+   "stop": 39.97,
+   "adr": 5.26,
+   "age": 0
+  },
+  {
+   "symbol": "FIGS",
+   "setupDay": "2026-12-17",
+   "entry": 23.04,
+   "stop": 21.9,
+   "adr": 4.96,
+   "age": 0
+  },
+  {
+   "symbol": "PRCH",
+   "setupDay": "2026-12-17",
+   "entry": 24.18,
+   "stop": 22.94,
+   "adr": 5.14,
+   "age": 0
+  },
+  {
+   "symbol": "ANF",
+   "setupDay": "2026-12-17",
+   "entry": 185.91,
+   "stop": 175.89,
+   "adr": 5.39,
+   "age": 0
+  },
+  {
+   "symbol": "LFST",
+   "setupDay": "2026-12-17",
+   "entry": 15.1,
+   "stop": 14.32,
+   "adr": 5.16,
    "age": 0
   }
  ],
@@ -61,19 +101,9 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "days": 11,
-   "lastClose": 14.71,
-   "openPct": 1.45
-  },
-  {
-   "symbol": "AMPL",
-   "entryDay": "2026-12-01",
-   "entry": 17.9,
-   "stop": 16.89,
-   "adr": 5.62,
-   "days": 11,
-   "lastClose": 18.81,
-   "openPct": 5.08
+   "days": 13,
+   "lastClose": 14.84,
+   "openPct": 2.34
   },
   {
    "symbol": "KOD",
@@ -81,9 +111,9 @@
    "entry": 129.5,
    "stop": 115.65,
    "adr": 5.97,
-   "days": 1,
-   "lastClose": 123.09,
-   "openPct": -4.95
+   "days": 3,
+   "lastClose": 134.4,
+   "openPct": 3.78
   }
  ],
  "closed": [
@@ -173,6 +203,17 @@
    "retPct": -0.19,
    "r": -0.04,
    "days": 10,
+   "reason": "trail"
+  },
+  {
+   "symbol": "AMPL",
+   "entryDay": "2026-12-01",
+   "exitDay": "2026-12-16",
+   "entry": 17.9,
+   "exit": 18.32,
+   "retPct": 2.05,
+   "r": 0.36,
+   "days": 12,
    "reason": "trail"
   }
  ]
