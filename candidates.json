@@ -1,0 +1,327 @@
+{
+ "source": "tradingview-screener",
+ "generatedAt": 1797631375567,
+ "matched": 565,
+ "rows": [
+  {
+   "symbol": "SIND",
+   "price": 12.5,
+   "marketCap": 1984886117,
+   "rvol": 13.58,
+   "changePct": 21.6,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MOS",
+   "price": 21.41,
+   "marketCap": 6806317552,
+   "rvol": 13.3,
+   "changePct": 3.83,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GM",
+   "price": 85.1,
+   "marketCap": 71786059579,
+   "rvol": 10.01,
+   "changePct": 2.08,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "COLD",
+   "price": 15.15,
+   "marketCap": 4325810964,
+   "rvol": 8.37,
+   "changePct": 2.09,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PSQL",
+   "price": 7.41,
+   "marketCap": 1573096212,
+   "rvol": 8.05,
+   "changePct": 5.86,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GTX",
+   "price": 21.29,
+   "marketCap": 3930254227,
+   "rvol": 7.97,
+   "changePct": 2.31,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GILT",
+   "price": 5.29,
+   "marketCap": 407869186,
+   "rvol": 6.41,
+   "changePct": 6.87,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "SSMR",
+   "price": 13.43,
+   "marketCap": 1933123489,
+   "rvol": 6.39,
+   "changePct": 5.25,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BRK.B",
+   "price": 576.17,
+   "marketCap": 1224397194123,
+   "rvol": 5.43,
+   "changePct": 1.69,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MD",
+   "price": 28.93,
+   "marketCap": 2260148113,
+   "rvol": 5.43,
+   "changePct": 1.15,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DINO",
+   "price": 86.88,
+   "marketCap": 14888725556,
+   "rvol": 5.4,
+   "changePct": 1.33,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RPD",
+   "price": 20.34,
+   "marketCap": 1394017531,
+   "rvol": 5.0,
+   "changePct": 7.39,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BB",
+   "price": 12.72,
+   "marketCap": 7467050056,
+   "rvol": 4.75,
+   "changePct": 8.63,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "HCSG",
+   "price": 25.39,
+   "marketCap": 1712098595,
+   "rvol": 4.68,
+   "changePct": 2.05,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "RDWR",
+   "price": 47.5,
+   "marketCap": 1998918194,
+   "rvol": 4.6,
+   "changePct": 6.03,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "LTH",
+   "price": 43.96,
+   "marketCap": 9873570226,
+   "rvol": 4.59,
+   "changePct": 2.47,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AM",
+   "price": 20.94,
+   "marketCap": 9890925041,
+   "rvol": 4.57,
+   "changePct": 3.15,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SGRY",
+   "price": 27.09,
+   "marketCap": 3546678874,
+   "rvol": 4.5,
+   "changePct": 3.32,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "MCHP",
+   "price": 64.51,
+   "marketCap": 35107865709,
+   "rvol": 4.49,
+   "changePct": 1.43,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "KBDC",
+   "price": 12.12,
+   "marketCap": 797551351,
+   "rvol": 4.46,
+   "changePct": 1.25,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "MRCY",
+   "price": 87.33,
+   "marketCap": 5320335660,
+   "rvol": 4.32,
+   "changePct": 1.25,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "VNOM",
+   "price": 38.92,
+   "marketCap": 14030682054,
+   "rvol": 4.32,
+   "changePct": 2.47,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "ROP",
+   "price": 455.39,
+   "marketCap": 45100201380,
+   "rvol": 4.31,
+   "changePct": 2.24,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CCL",
+   "price": 31.25,
+   "marketCap": 42019066075,
+   "rvol": 4.27,
+   "changePct": 6.51,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TXN",
+   "price": 299.9,
+   "marketCap": 274039724980,
+   "rvol": 4.23,
+   "changePct": 3.1,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "QDEL",
+   "price": 8.17,
+   "marketCap": 560564840,
+   "rvol": 4.19,
+   "changePct": 6.24,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BX",
+   "price": 113.67,
+   "marketCap": 140311233857,
+   "rvol": 4.11,
+   "changePct": 1.77,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "WHD",
+   "price": 57.84,
+   "marketCap": 4643442788,
+   "rvol": 4.08,
+   "changePct": 1.19,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "DAN",
+   "price": 20.95,
+   "marketCap": 2043191004,
+   "rvol": 4.04,
+   "changePct": 11.67,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "BFLY",
+   "price": 6.61,
+   "marketCap": 1767923406,
+   "rvol": 4.03,
+   "changePct": 4.42,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "UUUU",
+   "price": 5.91,
+   "marketCap": 1565133115,
+   "rvol": 4.02,
+   "changePct": 5.91,
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "BSY",
+   "price": 38.72,
+   "marketCap": 11697036491,
+   "rvol": 3.96,
+   "changePct": 1.47,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "PLGO",
+   "price": 26.01,
+   "marketCap": 2063770854,
+   "rvol": 3.92,
+   "changePct": 2.6,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TPC",
+   "price": 99.5,
+   "marketCap": 5230627121,
+   "rvol": 3.9,
+   "changePct": 5.63,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "REZI",
+   "price": 20.26,
+   "marketCap": 3082918468,
+   "rvol": 3.86,
+   "changePct": 2.07,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "TPR",
+   "price": 121.13,
+   "marketCap": 23804042520,
+   "rvol": 3.82,
+   "changePct": 1.95,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "WBI",
+   "price": 30.98,
+   "marketCap": 3831194513,
+   "rvol": 3.82,
+   "changePct": 3.03,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "COKE",
+   "price": 223.96,
+   "marketCap": 14907740305,
+   "rvol": 3.81,
+   "changePct": 4.93,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "OSW",
+   "price": 31.36,
+   "marketCap": 3138789348,
+   "rvol": 3.8,
+   "changePct": 2.13,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "INVX",
+   "price": 22.0,
+   "marketCap": 1542373823,
+   "rvol": 3.76,
+   "changePct": 1.24,
+   "exchange": "NYSE"
+  }
+ ]
+}
