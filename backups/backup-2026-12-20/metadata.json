@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-20T22:57:55.838Z",
+  "version": "2.0.54",
+  "branch": "main",
+  "commit": "d7baf17a361028e5e21805ee90ddbc8bc8896d42",
+  "counts": {
+    "practice": {
+      "keys": 8,
+      "saved": 6,
+      "failed": 0
+    },
+    "settings": {
+      "keys": 16,
+      "saved": 5,
+      "failed": 0
+    }
+  },
+  "note": "Keys holding secrets (API keys, tokens, Telegram config) are excluded. Restore with scripts/restore-kv.js"
+}
