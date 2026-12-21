@@ -139,6 +139,7 @@ export interface AiRules {
   practiceTradeNotifications: boolean // notify before Neo places a practice trade
   telegramNotifications: boolean // send trade notifications to Telegram
   telegramToken: string // Telegram bot token (stored on server, never in browser)
+  telegramSetupRecord: boolean // each Telegram buy shows the real record (trades, win %, PF) of the same setup and a strong/weak grade
   telegramChartLink: boolean // each Telegram buy/sell alert carries a link to a chart with entry, TP, SL and the buy/sell points marked
   walkForwardValidatorOn: boolean // validate signals on data the ranking was not tuned on; mark as "Proven" only when win rate > 50% out-of-sample
   potentialListOn: boolean // show a "Potential" list of stocks with good BUY signals in the watchlist
@@ -297,6 +298,7 @@ export const DEFAULT_AI_RULES: AiRules = {
   telegramNotifications: true,
   telegramToken: '',
   telegramChartLink: true,
+  telegramSetupRecord: true,
   walkForwardValidatorOn: true,
   potentialListOn: true,
   practiceVolFilter: true,
@@ -471,6 +473,7 @@ export const RULE_FIELDS: RuleField[] = [
   { group: 'jarvis', key: 'localAiOn', en: 'Use local AI: Ollama on your computer writes the Brief with a model you have installed (works only when this app runs on that computer; falls back to Gemini if Brief AI is on)', vi: 'Dùng AI cục bộ: Ollama trên máy bạn viết bản tin bằng mô hình đã cài (chỉ hoạt động khi ứng dụng chạy trên máy đó; dự phòng Gemini nếu AI viết bản tin đang bật)' },
   { group: 'modules', key: 'orderFlowEstimate', en: 'Show estimated order flow when live data unavailable', vi: 'Hiện dòng lệnh ước tính khi không có dữ liệu trực tiếp' },
   { group: 'modules', key: 'practiceTradeNotifications', en: 'Notify before placing a practice trade (symbol, side, entry, stop, target, reason)', vi: 'Báo trước khi đặt lệnh luyện tập (mã, mua/bán, vào, cắt lỗ, chốt lời, lý do)' },
+  { group: 'jarvis', key: 'telegramSetupRecord', en: 'Telegram buy alerts show the real record of the same setup (trades, win rate, profit factor) and mark it STRONG only above PF 1.3 after 30 trades', vi: 'Tin MUA trên Telegram ghi thành tích thật của cùng loại setup (số lệnh, % thắng, PF), chỉ gắn MẠNH khi PF trên 1,3 sau 30 lệnh' },
   { group: 'jarvis', key: 'telegramChartLink', en: 'Telegram alerts include a chart link with entry, take-profit, stop-loss and the buy/sell points marked', vi: 'Tin Telegram kèm link chart có đánh dấu giá vào, chốt lời, cắt lỗ và điểm mua/bán' },
   { group: 'jarvis', key: 'telegramNotifications', en: 'Send practice trades to Telegram bot (instant notifications, requires token)', vi: 'Gửi giao dịch luyện tập vào Telegram (thông báo ngay lập tức, cần token)' },
   { group: 'modules', key: 'practiceVolFilter', en: 'Practice buys only on normal or higher volume (15m volume at least 1x its average)', vi: 'Luyện tập chỉ mua khi khối lượng bình thường trở lên (khối lượng 15 phút ít nhất 1 lần trung bình)' },

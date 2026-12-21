@@ -20,6 +20,8 @@ export interface SignalChart {
   exitAt?: number
   exitReason?: string
   kind?: 'day' | 'long'
+  /** The setup's real record when the signal was sent (src/lib/setupRecord.ts). */
+  record?: { n: number; winRate: number | null; pf: number | null; grade: 'strong' | 'ok' | 'weak' | 'new' }
 }
 
 // 6 significant digits keeps the link short but exact enough for coins priced under a cent
@@ -28,6 +30,7 @@ const num = (n: number) => String(Number(n.toPrecision(6)))
 export function signalUrl(s: SignalChart, base = APP_URL): string {
   const q = new URLSearchParams({ s: s.symbol, tf: s.tf, e: num(s.entry), sl: num(s.stop), tp: num(s.target), t: String(Math.round(s.at)) })
   if (s.kind) q.set('k', s.kind)
+  if (s.record) q.set('rec', [s.record.n, s.record.winRate ?? '', s.record.pf ?? '', s.record.grade].join(','))
   if (s.exit != null && s.exitAt != null) {
     q.set('x', num(s.exit))
     q.set('xt', String(Math.round(s.exitAt)))
@@ -47,6 +50,9 @@ export function parseSignal(search: string): SignalChart | null {
   const out: SignalChart = { symbol, tf: q.get('tf') || '15m', entry, stop, target, at }
   const k = q.get('k')
   if (k === 'day' || k === 'long') out.kind = k
+  const rec = (q.get('rec') ?? '').split(',')
+  if (rec.length === 4 && /^\d+$/.test(rec[0]) && ['strong', 'ok', 'weak', 'new'].includes(rec[3]))
+    out.record = { n: Number(rec[0]), winRate: finite(rec[1]), pf: finite(rec[2]), grade: rec[3] as 'strong' | 'ok' | 'weak' | 'new' }
   const [exit, exitAt] = [finite(q.get('x')), finite(q.get('xt'))]
   if (exit != null && exitAt != null) {
     out.exit = exit

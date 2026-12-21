@@ -14,6 +14,9 @@ export interface BuyInfo {
   kind?: 'day' | 'long'
   /** Link to the annotated chart (src/lib/signalLink.ts); omitted when the setting is off. */
   chart?: string
+  /** The setup's real record lines (src/lib/setupRecord.ts recordLines), and whether it graded strong. */
+  record?: string[]
+  strong?: boolean
 }
 
 export interface SellInfo {
@@ -71,11 +74,12 @@ const clip = (s: string, max = 90) => (s.length > max ? `${s.slice(0, max - 1)}�
 
 export const buyText = (b: BuyInfo) =>
   [
-    `🟢 MUA ${b.symbol}${b.kind === 'long' ? ' (dài hạn)' : ' (trong ngày)'}`,
+    `🟢 MUA ${b.symbol}${b.kind === 'long' ? ' (dài hạn)' : ' (trong ngày)'}${b.strong ? ' ⭐' : ''}`,
     `Số lượng ${qty(b.qty)} cổ @ ${usd(b.entry)} (≈ ${usd(b.qty * b.entry)})`,
     `⚖️ Nếu cắt lỗ mất tối đa ≈ ${usd(b.qty * (b.entry - b.stop))}, nếu chốt lời được ≈ ${usd(b.qty * (b.target - b.entry))}`,
     `🎯 Chốt lời ${usd(b.target)} (${pct(((b.target - b.entry) / b.entry) * 100)})`,
     `🛑 Cắt lỗ ${usd(b.stop)} (${pct(((b.stop - b.entry) / b.entry) * 100)})`,
+    ...(b.record ?? []),
     `💬 ${clip(b.reason)}`,
     `🕐 ${vnTime(b.at)} VN`,
     ...(b.chart ? [`📈 Xem chart: ${b.chart}`] : []),

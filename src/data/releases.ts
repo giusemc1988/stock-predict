@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.55'
+export const APP_VERSION = '2.0.56'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.56',
+    date: '2026-12-21',
+    changes: ['Atlas: every Telegram buy now shows the real record of the same setup (day/long, stock/crypto, where the pick came from): its last 100 closed paper trades, win rate, profit factor and average result after costs. It is marked ⭐ STRONG only with 30+ trades and PF above 1.3, WEAK when it loses after costs, and "not enough data" under 30 trades. The chart page shows the same line. Nothing changes in what Atlas buys. Off switch in Settings > AI rules.'],
+    changesVi: ['Atlas: mỗi tin MUA trên Telegram giờ ghi thành tích thật của đúng loại setup đó (trong ngày/dài hạn, cổ phiếu/crypto, nguồn chọn mã): 100 lệnh paper gần nhất đã đóng, % thắng, PF và lời/lỗ trung bình sau phí. Chỉ gắn ⭐ MẠNH khi có từ 30 lệnh và PF trên 1,3, gắn YẾU khi setup đang lỗ sau phí, và "chưa đủ số liệu" khi dưới 30 lệnh. Trang chart cũng hiện dòng này. Atlas mua gì vẫn giữ nguyên. Có công tắc tắt trong Cài đặt > Quy tắc AI.'],
+  },
   {
     version: '2.0.55',
     date: '2026-12-21',
