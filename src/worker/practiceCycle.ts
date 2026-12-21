@@ -5,6 +5,7 @@
  */
 import { buyText, sellText, summaryText } from '../lib/telegramText'
 import { signalUrl } from '../lib/signalLink'
+import { recordLines, setupKeyOf, setupRecord } from '../lib/setupRecord'
 import { buildDailyReport } from '../lib/dailyReport'
 import type { Candle } from '../types'
 import { INSTRUMENTS } from '../data/instruments'
@@ -422,12 +423,16 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
 
   // Send Telegram alerts if configured (telegramConfig is read before the scan, see the daily summary above)
   if (telegramConfig?.token && telegramConfig?.chatId) {
-    for (const p of newTrades)
+    for (const p of newTrades) {
+      // the setup's real record (closed paper trades of the same kind, source and asset), shown so the signal can be judged
+      const key = setupKeyOf(p)
+      const rec = rules.telegramSetupRecord ? setupRecord(next.trades, key) : null
       await sendTelegram(
-        buyText({ symbol: p.symbol, qty: p.qty, entry: p.entry, stop: p.stop, target: p.target, reason: p.info?.pick?.vi ?? p.info?.reason ?? 'AI signal', at: p.openedAt, kind: kindOf(p), chart: rules.telegramChartLink ? signalUrl({ symbol: p.symbol, tf: p.tf, entry: p.entry, stop: p.stop, target: p.target, at: p.barTime, kind: kindOf(p) }) : undefined }),
+        buyText({ symbol: p.symbol, qty: p.qty, entry: p.entry, stop: p.stop, target: p.target, reason: p.info?.pick?.vi ?? p.info?.reason ?? 'AI signal', at: p.openedAt, kind: kindOf(p), record: rec ? recordLines(key, rec) : undefined, strong: rec?.grade === 'strong', chart: rules.telegramChartLink ? signalUrl({ symbol: p.symbol, tf: p.tf, entry: p.entry, stop: p.stop, target: p.target, at: p.barTime, kind: kindOf(p), record: rec ? { n: rec.n, winRate: rec.winRate, pf: rec.pf, grade: rec.grade } : undefined }) : undefined }),
         telegramConfig.token,
         telegramConfig.chatId,
       )
+    }
     const seenClosed = new Set(prev.trades.map((t) => t.id))
     for (const t of next.trades.filter((x) => !seenClosed.has(x.id))) await sendTelegram(sellText({ symbol: t.symbol, qty: t.qty, entry: t.entry, exit: t.exit, pnl: t.pnl, retPct: t.retPct, reason: t.exitReason, at: t.closedAt, chart: rules.telegramChartLink ? signalUrl({ symbol: t.symbol, tf: t.tf, entry: t.entry, stop: t.run?.be ? t.entry - t.run.r : t.stop, target: t.target, at: t.barTime, exit: t.exit, exitAt: t.exitBarTime, exitReason: t.exitReason, kind: kindOf(t) }) : undefined }), telegramConfig.token, telegramConfig.chatId)
   }

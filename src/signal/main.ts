@@ -28,6 +28,8 @@ const T = {
     open: 'Đang mở · giá hiện tại',
     paper: 'Lệnh tập (paper), không phải lời khuyên đầu tư. Giờ Chicago.',
     exitAt: 'Thoát',
+    rec: (n: number, wr: string, pf: string) => `Setup này: ${n} lệnh, thắng ${wr}, ${pf}`,
+    grade: { strong: '⭐ MẠNH', ok: 'TRUNG BÌNH', weak: '⚠️ YẾU, đang lỗ sau phí', new: 'chưa đủ 30 lệnh' },
   },
   en: {
     bad: 'This signal link is wrong or incomplete.',
@@ -47,6 +49,8 @@ const T = {
     open: 'Open · last price',
     paper: 'Practice (paper) trade, not investment advice. Chicago time.',
     exitAt: 'Exit',
+    rec: (n: number, wr: string, pf: string) => `This setup: ${n} trades, ${wr} won, ${pf}`,
+    grade: { strong: '⭐ STRONG', ok: 'AVERAGE', weak: '⚠️ WEAK, losing after costs', new: 'under 30 trades' },
   },
 }[lang]
 
@@ -102,8 +106,12 @@ function render(root: HTMLElement, s: SignalChart) {
     tile(T.rr, rr != null ? `1 : ${rr.toFixed(1)}` : '—', s.exitAt != null ? `${T.exitAt} ${clock(s.exitAt)}` : '', 'muted'),
   )
   const status = el('div', 'sg-status muted', T.loading)
+  const r = s.record
+  const record = r
+    ? el('div', `sg-status ${r.grade === 'strong' ? 'up' : r.grade === 'weak' ? 'down' : 'muted'}`, `${T.rec(r.n, r.winRate == null ? '—' : `${r.winRate}%`, r.pf == null ? 'PF —' : `PF ${r.pf}`)} · ${T.grade[r.grade]}`)
+    : null
   const chartBox = el('div', 'sg-chart')
-  root.append(head, tiles, status, chartBox, el('p', 'sg-foot', T.paper))
+  root.append(head, tiles, ...(record ? [record] : []), status, chartBox, el('p', 'sg-foot', T.paper))
 
   const chart = createChart(chartBox, {
     autoSize: true,
