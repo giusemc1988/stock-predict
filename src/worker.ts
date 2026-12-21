@@ -5,7 +5,7 @@
  * Also serves /api/news for Alpaca news feed.
  */
 import { askBrain, brainStatus, cleanAsk, type BrainEnv } from './lib/brainServer'
-import { practiceCycle, type WorkerEnv as PracticeEnv } from './worker/practiceCycle'
+import { practiceCycle, yahoo15m, type WorkerEnv as PracticeEnv } from './worker/practiceCycle'
 import { SHADOW_CRON, shadowGuarded } from './worker/shadowLeads'
 import { leadsReport, parseLeads } from './lib/shadowLeads'
 import { DEFAULT_AI_RULES } from './lib/aiRules'
@@ -702,6 +702,19 @@ export default {
       } catch (e) {
         console.error('Market stocks error:', e)
         return json({ error: String(e) }, 500)
+      }
+    }
+    // 15m bars for the signal chart page (public/signal.html): the same Yahoo feed the Atlas cron trades on, so the
+    // chart shows exactly the bars the signal was taken from. Stocks and crypto (BTC/USDT -> BTC-USD). Cached 60 s.
+    if (pathname === '/api/signal/bars') {
+      if (req.method !== 'GET') return json({ error: 'GET only' }, 405)
+      const symbol = (new URL(req.url).searchParams.get('symbol') ?? '').trim().toUpperCase()
+      if (!/^[A-Z0-9.\-/]{1,20}$/.test(symbol)) return json({ error: 'symbol required' }, 400)
+      try {
+        const candles = await yahoo15m(symbol, 2)
+        return new Response(JSON.stringify({ candles }), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=60' } })
+      } catch (e) {
+        return json({ error: e instanceof Error ? e.message : 'no bars' }, 502)
       }
     }
     if (pathname === '/api/market/stock/candles') {

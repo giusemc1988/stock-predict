@@ -12,6 +12,8 @@ export interface BuyInfo {
   reason: string
   at: number
   kind?: 'day' | 'long'
+  /** Link to the annotated chart (src/lib/signalLink.ts); omitted when the setting is off. */
+  chart?: string
 }
 
 export interface SellInfo {
@@ -23,6 +25,7 @@ export interface SellInfo {
   retPct: number
   reason: ExitCode | string
   at: number
+  chart?: string
 }
 
 export interface SummaryTrade {
@@ -75,6 +78,7 @@ export const buyText = (b: BuyInfo) =>
     `🛑 Cắt lỗ ${usd(b.stop)} (${pct(((b.stop - b.entry) / b.entry) * 100)})`,
     `💬 ${clip(b.reason)}`,
     `🕐 ${vnTime(b.at)} VN`,
+    ...(b.chart ? [`📈 Xem chart: ${b.chart}`] : []),
   ].join('\n')
 
 export const sellText = (s: SellInfo) =>
@@ -83,6 +87,7 @@ export const sellText = (s: SellInfo) =>
     `${usd(s.entry)} → ${usd(s.exit)} · ${qty(s.qty)} cổ`,
     `💬 ${exitVi(s.reason)}`,
     `🕐 ${vnTime(s.at)} VN`,
+    ...(s.chart ? [`📈 Xem chart: ${s.chart}`] : []),
   ].join('\n')
 
 const MAX_ROWS = 10

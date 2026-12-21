@@ -1,0 +1,28 @@
+/* Atlas signal chart page: calm Neo glass look, phone first. */
+:root { color-scheme: dark; }
+html, body { margin: 0; min-height: 100%; background: radial-gradient(120% 80% at 20% 0%, #10233d 0%, #07101c 60%); color: #e6eef9; font-family: Inter, system-ui, -apple-system, sans-serif; }
+.sg { max-width: 980px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px 18px; display: flex; flex-direction: column; gap: 10px; min-height: 100dvh; box-sizing: border-box; }
+.sg-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.sg-sym { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.2px; }
+.sg-side { font-weight: 700; font-size: 13px; padding: 3px 10px; border-radius: 999px; }
+.sg-side.up { background: rgba(14, 203, 129, 0.16); color: #0ecb81; }
+.sg-side.down { background: rgba(246, 70, 93, 0.16); color: #f6465d; }
+.sg-kind { color: #8ea3bd; font-size: 13px; }
+.sg-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.sg-tile { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(255, 255, 255, 0.07); backdrop-filter: blur(12px); }
+.sg-label { font-size: 11px; color: #8ea3bd; text-transform: uppercase; letter-spacing: 0.5px; }
+.sg-value { font-size: 16px; font-variant-numeric: tabular-nums; }
+.sg-sub { font-size: 12px; color: #8ea3bd; font-variant-numeric: tabular-nums; min-height: 1em; }
+.sg-tile.up .sg-value { color: #0ecb81; }
+.sg-tile.down .sg-value { color: #f6465d; }
+.sg-tile.entry .sg-value { color: #4fd1ff; }
+.sg-status { margin: 0; padding: 8px 12px; border-radius: 10px; font-size: 14px; background: rgba(255, 255, 255, 0.04); }
+.sg-status.up { color: #0ecb81; }
+.sg-status.down { color: #f6465d; }
+.sg-status.muted { color: #8ea3bd; }
+.sg-chart { flex: 1; min-height: 360px; border-radius: 14px; overflow: hidden; background: rgba(255, 255, 255, 0.025); border: 1px solid rgba(255, 255, 255, 0.06); }
+.sg-foot { margin: 0; font-size: 11px; color: #6f839c; text-align: center; }
+@media (max-width: 560px) {
+  .sg-tiles { grid-template-columns: repeat(2, 1fr); }
+  .sg-chart { min-height: 58dvh; }
+}

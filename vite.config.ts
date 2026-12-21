@@ -18,6 +18,8 @@ export default defineConfig({
   // Relative asset paths so the build works from any host path (Netlify root or GitHub Pages subfolder).
   base: './',
   plugins: [react()],
+  // second page: the Atlas signal chart opened from Telegram links (signal.html, src/signal/main.ts)
+  build: { rollupOptions: { input: { main: 'index.html', signal: 'signal.html' } } },
   server: {
     proxy: {
       // local dev: /api/home/* goes straight to the home agent on this PC (the Worker does this online)
