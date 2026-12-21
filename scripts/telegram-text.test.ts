@@ -57,3 +57,8 @@ assert.ok(summaryText({ day: '2026-10-22', report, trades: many, equity: 1, tota
 
 if (process.env.SHOW) console.log([buy, win, loss, sum].join('\n\n-----\n\n'))
 console.log('telegram-text ok')
+
+// chart link line (src/lib/signalLink.ts) goes last, only when given
+assert.ok(buyText({ symbol: 'NVDA', qty: 1, entry: 1, stop: 0.9, target: 1.2, reason: 'a', at, chart: 'https://x/signal.html?s=NVDA' }).endsWith('\n📈 Xem chart: https://x/signal.html?s=NVDA'))
+assert.ok(!buy.includes('📈'))
+assert.ok(sellText({ symbol: 'NVDA', qty: 1, entry: 1, exit: 1.1, pnl: 0.1, retPct: 10, reason: 'target', at, chart: 'https://x/c' }).endsWith('📈 Xem chart: https://x/c'))

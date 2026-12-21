@@ -4,6 +4,7 @@
  * Paper only: nothing here places an order.
  */
 import { buyText, sellText, summaryText } from '../lib/telegramText'
+import { signalUrl } from '../lib/signalLink'
 import { buildDailyReport } from '../lib/dailyReport'
 import type { Candle } from '../types'
 import { INSTRUMENTS } from '../data/instruments'
@@ -27,7 +28,7 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (arc-analyst practice)' }
 
 const yahooTicker = (symbol: string) => (symbol.includes('/') ? `${symbol.split('/')[0]}-USD` : symbol)
 
-async function yahoo15m(symbol: string, retries = 3, backoffMs = 500): Promise<Candle[]> {
+export async function yahoo15m(symbol: string, retries = 3, backoffMs = 500): Promise<Candle[]> {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(yahooTicker(symbol))}?interval=15m&range=10d`
   for (let attempt = 0; attempt < retries; attempt++) {
     try {
@@ -423,12 +424,12 @@ export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeSt
   if (telegramConfig?.token && telegramConfig?.chatId) {
     for (const p of newTrades)
       await sendTelegram(
-        buyText({ symbol: p.symbol, qty: p.qty, entry: p.entry, stop: p.stop, target: p.target, reason: p.info?.pick?.vi ?? p.info?.reason ?? 'AI signal', at: p.openedAt, kind: kindOf(p) }),
+        buyText({ symbol: p.symbol, qty: p.qty, entry: p.entry, stop: p.stop, target: p.target, reason: p.info?.pick?.vi ?? p.info?.reason ?? 'AI signal', at: p.openedAt, kind: kindOf(p), chart: rules.telegramChartLink ? signalUrl({ symbol: p.symbol, tf: p.tf, entry: p.entry, stop: p.stop, target: p.target, at: p.barTime, kind: kindOf(p) }) : undefined }),
         telegramConfig.token,
         telegramConfig.chatId,
       )
     const seenClosed = new Set(prev.trades.map((t) => t.id))
-    for (const t of next.trades.filter((x) => !seenClosed.has(x.id))) await sendTelegram(sellText({ symbol: t.symbol, qty: t.qty, entry: t.entry, exit: t.exit, pnl: t.pnl, retPct: t.retPct, reason: t.exitReason, at: t.closedAt }), telegramConfig.token, telegramConfig.chatId)
+    for (const t of next.trades.filter((x) => !seenClosed.has(x.id))) await sendTelegram(sellText({ symbol: t.symbol, qty: t.qty, entry: t.entry, exit: t.exit, pnl: t.pnl, retPct: t.retPct, reason: t.exitReason, at: t.closedAt, chart: rules.telegramChartLink ? signalUrl({ symbol: t.symbol, tf: t.tf, entry: t.entry, stop: t.run?.be ? t.entry - t.run.r : t.stop, target: t.target, at: t.barTime, exit: t.exit, exitAt: t.exitBarTime, exitReason: t.exitReason, kind: kindOf(t) }) : undefined }), telegramConfig.token, telegramConfig.chatId)
   }
 
   // written every run (about 108 KV writes a day; the free tier allows 1,000, so keep per-run writes to this and cronLast) so the last scan time, open P&L and the yardstick stay fresh

@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.54'
+export const APP_VERSION = '2.0.55'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.55',
+    date: '2026-12-21',
+    changes: ['Atlas: every Telegram buy and sell alert now ends with a chart link. It opens a page with the 15-minute candles Atlas traded on, the entry, take-profit and stop-loss lines, BUY/SELL arrows, reward to risk, and whether the price already hit TP or SL, so you can check the signal before acting. Times in Chicago. Off switch in Settings > AI rules. Practice (paper) trades only.'],
+    changesVi: ['Atlas: mỗi tin Telegram MUA và BÁN giờ có thêm link chart ở cuối. Bấm vào sẽ mở trang có nến 15 phút mà Atlas dùng để vào lệnh, các đường giá vào, chốt lời, cắt lỗ, mũi tên MUA/BÁN, tỉ lệ lời/lỗ, và cho biết giá đã chạm chốt lời hay cắt lỗ chưa, để anh xem trước rồi mới quyết. Giờ Chicago. Có công tắc tắt trong Cài đặt > Quy tắc AI. Vẫn chỉ là lệnh tập (paper).'],
+  },
   {
     version: '2.0.54',
     date: '2026-12-14',
