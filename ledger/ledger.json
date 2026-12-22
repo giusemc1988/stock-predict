@@ -1,578 +1,218 @@
 {
- "asOf": "2026-12-18T23:47:10.549Z",
+ "asOf": "2026-12-22T02:16:06.617Z",
  "all": {
-  "n": 500,
-  "wr": 38.6,
-  "net": -518.84,
-  "cost": 259.13,
-  "pf": 0.84
+  "n": 1,
+  "wr": 0,
+  "net": -8.56,
+  "cost": 1.46,
+  "pf": 0
  },
  "last50": {
-  "n": 50,
-  "wr": 18,
-  "net": -273.87,
-  "cost": 28.45,
-  "pf": 0.38
+  "n": 1,
+  "wr": 0,
+  "net": -8.56,
+  "cost": 1.46,
+  "pf": 0
  },
  "dims": {
   "kind": [
    {
     "key": "day",
-    "n": 463,
-    "wr": 39.1,
-    "net": -433.45,
-    "cost": 246.3,
-    "pf": 0.85
-   },
-   {
-    "key": "long",
-    "n": 37,
-    "wr": 32.4,
-    "net": -85.39,
-    "cost": 12.83,
-    "pf": 0.75
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "source": [
    {
     "key": "gainer",
-    "n": 420,
-    "wr": 38.1,
-    "net": -318.33,
-    "cost": 226.07,
-    "pf": 0.89
-   },
-   {
-    "key": "watchlist",
-    "n": 36,
-    "wr": 30.6,
-    "net": -124.22,
-    "cost": 17.53,
-    "pf": 0.22
-   },
-   {
-    "key": "active",
-    "n": 44,
-    "wr": 50,
-    "net": -76.29,
-    "cost": 15.53,
-    "pf": 0.65
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "hour ET": [
    {
     "key": "09:00",
-    "n": 190,
-    "wr": 38.4,
-    "net": -260.6,
-    "cost": 107.72,
-    "pf": 0.84
-   },
-   {
-    "key": "11:00",
-    "n": 40,
-    "wr": 35,
-    "net": -153.56,
-    "cost": 25.8,
-    "pf": 0.53
-   },
-   {
-    "key": "10:00",
-    "n": 94,
-    "wr": 35.1,
-    "net": -92.41,
-    "cost": 46.54,
-    "pf": 0.84
-   },
-   {
-    "key": "15:00",
-    "n": 37,
-    "wr": 35.1,
-    "net": -82.89,
-    "cost": 25.59,
-    "pf": 0.45
-   },
-   {
-    "key": "12:00",
-    "n": 44,
-    "wr": 45.5,
-    "net": -53.52,
-    "cost": 19.41,
-    "pf": 0.63
-   },
-   {
-    "key": "14:00",
-    "n": 36,
-    "wr": 47.2,
-    "net": -29.47,
-    "cost": 5.87,
-    "pf": 0.5
-   },
-   {
-    "key": "13:00",
-    "n": 39,
-    "wr": 38.5,
-    "net": -6.92,
-    "cost": 9.08,
-    "pf": 0.85
-   },
-   {
-    "key": "08:00",
-    "n": 20,
-    "wr": 40,
-    "net": 160.53,
-    "cost": 19.12,
-    "pf": 1.62
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "weekday": [
    {
-    "key": "Thu",
-    "n": 130,
-    "wr": 43.8,
-    "net": -218.09,
-    "cost": 57.94,
-    "pf": 0.75
-   },
-   {
-    "key": "Wed",
-    "n": 113,
-    "wr": 43.4,
-    "net": -168.44,
-    "cost": 77.98,
-    "pf": 0.8
-   },
-   {
-    "key": "Tue",
-    "n": 81,
-    "wr": 38.3,
-    "net": -165.01,
-    "cost": 34.17,
-    "pf": 0.53
-   },
-   {
-    "key": "Fri",
-    "n": 50,
-    "wr": 36,
-    "net": -50.94,
-    "cost": 23.45,
-    "pf": 0.86
-   },
-   {
     "key": "Mon",
-    "n": 126,
-    "wr": 30.2,
-    "net": 83.64,
-    "cost": 65.59,
-    "pf": 1.11
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "stop %": [
    {
-    "key": "2-3%",
-    "n": 179,
-    "wr": 40.2,
-    "net": -302.88,
-    "cost": 109.71,
-    "pf": 0.8
-   },
-   {
-    "key": "<1%",
-    "n": 41,
-    "wr": 31.7,
-    "net": -91.22,
-    "cost": 16.66,
-    "pf": 0.17
-   },
-   {
-    "key": "1-2%",
-    "n": 135,
-    "wr": 41.5,
-    "net": -89.7,
-    "cost": 75.02,
-    "pf": 0.85
-   },
-   {
     "key": "3%+",
-    "n": 145,
-    "wr": 35.9,
-    "net": -35.04,
-    "cost": 57.74,
-    "pf": 0.96
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "volume x": [
    {
-    "key": "3x+",
-    "n": 179,
-    "wr": 36.3,
-    "net": -507.27,
-    "cost": 109.89,
-    "pf": 0.67
-   },
-   {
-    "key": "1-1.5x",
-    "n": 64,
-    "wr": 45.3,
-    "net": -59.29,
-    "cost": 36.46,
-    "pf": 0.83
-   },
-   {
-    "key": "<1x",
-    "n": 99,
-    "wr": 38.4,
-    "net": -43.89,
-    "cost": 15.95,
-    "pf": 0.65
-   },
-   {
     "key": "1.5-3x",
-    "n": 158,
-    "wr": 38.6,
-    "net": 91.61,
-    "cost": 96.83,
-    "pf": 1.08
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "price": [
    {
     "key": "$10-30",
-    "n": 134,
-    "wr": 33.6,
-    "net": -462.83,
-    "cost": 67.35,
-    "pf": 0.55
-   },
-   {
-    "key": "$100+",
-    "n": 163,
-    "wr": 41.1,
-    "net": -69.51,
-    "cost": 86.03,
-    "pf": 0.91
-   },
-   {
-    "key": "$30-100",
-    "n": 112,
-    "wr": 41.1,
-    "net": -15.08,
-    "cost": 55.41,
-    "pf": 0.98
-   },
-   {
-    "key": "<$10",
-    "n": 91,
-    "wr": 38.5,
-    "net": 28.58,
-    "cost": 50.34,
-    "pf": 1.04
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "held min": [
    {
-    "key": "<30m",
-    "n": 77,
-    "wr": 16.9,
-    "net": -901.63,
-    "cost": 59.89,
-    "pf": 0.31
-   },
-   {
-    "key": "30-90m",
-    "n": 131,
-    "wr": 35.1,
-    "net": -127.27,
-    "cost": 64.19,
-    "pf": 0.86
-   },
-   {
-    "key": "4h+",
-    "n": 63,
-    "wr": 47.6,
-    "net": 231,
-    "cost": 33.01,
-    "pf": 1.76
-   },
-   {
     "key": "1.5-4h",
-    "n": 229,
-    "wr": 45.4,
-    "net": 279.06,
-    "cost": 102.04,
-    "pf": 1.39
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "exit reason": [
    {
-    "key": "stop",
-    "n": 200,
-    "wr": 0,
-    "net": -2816.62,
-    "cost": 132.36,
-    "pf": 0
-   },
-   {
     "key": "time",
-    "n": 111,
-    "wr": 48.6,
-    "net": -108.15,
-    "cost": 49.53,
-    "pf": 0.6
-   },
-   {
-    "key": "signal",
-    "n": 4,
-    "wr": 25,
-    "net": -14.38,
-    "cost": 1.34,
-    "pf": 0.09
-   },
-   {
-    "key": "hold",
-    "n": 3,
-    "wr": 66.7,
-    "net": 21.19,
-    "cost": 1.48,
-    "pf": 4.93
-   },
-   {
-    "key": "close",
-    "n": 108,
-    "wr": 57.4,
-    "net": 389.47,
-    "cost": 48.48,
-    "pf": 4.42
-   },
-   {
-    "key": "target",
-    "n": 74,
-    "wr": 100,
-    "net": 2009.65,
-    "cost": 25.94,
-    "pf": 99
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "regime": [
    {
-    "key": "high",
-    "n": 242,
-    "wr": 40.1,
-    "net": -292.3,
-    "cost": 112.39,
-    "pf": 0.82
-   },
-   {
     "key": "normal",
-    "n": 248,
-    "wr": 37.9,
-    "net": -178.93,
-    "cost": 141.13,
-    "pf": 0.88
-   },
-   {
-    "key": "calm",
-    "n": 10,
-    "wr": 20,
-    "net": -47.61,
-    "cost": 5.61,
-    "pf": 0.02
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "grade": [
    {
     "key": "B",
-    "n": 286,
-    "wr": 39.9,
-    "net": -611.63,
-    "cost": 137.98,
-    "pf": 0.66
-   },
-   {
-    "key": "A",
-    "n": 153,
-    "wr": 34.6,
-    "net": -89.24,
-    "cost": 86.46,
-    "pf": 0.92
-   },
-   {
-    "key": "D",
     "n": 1,
-    "wr": 100,
-    "net": 4.6,
-    "cost": 0.47,
-    "pf": 99
-   },
-   {
-    "key": "C",
-    "n": 60,
-    "wr": 41.7,
-    "net": 177.43,
-    "cost": 34.22,
-    "pf": 1.61
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "real-time gap at entry": [
    {
-    "key": "untagged",
-    "n": 494,
-    "wr": 38.7,
-    "net": -519.82,
-    "cost": 256.38,
-    "pf": 0.84
-   },
-   {
     "key": "within 0.3%",
-    "n": 5,
-    "wr": 20,
-    "net": -18.42,
-    "cost": 2.47,
-    "pf": 0.47
-   },
-   {
-    "key": "ran +0.3..1%",
     "n": 1,
-    "wr": 100,
-    "net": 19.4,
-    "cost": 0.28,
-    "pf": 99
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ],
   "catalyst": [
    {
-    "key": "untagged",
-    "n": 412,
-    "wr": 41.3,
-    "net": -325.58,
-    "cost": 210.19,
-    "pf": 0.87
-   },
-   {
     "key": "no company news",
-    "n": 61,
-    "wr": 23,
-    "net": -144.52,
-    "cost": 34.65,
-    "pf": 0.74
-   },
-   {
-    "key": "news: analyst",
-    "n": 14,
-    "wr": 28.6,
-    "net": -39.78,
-    "cost": 6.28,
-    "pf": 0.6
-   },
-   {
-    "key": "news: fda",
-    "n": 3,
+    "n": 1,
     "wr": 0,
-    "net": -20.95,
-    "cost": 2.01,
+    "net": -8.56,
+    "cost": 1.46,
     "pf": 0
-   },
-   {
-    "key": "news: earnings",
-    "n": 4,
-    "wr": 50,
-    "net": -11.65,
-    "cost": 2.59,
-    "pf": 0.58
-   },
-   {
-    "key": "news: deal",
-    "n": 6,
-    "wr": 50,
-    "net": 23.64,
-    "cost": 3.41,
-    "pf": 1.88
    }
   ],
   "passes filters": [
    {
     "key": "yes",
-    "n": 299,
-    "wr": 32.8,
-    "net": -513.1,
-    "cost": 196.17,
-    "pf": 0.82
-   },
-   {
-    "key": "no",
-    "n": 35,
-    "wr": 22.9,
-    "net": -105.7,
-    "cost": 37.74,
-    "pf": 0.6
-   },
-   {
-    "key": "untagged",
-    "n": 166,
-    "wr": 52.4,
-    "net": 99.96,
-    "cost": 25.22,
-    "pf": 1.58
+    "n": 1,
+    "wr": 0,
+    "net": -8.56,
+    "cost": 1.46,
+    "pf": 0
    }
   ]
  },
  "spy": {
-  "covered": 500,
-  "of": 500,
-  "avgTradePct": -0.055,
-  "avgSpyPct": 0.065,
-  "avgExcessPct": -0.12,
-  "tStat": -0.82,
-  "atlasUsd": -518.84,
-  "sameMoneyInSpyUsd": 411.61,
-  "accountPct": -0.52,
-  "spyBuyHoldPct": -4.85,
-  "from": "2026-10-22",
-  "to": "2026-12-18"
+  "covered": 1,
+  "of": 1,
+  "avgTradePct": -0.584,
+  "avgSpyPct": 0.06,
+  "avgExcessPct": -0.644,
+  "tStat": 0,
+  "atlasUsd": -8.56,
+  "sameMoneyInSpyUsd": 0.88,
+  "accountPct": -0.01,
+  "spyBuyHoldPct": 0.06,
+  "from": "2026-12-21",
+  "to": "2026-12-21"
  },
  "spyLast50": {
-  "covered": 50,
-  "of": 50,
-  "avgTradePct": -1.061,
-  "avgSpyPct": 0.183,
-  "avgExcessPct": -1.244,
-  "tStat": -2.7,
-  "atlasUsd": -273.87,
-  "sameMoneyInSpyUsd": 24.3,
-  "accountPct": -0.27,
-  "spyBuyHoldPct": 0.71,
-  "from": "2026-12-08",
-  "to": "2026-12-18"
+  "covered": 1,
+  "of": 1,
+  "avgTradePct": -0.584,
+  "avgSpyPct": 0.06,
+  "avgExcessPct": -0.644,
+  "tStat": 0,
+  "atlasUsd": -8.56,
+  "sameMoneyInSpyUsd": 0.88,
+  "accountPct": -0.01,
+  "spyBuyHoldPct": 0.06,
+  "from": "2026-12-21",
+  "to": "2026-12-21"
  },
  "gate": [
   {
    "test": "at least 200 trades under the current rules",
-   "value": 500,
-   "ok": true
+   "value": 1,
+   "ok": false
   },
   {
    "test": "profit factor at least 1.3",
-   "value": 0.84,
+   "value": 0,
    "ok": false
   },
   {
    "test": "profit factor lower bound (5% bootstrap) above 1",
-   "value": 0.64,
+   "value": 0,
    "ok": false
   },
   {
    "test": "at least 90 days of history",
-   "value": 57,
+   "value": 0,
    "ok": false
   },
   {
    "test": "max drawdown under $3,000",
-   "value": 903,
+   "value": 9,
    "ok": true
   },
   {
    "test": "beats SPY in the same minutes after costs (avg excess above 0, t at least 2)",
-   "value": "-0.12% t -0.82",
+   "value": "-0.644% t 0",
    "ok": false
   }
  ],
