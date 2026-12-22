@@ -1,1034 +1,254 @@
 {
  "source": "tradingview-screener",
- "generated": "2026-12-19T00:53:28.082Z",
- "universe": 1738,
- "listA": 120,
- "listB": 113,
+ "generated": "2026-12-22T02:51:53.030Z",
+ "universe": 1732,
+ "listA": 122,
+ "listB": 145,
  "topSectors": [
   {
    "sector": "Consumer Services",
-   "median3m": 8.6,
+   "median3m": 9.9,
    "n": 87
   },
   {
    "sector": "Commercial Services",
-   "median3m": 8.4,
+   "median3m": 7.4,
    "n": 53
   },
   {
-   "sector": "Consumer Non-Durables",
-   "median3m": 6.4,
-   "n": 66
+   "sector": "Health Services",
+   "median3m": 6.2,
+   "n": 34
   }
  ],
  "leaders": [
   {
    "symbol": "XERS",
-   "price": 20.6,
+   "price": 20.74,
    "rs": 100,
-   "p1m": 21.7,
-   "p3m": 154.3,
-   "p6m": 193,
-   "py": 190.1,
+   "p1m": 24.9,
+   "p3m": 133,
+   "p6m": 184.9,
+   "py": 197.6,
    "sector": "Health Technology",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 1.2,
-   "rvol": 1.47
+   "offHigh": 0.5,
+   "rvol": 0.67
   },
   {
    "symbol": "CDNA",
-   "price": 88.1,
+   "price": 92.89,
    "rs": 100,
-   "p1m": 17.8,
-   "p3m": 63.2,
-   "p6m": 268.2,
-   "py": 346.3,
+   "p1m": 31.6,
+   "p3m": 70.6,
+   "p6m": 265.5,
+   "py": 382.5,
    "sector": "Health Technology",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 3.5,
-   "rvol": 5.73
-  },
-  {
-   "symbol": "NTSK",
-   "price": 39.29,
-   "rs": 100,
-   "p1m": 88,
-   "p3m": 124.9,
-   "p6m": 347,
-   "py": 107.1,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 3.6,
-   "rvol": 2
+   "offHigh": 0.7,
+   "rvol": 0.69
   },
   {
    "symbol": "ATEX",
-   "price": 111.66,
+   "price": 111.61,
    "rs": 100,
-   "p1m": 41.6,
-   "p3m": 43.2,
-   "p6m": 41,
-   "py": 420.1,
+   "p1m": 52.8,
+   "p3m": 34.7,
+   "p6m": 34.6,
+   "py": 410.8,
    "sector": "Communications",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 3.7,
-   "rvol": 1.2
+   "offHigh": 3.8,
+   "rvol": 0.56
   },
   {
-   "symbol": "SLGL",
-   "price": 253,
+   "symbol": "NTSK",
+   "price": 38.73,
    "rs": 100,
-   "p1m": 358.7,
-   "p3m": 294.3,
-   "p6m": 251.5,
-   "py": 505.1,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 11.7,
-   "rvol": 2.01
-  },
-  {
-   "symbol": "MRNA",
-   "price": 240.76,
-   "rs": 100,
-   "p1m": 16.4,
-   "p3m": 52,
-   "p6m": 276.4,
-   "py": 683.2,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 14.8,
-   "rvol": 2.34
-  },
-  {
-   "symbol": "KOD",
-   "price": 121.08,
-   "rs": 100,
-   "p1m": 25.5,
-   "p3m": 269.4,
-   "p6m": 229,
-   "py": 345.2,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 17.3,
-   "rvol": 1.41
-  },
-  {
-   "symbol": "ETON",
-   "price": 74.02,
-   "rs": 100,
-   "p1m": 16.1,
-   "p3m": 29.9,
-   "p6m": 122.2,
-   "py": 363.8,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 0.6,
-   "rvol": 1.35
-  },
-  {
-   "symbol": "ERAS",
-   "price": 19.63,
-   "rs": 100,
-   "p1m": 40.7,
-   "p3m": 27.4,
-   "p6m": 34.1,
-   "py": 434.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 19.2,
-   "rvol": 1.38
-  },
-  {
-   "symbol": "RLAY",
-   "price": 25.01,
-   "rs": 99,
-   "p1m": 52.4,
-   "p3m": 29.9,
-   "p6m": 56.4,
-   "py": 206.5,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 0.7,
-   "rvol": 1.13
-  },
-  {
-   "symbol": "SGRY",
-   "price": 27.09,
-   "rs": 99,
-   "p1m": 0.9,
-   "p3m": 106.5,
-   "p6m": 88.6,
-   "py": 70.4,
-   "sector": "Health Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 0.7,
-   "rvol": 4.5
-  },
-  {
-   "symbol": "S",
-   "price": 34.01,
-   "rs": 99,
-   "p1m": 56.5,
-   "p3m": 47,
-   "p6m": 130.6,
-   "py": 132.9,
+   "p1m": 58.7,
+   "p3m": 112.5,
+   "p6m": 307.3,
+   "py": 99.6,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 2,
-   "rvol": 1.2
-  },
-  {
-   "symbol": "NAVN",
-   "price": 34.04,
-   "rs": 99,
-   "p1m": 35.9,
-   "p3m": 53.5,
-   "p6m": 59.4,
-   "py": 161.8,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 2.5,
-   "rvol": 1.01
-  },
-  {
-   "symbol": "TENB",
-   "price": 57.18,
-   "rs": 99,
-   "p1m": 46.4,
-   "p3m": 58.6,
-   "p6m": 112.7,
-   "py": 130.8,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 2.6,
-   "rvol": 2.79
-  },
-  {
-   "symbol": "RPD",
-   "price": 20.34,
-   "rs": 99,
-   "p1m": 45.9,
-   "p3m": 61.2,
-   "p6m": 200.4,
-   "py": 29.1,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 2.9,
-   "rvol": 5.01
-  },
-  {
-   "symbol": "RSKD",
-   "price": 10.8,
-   "rs": 99,
-   "p1m": 11.6,
-   "p3m": 73.6,
-   "p6m": 119.1,
-   "py": 121.3,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 3,
-   "rvol": 1.34
-  },
-  {
-   "symbol": "GKOS",
-   "price": 267.19,
-   "rs": 99,
-   "p1m": 8.8,
-   "p3m": 66.4,
-   "p6m": 107.2,
-   "py": 133.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 3.3,
-   "rvol": 0.6
-  },
-  {
-   "symbol": "BB",
-   "price": 12.72,
-   "rs": 99,
-   "p1m": 55.3,
-   "p3m": 57.8,
-   "p6m": 41.4,
-   "py": 195.1,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 6.6,
-   "rvol": 4.9
-  },
-  {
-   "symbol": "LIFE",
-   "price": 45.06,
-   "rs": 99,
-   "p1m": 37.4,
-   "p3m": 22.1,
-   "p6m": 183.4,
-   "py": 137.2,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 9.8,
-   "rvol": 1.53
-  },
-  {
-   "symbol": "XNCR",
-   "price": 38.7,
-   "rs": 99,
-   "p1m": 12,
-   "p3m": 58.3,
-   "p6m": 196.3,
-   "py": 144.5,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 10.6,
-   "rvol": 2.98
-  },
-  {
-   "symbol": "REPL",
-   "price": 23.78,
-   "rs": 99,
-   "p1m": 21.1,
-   "p3m": 82.6,
-   "p6m": 138.2,
-   "py": 142.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 12.7,
+   "offHigh": 5,
    "rvol": 0.81
   },
   {
-   "symbol": "PRCH",
-   "price": 23.87,
-   "rs": 99,
-   "p1m": 15.9,
-   "p3m": 49.4,
-   "p6m": 94.9,
-   "py": 158.3,
-   "sector": "Finance",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 1.3,
-   "rvol": 1.06
-  },
-  {
-   "symbol": "LSCC",
-   "price": 185.09,
-   "rs": 99,
-   "p1m": 65.7,
-   "p3m": 67.4,
-   "p6m": 26.3,
-   "py": 150.7,
-   "sector": "Electronic Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 2.6,
-   "rvol": 1.32
-  },
-  {
-   "symbol": "ORKA",
-   "price": 119.61,
-   "rs": 99,
-   "p1m": 24.2,
-   "p3m": 21.8,
-   "p6m": 63.4,
-   "py": 308.8,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 3.9,
-   "rvol": 1.22
-  },
-  {
-   "symbol": "MANE",
-   "price": 146.16,
-   "rs": 99,
-   "p1m": 14.5,
-   "p3m": 33.7,
-   "p6m": 56.2,
-   "py": 329.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 6.7,
-   "rvol": 1.23
-  },
-  {
-   "symbol": "TXG",
-   "price": 71.33,
-   "rs": 99,
-   "p1m": 25,
-   "p3m": -8.1,
-   "p6m": 116.2,
-   "py": 340.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 30.6,
-   "rvol": 1.19
-  },
-  {
-   "symbol": "ALKS",
-   "price": 69.58,
-   "rs": 98,
-   "p1m": 53.7,
-   "p3m": 49.6,
-   "p6m": 53.8,
-   "py": 146.5,
+   "symbol": "MRNA",
+   "price": 245.66,
+   "rs": 100,
+   "p1m": 22.8,
+   "p3m": 45.8,
+   "p6m": 301.6,
+   "py": 685.4,
    "sector": "Health Technology",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 0.3,
-   "rvol": 1.81
+   "offHigh": 13,
+   "rvol": 0.77
   },
   {
-   "symbol": "BRZE",
-   "price": 46.65,
-   "rs": 98,
-   "p1m": 0.5,
-   "p3m": 87,
-   "p6m": 131.4,
-   "py": 34.2,
-   "sector": "Technology Services",
+   "symbol": "SLGL",
+   "price": 242.42,
+   "rs": 100,
+   "p1m": 357.4,
+   "p3m": 312.3,
+   "p6m": 217.2,
+   "py": 462.2,
+   "sector": "Health Technology",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 0.3,
-   "rvol": 0.79
+   "offHigh": 15.4,
+   "rvol": 0.69
+  },
+  {
+   "symbol": "KOD",
+   "price": 117.3,
+   "rs": 100,
+   "p1m": 20.9,
+   "p3m": 258.6,
+   "p6m": 216,
+   "py": 351.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 19.9,
+   "rvol": 0.99
+  },
+  {
+   "symbol": "ETON",
+   "price": 70.53,
+   "rs": 100,
+   "p1m": 15.6,
+   "p3m": 27.5,
+   "p6m": 105,
+   "py": 340.3,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 6.4,
+   "rvol": 0.83
+  },
+  {
+   "symbol": "ERAS",
+   "price": 18.95,
+   "rs": 100,
+   "p1m": 44.3,
+   "p3m": 24.9,
+   "p6m": 25.5,
+   "py": 424.9,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 22,
+   "rvol": 0.89
   },
   {
    "symbol": "ATEN",
-   "price": 44.19,
-   "rs": 98,
-   "p1m": 49.3,
-   "p3m": 62.2,
-   "p6m": 32.6,
-   "py": 143.3,
+   "price": 45.69,
+   "rs": 99,
+   "p1m": 42.5,
+   "p3m": 68.3,
+   "p6m": 34.9,
+   "py": 149.4,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 1.2,
-   "rvol": 3.13
+   "offHigh": 0.2,
+   "rvol": 0.73
   },
   {
-   "symbol": "PANW",
-   "price": 487.45,
-   "rs": 98,
-   "p1m": 55.4,
-   "p3m": 30,
-   "p6m": 70.7,
-   "py": 162.5,
+   "symbol": "GKOS",
+   "price": 275,
+   "rs": 99,
+   "p1m": 15.1,
+   "p3m": 66.3,
+   "p6m": 106.7,
+   "py": 142.8,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.5,
+   "rvol": 0.51
+  },
+  {
+   "symbol": "RLAY",
+   "price": 25.37,
+   "rs": 99,
+   "p1m": 62.7,
+   "p3m": 37.7,
+   "p6m": 44.3,
+   "py": 209.8,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.6,
+   "rvol": 0.51
+  },
+  {
+   "symbol": "RPD",
+   "price": 20.63,
+   "rs": 99,
+   "p1m": 39.5,
+   "p3m": 61.2,
+   "p6m": 206.5,
+   "py": 32.7,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 3.2,
-   "rvol": 1.99
+   "offHigh": 1.5,
+   "rvol": 0.91
   },
   {
-   "symbol": "VRDN",
-   "price": 39.88,
-   "rs": 98,
-   "p1m": 32.3,
-   "p3m": 81.4,
-   "p6m": 132.5,
-   "py": 24,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 3.7,
-   "rvol": 1.3
-  },
-  {
-   "symbol": "RDWR",
-   "price": 47.5,
-   "rs": 98,
-   "p1m": 51.4,
-   "p3m": 55.7,
-   "p6m": 70,
-   "py": 102.3,
-   "sector": "Electronic Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 4.5,
-   "rvol": 4.6
-  },
-  {
-   "symbol": "FIGS",
-   "price": 22.86,
-   "rs": 98,
-   "p1m": 10,
-   "p3m": 75.7,
-   "p6m": 86.8,
-   "py": 97.4,
-   "sector": "Consumer Non-Durables",
-   "inTopSector": true,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 5.8,
-   "rvol": 1.06
-  },
-  {
-   "symbol": "AMPL",
-   "price": 19.2,
-   "rs": 98,
-   "p1m": 13.1,
-   "p3m": 37.5,
-   "p6m": 192.7,
-   "py": 64.5,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 6.5,
-   "rvol": 1.67
-  },
-  {
-   "symbol": "MBX",
-   "price": 78.92,
-   "rs": 98,
-   "p1m": 48.3,
-   "p3m": 23.3,
-   "p6m": 84.2,
-   "py": 182.2,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 8.1,
-   "rvol": 0.74
-  },
-  {
-   "symbol": "UPBD",
-   "price": 31.19,
-   "rs": 98,
-   "p1m": 26.1,
-   "p3m": 78.8,
-   "p6m": 75.6,
-   "py": 73.9,
-   "sector": "Finance",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 8.4,
-   "rvol": 2.31
-  },
-  {
-   "symbol": "HNGE",
-   "price": 131.15,
-   "rs": 98,
-   "p1m": 13.7,
-   "p3m": 37.5,
-   "p6m": 94.5,
-   "py": 168.8,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 0.7,
-   "rvol": 2.02
-  },
-  {
-   "symbol": "LIND",
-   "price": 40.39,
-   "rs": 98,
-   "p1m": 23.8,
-   "p3m": 47.2,
-   "p6m": 63.9,
-   "py": 181.9,
-   "sector": "Consumer Services",
-   "inTopSector": true,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 0.9,
-   "rvol": 0.57
-  },
-  {
-   "symbol": "KNSA",
-   "price": 105.45,
-   "rs": 98,
-   "p1m": 11,
-   "p3m": 33.6,
-   "p6m": 91.7,
-   "py": 154.6,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 5.3,
-   "rvol": 0.64
-  },
-  {
-   "symbol": "TRAX",
-   "price": 48.89,
-   "rs": 98,
-   "p1m": 13.2,
-   "p3m": 21.6,
-   "p6m": 161.6,
-   "py": 144.5,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 10.8,
-   "rvol": 2.41
-  },
-  {
-   "symbol": "AMLX",
-   "price": 34.03,
-   "rs": 98,
-   "p1m": 23.8,
-   "p3m": -0.5,
-   "p6m": 122.2,
-   "py": 185.2,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 17.3,
-   "rvol": 2.64
-  },
-  {
-   "symbol": "ABCL",
-   "price": 11.71,
-   "rs": 98,
-   "p1m": 4.9,
-   "p3m": -8.1,
-   "p6m": 108.6,
-   "py": 240.3,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 22,
-   "rvol": 1.07
-  },
-  {
-   "symbol": "QLYS",
-   "price": 240.47,
-   "rs": 97,
-   "p1m": 35.3,
-   "p3m": 34.8,
-   "p6m": 115.2,
-   "py": 65.9,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 6.1,
-   "rvol": 2.17
-  },
-  {
-   "symbol": "SN",
-   "price": 253.02,
-   "rs": 97,
-   "p1m": 14.4,
-   "p3m": 51.5,
-   "p6m": 84,
-   "py": 121.9,
-   "sector": "Consumer Durables",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 6.1,
-   "rvol": 1.46
-  },
-  {
-   "symbol": "APPN",
-   "price": 54.81,
-   "rs": 97,
-   "p1m": 2.4,
-   "p3m": 44.7,
-   "p6m": 155.8,
-   "py": 48.8,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 6.7,
-   "rvol": 1.85
-  },
-  {
-   "symbol": "ZS",
-   "price": 284.45,
-   "rs": 97,
-   "p1m": 52,
-   "p3m": 42.9,
-   "p6m": 130.6,
-   "py": 24.4,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 8.1,
-   "rvol": 1.83
-  },
-  {
-   "symbol": "OKTA",
-   "price": 223.88,
-   "rs": 97,
-   "p1m": 25.8,
-   "p3m": 18,
-   "p6m": 98.8,
-   "py": 151.2,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 8.6,
-   "rvol": 1.63
-  },
-  {
-   "symbol": "KYMR",
-   "price": 159.3,
-   "rs": 97,
-   "p1m": 32.3,
-   "p3m": 33.8,
-   "p6m": 75.7,
-   "py": 91.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 12.6,
-   "rvol": 0.85
-  },
-  {
-   "symbol": "VIA",
-   "price": 41.96,
-   "rs": 97,
-   "p1m": -5.2,
-   "p3m": 48,
-   "p6m": 185.6,
-   "py": 28.8,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 13.3,
-   "rvol": 1.49
-  },
-  {
-   "symbol": "SG",
-   "price": 12.34,
-   "rs": 97,
-   "p1m": 1.3,
-   "p3m": 77.6,
-   "p6m": 43.8,
-   "py": 79.1,
-   "sector": "Consumer Services",
-   "inTopSector": true,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 14.8,
-   "rvol": 1.54
-  },
-  {
-   "symbol": "LFTO",
-   "price": 33.81,
-   "rs": 97,
-   "p1m": 45.3,
-   "p3m": 94.3,
-   "p6m": 33.5,
-   "py": 34.7,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 0.1,
-   "rvol": 1.6
-  },
-  {
-   "symbol": "ZETA",
-   "price": 38.92,
-   "rs": 97,
-   "p1m": 14.6,
-   "p3m": 26.6,
-   "p6m": 109.4,
-   "py": 119.9,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 0.3,
-   "rvol": 1.72
-  },
-  {
-   "symbol": "FEIM",
-   "price": 102.79,
-   "rs": 97,
-   "p1m": 65.4,
-   "p3m": 22.6,
-   "p6m": 41,
-   "py": 133.2,
-   "sector": "Electronic Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 0.8,
-   "rvol": 1.15
-  },
-  {
-   "symbol": "AXGN",
-   "price": 65.9,
-   "rs": 97,
-   "p1m": 19.2,
-   "p3m": 46.6,
-   "p6m": 44.8,
-   "py": 109.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 1.4,
-   "rvol": 1.49
-  },
-  {
-   "symbol": "AZTA",
-   "price": 50.14,
-   "rs": 97,
-   "p1m": 8.4,
-   "p3m": 49.9,
-   "p6m": 117.7,
-   "py": 44,
-   "sector": "Health Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 2.8,
-   "rvol": 2.49
-  },
-  {
-   "symbol": "SYRE",
-   "price": 106.34,
-   "rs": 97,
-   "p1m": 13.6,
-   "p3m": 14.6,
-   "p6m": 18.7,
-   "py": 215.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 4.3,
-   "rvol": 1.78
-  },
-  {
-   "symbol": "MOD",
-   "price": 252,
-   "rs": 97,
-   "p1m": 95.3,
-   "p3m": 46.9,
-   "p6m": -6.2,
-   "py": 105.2,
-   "sector": "Producer Manufacturing",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 15.3,
-   "rvol": 0.39
-  },
-  {
-   "symbol": "SMMT",
-   "price": 23.44,
-   "rs": 97,
-   "p1m": 128.9,
-   "p3m": 32.2,
-   "p6m": 63,
-   "py": 35.9,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 19.8,
-   "rvol": 1.13
-  },
-  {
-   "symbol": "CRTO",
-   "price": 26.45,
-   "rs": 96,
-   "p1m": 39.2,
-   "p3m": 55.9,
-   "p6m": 53,
-   "py": 27.7,
-   "sector": "Commercial Services",
-   "inTopSector": true,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 1,
-   "rvol": 0.37
-  },
-  {
-   "symbol": "VCEL",
-   "price": 63.04,
-   "rs": 96,
-   "p1m": 8.9,
-   "p3m": 58.4,
-   "p6m": 57.4,
-   "py": 73.2,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 1.6,
-   "rvol": 3.35
-  },
-  {
-   "symbol": "SAIL",
-   "price": 27.39,
-   "rs": 96,
-   "p1m": 34,
-   "p3m": 34.4,
-   "p6m": 103.9,
-   "py": 31.2,
+   "symbol": "BB",
+   "price": 13.39,
+   "rs": 99,
+   "p1m": 65.7,
+   "p3m": 46.5,
+   "p6m": 49.4,
+   "py": 228.2,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
@@ -1036,638 +256,1418 @@
     "B"
    ],
    "offHigh": 1.7,
-   "rvol": 0.75
+   "rvol": 1.1
   },
   {
-   "symbol": "RBRK",
-   "price": 131.25,
-   "rs": 96,
-   "p1m": 28.5,
-   "p3m": 20.9,
-   "p6m": 89.7,
-   "py": 73.8,
+   "symbol": "S",
+   "price": 34.05,
+   "rs": 99,
+   "p1m": 43.7,
+   "p3m": 40.9,
+   "p6m": 125.5,
+   "py": 129.8,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 6.2,
-   "rvol": 1.88
+   "offHigh": 2.6,
+   "rvol": 0.66
   },
   {
-   "symbol": "P",
-   "price": 133.66,
-   "rs": 96,
-   "p1m": 28.4,
-   "p3m": 26.9,
-   "p6m": 80.1,
-   "py": 96.6,
+   "symbol": "AMPL",
+   "price": 19.39,
+   "rs": 99,
+   "p1m": 18.7,
+   "p3m": 41.4,
+   "p6m": 194.7,
+   "py": 63.4,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 5.6,
+   "rvol": 0.64
+  },
+  {
+   "symbol": "LIFE",
+   "price": 44.58,
+   "rs": 99,
+   "p1m": 40.5,
+   "p3m": 22.2,
+   "p6m": 189.9,
+   "py": 134.6,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 10.8,
+   "rvol": 0.76
+  },
+  {
+   "symbol": "XNCR",
+   "price": 38.06,
+   "rs": 99,
+   "p1m": 13.9,
+   "p3m": 51.8,
+   "p6m": 166.5,
+   "py": 142.4,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 12.1,
+   "rvol": 0.78
+  },
+  {
+   "symbol": "REPL",
+   "price": 23.85,
+   "rs": 99,
+   "p1m": 26.6,
+   "p3m": 84.5,
+   "p6m": 108.1,
+   "py": 145.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 12.4,
+   "rvol": 1.25
+  },
+  {
+   "symbol": "HNGE",
+   "price": 133.05,
+   "rs": 99,
+   "p1m": 24.3,
+   "p3m": 40.9,
+   "p6m": 84.8,
+   "py": 176.5,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 0.3,
+   "rvol": 0.63
+  },
+  {
+   "symbol": "LSCC",
+   "price": 190.08,
+   "rs": 99,
+   "p1m": 76.2,
+   "p3m": 63.2,
+   "p6m": 31.1,
+   "py": 160.3,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 0.4,
+   "rvol": 0.64
+  },
+  {
+   "symbol": "ORKA",
+   "price": 118.08,
+   "rs": 99,
+   "p1m": 23.2,
+   "p3m": 26.5,
+   "p6m": 44,
+   "py": 319.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 5.1,
+   "rvol": 0.48
+  },
+  {
+   "symbol": "MANE",
+   "price": 147.35,
+   "rs": 99,
+   "p1m": 20.8,
+   "p3m": 29.3,
+   "p6m": 41.2,
+   "py": 333.4,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 5.9,
+   "rvol": 0.43
+  },
+  {
+   "symbol": "TRAX",
+   "price": 49.05,
+   "rs": 99,
+   "p1m": 11.5,
+   "p3m": 24.4,
+   "p6m": 176.2,
+   "py": 145.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 10.5,
+   "rvol": 1.23
+  },
+  {
+   "symbol": "TXG",
+   "price": 73.09,
+   "rs": 99,
+   "p1m": 31.1,
+   "p3m": -8,
+   "p6m": 123.2,
+   "py": 355.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 28.9,
+   "rvol": 0.86
+  },
+  {
+   "symbol": "TWST",
+   "price": 139.03,
+   "rs": 99,
+   "p1m": 28.3,
+   "p3m": -16.2,
+   "p6m": 61.4,
+   "py": 333.5,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 36.7,
+   "rvol": 1.28
+  },
+  {
+   "symbol": "BRZE",
+   "price": 46.65,
+   "rs": 98,
+   "p1m": 1,
+   "p3m": 79.4,
+   "p6m": 142.2,
+   "py": 31.2,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.3,
+   "rvol": 0.53
+  },
+  {
+   "symbol": "SGRY",
+   "price": 27.24,
+   "rs": 98,
+   "p1m": 2.3,
+   "p3m": 97.5,
+   "p6m": 87.1,
+   "py": 73.3,
+   "sector": "Health Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.7,
+   "rvol": 0.57
+  },
+  {
+   "symbol": "LIND",
+   "price": 40.44,
+   "rs": 98,
+   "p1m": 31.4,
+   "p3m": 38.8,
+   "p6m": 54,
+   "py": 187.4,
+   "sector": "Consumer Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.8,
+   "rvol": 0.37
+  },
+  {
+   "symbol": "PANW",
+   "price": 493.26,
+   "rs": 98,
+   "p1m": 37.4,
+   "p3m": 31.6,
+   "p6m": 70.3,
+   "py": 162.6,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 2,
+   "rvol": 0.9
+  },
+  {
+   "symbol": "VRDN",
+   "price": 39.55,
+   "rs": 98,
+   "p1m": 27.1,
+   "p3m": 79.6,
+   "p6m": 126,
+   "py": 24.9,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 4.5,
+   "rvol": 0.55
+  },
+  {
+   "symbol": "RDWR",
+   "price": 47.4,
+   "rs": 98,
+   "p1m": 43.2,
+   "p3m": 59.2,
+   "p6m": 68.3,
+   "py": 98.5,
    "sector": "Electronic Technology",
    "inTopSector": false,
    "tags": [
     "A",
     "B"
    ],
-   "offHigh": 15.2,
-   "rvol": 2.21
+   "offHigh": 4.7,
+   "rvol": 0.78
   },
   {
-   "symbol": "AVPT",
-   "price": 19.29,
-   "rs": 96,
-   "p1m": 21.8,
-   "p3m": 42.9,
-   "p6m": 79.4,
-   "py": 39.2,
+   "symbol": "ALKS",
+   "price": 66.6,
+   "rs": 98,
+   "p1m": 45.4,
+   "p3m": 50,
+   "p6m": 36.1,
+   "py": 138.6,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 4.8,
+   "rvol": 0.68
+  },
+  {
+   "symbol": "TENB",
+   "price": 55.64,
+   "rs": 98,
+   "p1m": 29.2,
+   "p3m": 50.9,
+   "p6m": 103.3,
+   "py": 123.2,
    "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 5.2,
+   "rvol": 0.51
+  },
+  {
+   "symbol": "FIGS",
+   "price": 22.67,
+   "rs": 98,
+   "p1m": 13.4,
+   "p3m": 70.3,
+   "p6m": 106.8,
+   "py": 94.3,
+   "sector": "Consumer Non-Durables",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 6.6,
+   "rvol": 0.76
+  },
+  {
+   "symbol": "UPBD",
+   "price": 30.48,
+   "rs": 98,
+   "p1m": 21.7,
+   "p3m": 76.2,
+   "p6m": 62,
+   "py": 72.7,
+   "sector": "Finance",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 10.5,
+   "rvol": 1.4
+  },
+  {
+   "symbol": "VIA",
+   "price": 42,
+   "rs": 98,
+   "p1m": -7.2,
+   "p3m": 50.1,
+   "p6m": 183.4,
+   "py": 26.5,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 13.2,
+   "rvol": 0.94
+  },
+  {
+   "symbol": "AMLX",
+   "price": 33.44,
+   "rs": 98,
+   "p1m": 30.4,
+   "p3m": 2.8,
+   "p6m": 105,
+   "py": 180.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 18.7,
+   "rvol": 0.6
+  },
+  {
+   "symbol": "LFTO",
+   "price": 34.66,
+   "rs": 98,
+   "p1m": 48.1,
+   "p3m": 97.2,
+   "p6m": 36.7,
+   "py": 38.1,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 1.3,
+   "rvol": 0.75
+  },
+  {
+   "symbol": "PRCH",
+   "price": 23.66,
+   "rs": 98,
+   "p1m": 21.8,
+   "p3m": 39.5,
+   "p6m": 81.7,
+   "py": 160.9,
+   "sector": "Finance",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 2.6,
+   "rvol": 0.57
+  },
+  {
+   "symbol": "FEIM",
+   "price": 104.42,
+   "rs": 98,
+   "p1m": 80.8,
+   "p3m": 18,
+   "p6m": 49.6,
+   "py": 132.4,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 2.9,
+   "rvol": 1.22
+  },
+  {
+   "symbol": "SN",
+   "price": 253.36,
+   "rs": 98,
+   "p1m": 16.9,
+   "p3m": 49,
+   "p6m": 85.1,
+   "py": 121.4,
+   "sector": "Consumer Durables",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 5.9,
+   "rvol": 0.71
+  },
+  {
+   "symbol": "SAIL",
+   "price": 28.73,
+   "rs": 97,
+   "p1m": 33.3,
+   "p3m": 35.8,
+   "p6m": 123.4,
+   "py": 37.4,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.6,
+   "rvol": 0.67
+  },
+  {
+   "symbol": "AZTA",
+   "price": 51.35,
+   "rs": 97,
+   "p1m": 11.7,
+   "p3m": 51,
+   "p6m": 128,
+   "py": 49.1,
+   "sector": "Health Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 1.2,
+   "rvol": 1.01
+  },
+  {
+   "symbol": "MGNI",
+   "price": 33.19,
+   "rs": 97,
+   "p1m": 26.9,
+   "p3m": 29.4,
+   "p6m": 84.9,
+   "py": 98.6,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 2.1,
+   "rvol": 0.68
+  },
+  {
+   "symbol": "APPN",
+   "price": 54.56,
+   "rs": 97,
+   "p1m": 8.2,
+   "p3m": 37.7,
+   "p6m": 166.9,
+   "py": 47.7,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 7.1,
+   "rvol": 0.76
+  },
+  {
+   "symbol": "ZS",
+   "price": 286.19,
+   "rs": 97,
+   "p1m": 41.2,
+   "p3m": 36.3,
+   "p6m": 128.1,
+   "py": 23.8,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 7.6,
+   "rvol": 0.66
+  },
+  {
+   "symbol": "QLYS",
+   "price": 233.96,
+   "rs": 97,
+   "p1m": 25.2,
+   "p3m": 27.2,
+   "p6m": 107.8,
+   "py": 64.6,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 8.6,
+   "rvol": 0.77
+  },
+  {
+   "symbol": "NAVN",
+   "price": 31.79,
+   "rs": 97,
+   "p1m": 32.1,
+   "p3m": 47.7,
+   "p6m": 47.9,
+   "py": 123.4,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 9,
+   "rvol": 1.56
+  },
+  {
+   "symbol": "P",
+   "price": 137.17,
+   "rs": 97,
+   "p1m": 32.9,
+   "p3m": 23.1,
+   "p6m": 89.9,
+   "py": 102.9,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 12.9,
+   "rvol": 0.91
+  },
+  {
+   "symbol": "ZETA",
+   "price": 38.8,
+   "rs": 97,
+   "p1m": 23.1,
+   "p3m": 21.2,
+   "p6m": 100.1,
+   "py": 117.1,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 1.4,
+   "rvol": 0.84
+  },
+  {
+   "symbol": "SYRE",
+   "price": 105.8,
+   "rs": 97,
+   "p1m": 10.3,
+   "p3m": 15.6,
+   "p6m": 27.1,
+   "py": 212.8,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 4.8,
+   "rvol": 0.88
+  },
+  {
+   "symbol": "KNSA",
+   "price": 103.68,
+   "rs": 97,
+   "p1m": 10.9,
+   "p3m": 32.8,
+   "p6m": 74.5,
+   "py": 145.4,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 6.9,
+   "rvol": 0.42
+  },
+  {
+   "symbol": "ACHC",
+   "price": 36.32,
+   "rs": 97,
+   "p1m": 7.1,
+   "p3m": 26.9,
+   "p6m": 47.5,
+   "py": 154.2,
+   "sector": "Health Services",
+   "inTopSector": true,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 8.5,
+   "rvol": 1.27
+  },
+  {
+   "symbol": "OKTA",
+   "price": 224.23,
+   "rs": 97,
+   "p1m": 10.1,
+   "p3m": 16.3,
+   "p6m": 88.7,
+   "py": 147.8,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 8.5,
+   "rvol": 0.64
+  },
+  {
+   "symbol": "MOD",
+   "price": 252.4,
+   "rs": 97,
+   "p1m": 91.2,
+   "p3m": 38.6,
+   "p6m": -1.2,
+   "py": 102.9,
+   "sector": "Producer Manufacturing",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 15.2,
+   "rvol": 0.35
+  },
+  {
+   "symbol": "AGLT",
+   "price": 16.17,
+   "rs": 97,
+   "p1m": 156.7,
+   "p3m": 19.8,
+   "p6m": 27.9,
+   "py": 58.5,
+   "sector": "Producer Manufacturing",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 17.9,
+   "rvol": 1.69
+  },
+  {
+   "symbol": "SMMT",
+   "price": 22.51,
+   "rs": 97,
+   "p1m": 119,
+   "p3m": 32.6,
+   "p6m": 58,
+   "py": 31.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 23,
+   "rvol": 0.69
+  },
+  {
+   "symbol": "NET",
+   "price": 398,
+   "rs": 96,
+   "p1m": 32.7,
+   "p3m": 12.9,
+   "p6m": 78.4,
+   "py": 104.6,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0,
+   "rvol": 0.56
+  },
+  {
+   "symbol": "CRTO",
+   "price": 26.49,
+   "rs": 96,
+   "p1m": 47.6,
+   "p3m": 56.7,
+   "p6m": 52.7,
+   "py": 33.5,
+   "sector": "Commercial Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 0.9,
+   "rvol": 0.44
+  },
+  {
+   "symbol": "VCEL",
+   "price": 61.59,
+   "rs": 96,
+   "p1m": 6,
+   "p3m": 54,
+   "p6m": 51,
+   "py": 71.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 4.5,
+   "rvol": 1.02
+  },
+  {
+   "symbol": "ANF",
+   "price": 179.52,
+   "rs": 96,
+   "p1m": 28.3,
+   "p3m": 30.1,
+   "p6m": 111.1,
+   "py": 51.1,
+   "sector": "Retail Trade",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 7.2,
+   "rvol": 1.17
+  },
+  {
+   "symbol": "KYMR",
+   "price": 154.89,
+   "rs": 96,
+   "p1m": 31.4,
+   "p3m": 30.1,
+   "p6m": 57.3,
+   "py": 90.8,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 15,
+   "rvol": 0.41
+  },
+  {
+   "symbol": "SG",
+   "price": 12.28,
+   "rs": 96,
+   "p1m": 2.8,
+   "p3m": 61.8,
+   "p6m": 44.1,
+   "py": 73.4,
+   "sector": "Consumer Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 15.3,
+   "rvol": 1.03
+  },
+  {
+   "symbol": "MBX",
+   "price": 69.86,
+   "rs": 96,
+   "p1m": 30.6,
+   "p3m": 14.3,
+   "p6m": 51,
+   "py": 138.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 18.6,
+   "rvol": 1.02
+  },
+  {
+   "symbol": "RBRK",
+   "price": 139.4,
+   "rs": 96,
+   "p1m": 24.7,
+   "p3m": 22.5,
+   "p6m": 89.8,
+   "py": 81.5,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 0.4,
+   "rvol": 1.31
+  },
+  {
+   "symbol": "FTNT",
+   "price": 195.13,
+   "rs": 96,
+   "p1m": 49.5,
+   "p3m": 10.8,
+   "p6m": 32.1,
+   "py": 144.7,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 1,
+   "rvol": 0.71
+  },
+  {
+   "symbol": "CON",
+   "price": 44.54,
+   "rs": 96,
+   "p1m": 7.9,
+   "p3m": 29.2,
+   "p6m": 54.8,
+   "py": 127,
+   "sector": "Health Services",
+   "inTopSector": true,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 2.1,
+   "rvol": 0.69
+  },
+  {
+   "symbol": "ADPT",
+   "price": 32.87,
+   "rs": 96,
+   "p1m": 19.8,
+   "p3m": 20.4,
+   "p6m": 85.9,
+   "py": 99.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 2.2,
+   "rvol": 0.86
+  },
+  {
+   "symbol": "AXGN",
+   "price": 64.8,
+   "rs": 96,
+   "p1m": 16.3,
+   "p3m": 40.4,
+   "p6m": 44.5,
+   "py": 105.5,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 3,
+   "rvol": 1.05
+  },
+  {
+   "symbol": "LFST",
+   "price": 15.16,
+   "rs": 96,
+   "p1m": 14.8,
+   "p3m": 19.5,
+   "p6m": 58.6,
+   "py": 120,
+   "sector": "Health Services",
+   "inTopSector": true,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 3.2,
+   "rvol": 0.3
+  },
+  {
+   "symbol": "GCT",
+   "price": 68.56,
+   "rs": 96,
+   "p1m": 14.3,
+   "p3m": 27.4,
+   "p6m": 107.4,
+   "py": 70.8,
+   "sector": "Distribution Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 6.5,
+   "rvol": 0.64
+  },
+  {
+   "symbol": "BRVE",
+   "price": 37.18,
+   "rs": 96,
+   "p1m": 92.7,
+   "p3m": 46.3,
+   "p6m": 23.1,
+   "py": 23.1,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 8.2,
+   "rvol": 0.55
+  },
+  {
+   "symbol": "QMCO",
+   "price": 20.37,
+   "rs": 96,
+   "p1m": 50.8,
+   "p3m": -21.8,
+   "p6m": 47.9,
+   "py": 179.4,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 42.9,
+   "rvol": 0.99
+  },
+  {
+   "symbol": "RELY",
+   "price": 27.49,
+   "rs": 95,
+   "p1m": 38.8,
+   "p3m": 25.1,
+   "p6m": 34.2,
+   "py": 88.2,
+   "sector": "Commercial Services",
+   "inTopSector": true,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 1.8,
+   "rvol": 1.22
+  },
+  {
+   "symbol": "BHC",
+   "price": 8.65,
+   "rs": 95,
+   "p1m": 2.7,
+   "p3m": 50.3,
+   "p6m": 79.1,
+   "py": 27.2,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 8.6,
+   "rvol": 0.93
+  },
+  {
+   "symbol": "BBNX",
+   "price": 26.09,
+   "rs": 95,
+   "p1m": 99.9,
+   "p3m": 17.6,
+   "p6m": 88,
+   "py": -9.9,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A",
+    "B"
+   ],
+   "offHigh": 19.9,
+   "rvol": 0.47
+  },
+  {
+   "symbol": "HAE",
+   "price": 134.36,
+   "rs": 95,
+   "p1m": 11.6,
+   "p3m": 23,
+   "p6m": 82.6,
+   "py": 68.5,
+   "sector": "Health Technology",
    "inTopSector": false,
    "tags": [
     "A"
    ],
    "offHigh": 0.5,
-   "rvol": 2.03
+   "rvol": 0.79
   },
   {
-   "symbol": "CON",
-   "price": 44.64,
-   "rs": 96,
-   "p1m": 6.1,
-   "p3m": 25.5,
-   "p6m": 54.3,
-   "py": 126.8,
-   "sector": "Health Services",
+   "symbol": "RXO",
+   "price": 29.48,
+   "rs": 95,
+   "p1m": 3.6,
+   "p3m": 48,
+   "p6m": 15.9,
+   "py": 109.2,
+   "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A"
    ],
-   "offHigh": 0.8,
-   "rvol": 3.16
+   "offHigh": 1.7,
+   "rvol": 0.56
   },
   {
-   "symbol": "EXTR",
-   "price": 33.48,
-   "rs": 96,
-   "p1m": 26.6,
-   "p3m": 48.5,
-   "p6m": 5.6,
-   "py": 96.9,
-   "sector": "Electronic Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 2.3,
-   "rvol": 2.5
-  },
-  {
-   "symbol": "MGNI",
-   "price": 32.88,
-   "rs": 96,
-   "p1m": 15.7,
-   "p3m": 25.9,
-   "p6m": 81.2,
-   "py": 93.9,
+   "symbol": "AVPT",
+   "price": 19.11,
+   "rs": 95,
+   "p1m": 14.1,
+   "p3m": 41.3,
+   "p6m": 85.4,
+   "py": 35.5,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A"
    ],
    "offHigh": 2.5,
-   "rvol": 6.31
+   "rvol": 0.68
+  },
+  {
+   "symbol": "FROG",
+   "price": 120.8,
+   "rs": 95,
+   "p1m": 14,
+   "p3m": 29.7,
+   "p6m": 53.5,
+   "py": 83.1,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 2.7,
+   "rvol": 0.49
   },
   {
    "symbol": "VSTS",
-   "price": 16.82,
-   "rs": 96,
-   "p1m": 24.6,
-   "p3m": 22.7,
-   "p6m": 32.4,
-   "py": 133,
+   "price": 16.83,
+   "rs": 95,
+   "p1m": 21.3,
+   "p3m": 18.4,
+   "p6m": 25.6,
+   "py": 144.3,
    "sector": "Consumer Non-Durables",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 3,
+   "rvol": 1.27
+  },
+  {
+   "symbol": "EXTR",
+   "price": 33.15,
+   "rs": 95,
+   "p1m": 27.3,
+   "p3m": 45.7,
+   "p6m": 4.7,
+   "py": 98,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 3.3,
+   "rvol": 0.83
+  },
+  {
+   "symbol": "BIIB",
+   "price": 297.38,
+   "rs": 95,
+   "p1m": 19.6,
+   "p3m": 35.7,
+   "p6m": 49.2,
+   "py": 73.6,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 4.3,
+   "rvol": 0.61
+  },
+  {
+   "symbol": "NSIT",
+   "price": 172.22,
+   "rs": 95,
+   "p1m": 8.8,
+   "p3m": 8.3,
+   "p6m": 56.2,
+   "py": 121.2,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 5.4,
+   "rvol": 1.97
+  },
+  {
+   "symbol": "ATRC",
+   "price": 62.49,
+   "rs": 95,
+   "p1m": 15.7,
+   "p3m": 6.6,
+   "p6m": 118.4,
+   "py": 54.7,
+   "sector": "Health Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 7.1,
+   "rvol": 0.34
+  },
+  {
+   "symbol": "CRL",
+   "price": 350.07,
+   "rs": 95,
+   "p1m": 7.7,
+   "p3m": 24.9,
+   "p6m": 84.3,
+   "py": 81,
+   "sector": "Commercial Services",
    "inTopSector": true,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 7.8,
+   "rvol": 0.6
+  },
+  {
+   "symbol": "BOX",
+   "price": 45.25,
+   "rs": 95,
+   "p1m": 5.1,
+   "p3m": 33.1,
+   "p6m": 81,
+   "py": 50.2,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 11.4,
+   "rvol": 0.7
+  },
+  {
+   "symbol": "RBLX",
+   "price": 78.08,
+   "rs": 95,
+   "p1m": 70.6,
+   "p3m": 50.8,
+   "p6m": 66.1,
+   "py": -7.2,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "B"
+   ],
+   "offHigh": 14.3,
+   "rvol": 1.48
+  },
+  {
+   "symbol": "PGNY",
+   "price": 38.32,
+   "rs": 94,
+   "p1m": 7.9,
+   "p3m": 42.1,
+   "p6m": 43,
+   "py": 46.7,
+   "sector": "Commercial Services",
+   "inTopSector": true,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 0.2,
+   "rvol": 0.92
+  },
+  {
+   "symbol": "ANET",
+   "price": 230.67,
+   "rs": 94,
+   "p1m": 24.6,
+   "p3m": 12.9,
+   "p6m": 42.1,
+   "py": 84.5,
+   "sector": "Electronic Technology",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 0.5,
+   "rvol": 1.04
+  },
+  {
+   "symbol": "XMTR",
+   "price": 123.55,
+   "rs": 94,
+   "p1m": 14.8,
+   "p3m": 21.4,
+   "p6m": 34.4,
+   "py": 109.5,
+   "sector": "Technology Services",
+   "inTopSector": false,
    "tags": [
     "A"
    ],
    "offHigh": 3.1,
-   "rvol": 1.77
-  },
-  {
-   "symbol": "LFST",
-   "price": 15.15,
-   "rs": 96,
-   "p1m": 7.6,
-   "p3m": 21.1,
-   "p6m": 75.6,
-   "py": 120.8,
-   "sector": "Health Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 3.3,
-   "rvol": 1.45
-  },
-  {
-   "symbol": "ADPT",
-   "price": 32.48,
-   "rs": 96,
-   "p1m": 16.9,
-   "p3m": 13.8,
-   "p6m": 89.8,
-   "py": 96.5,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 3.4,
-   "rvol": 1.08
-  },
-  {
-   "symbol": "FTNT",
-   "price": 189.82,
-   "rs": 96,
-   "p1m": 50.5,
-   "p3m": 10.1,
-   "p6m": 32.3,
-   "py": 135.7,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 3.7,
-   "rvol": 2.81
-  },
-  {
-   "symbol": "ANF",
-   "price": 178.99,
-   "rs": 96,
-   "p1m": 24.8,
-   "p3m": 30.8,
-   "p6m": 109.1,
-   "py": 53,
-   "sector": "Retail Trade",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 7.5,
-   "rvol": 2.02
-  },
-  {
-   "symbol": "ACHC",
-   "price": 35.3,
-   "rs": 96,
-   "p1m": -6.7,
-   "p3m": 22.6,
-   "p6m": 47.8,
-   "py": 143.8,
-   "sector": "Health Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 11.1,
-   "rvol": 2
-  },
-  {
-   "symbol": "BRBR",
-   "price": 17.04,
-   "rs": 96,
-   "p1m": 29,
-   "p3m": 88.9,
-   "p6m": 84.6,
-   "py": -43.4,
-   "sector": "Consumer Non-Durables",
-   "inTopSector": true,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 44,
-   "rvol": 2.25
-  },
-  {
-   "symbol": "NET",
-   "price": 374.83,
-   "rs": 95,
-   "p1m": 29.2,
-   "p3m": 10.9,
-   "p6m": 66.2,
-   "py": 92.5,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 3.6,
-   "rvol": 0.94
-  },
-  {
-   "symbol": "PVLA",
-   "price": 182.49,
-   "rs": 95,
-   "p1m": 26.7,
-   "p3m": 17.9,
-   "p6m": 57.7,
-   "py": 97.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 4,
-   "rvol": 1.74
-  },
-  {
-   "symbol": "BHC",
-   "price": 8.54,
-   "rs": 95,
-   "p1m": 1.3,
-   "p3m": 50.4,
-   "p6m": 78.7,
-   "py": 24.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 9.8,
-   "rvol": 0.98
-  },
-  {
-   "symbol": "HAE",
-   "price": 133.04,
-   "rs": 95,
-   "p1m": 10.2,
-   "p3m": 22.1,
-   "p6m": 81.8,
-   "py": 64.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 1.4,
-   "rvol": 2
-  },
-  {
-   "symbol": "RXO",
-   "price": 29.4,
-   "rs": 95,
-   "p1m": 2.5,
-   "p3m": 46.8,
-   "p6m": 17.2,
-   "py": 106.5,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 2,
-   "rvol": 1.04
-  },
-  {
-   "symbol": "BIIB",
-   "price": 298.74,
-   "rs": 95,
-   "p1m": 20.6,
-   "p3m": 36.4,
-   "p6m": 49.2,
-   "py": 74.1,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 3.9,
-   "rvol": 2.61
-  },
-  {
-   "symbol": "NSIT",
-   "price": 173.86,
-   "rs": 95,
-   "p1m": 11.4,
-   "p3m": 12,
-   "p6m": 62.3,
-   "py": 116,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 4.5,
-   "rvol": 2.61
-  },
-  {
-   "symbol": "ATRC",
-   "price": 63.09,
-   "rs": 95,
-   "p1m": 16.7,
-   "p3m": 7.8,
-   "p6m": 129.8,
-   "py": 53.3,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 6.2,
-   "rvol": 1.07
-  },
-  {
-   "symbol": "TBBB",
-   "price": 65.89,
-   "rs": 95,
-   "p1m": -2.3,
-   "p3m": 29.5,
-   "p6m": 50.4,
-   "py": 103.2,
-   "sector": "Retail Trade",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 6.2,
-   "rvol": 1.06
-  },
-  {
-   "symbol": "BRVE",
-   "price": 37.07,
-   "rs": 95,
-   "p1m": 97.7,
-   "p3m": 33.4,
-   "p6m": 22.7,
-   "py": 22.7,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 8.4,
-   "rvol": 1.96
-  },
-  {
-   "symbol": "GCT",
-   "price": 67.13,
-   "rs": 95,
-   "p1m": 5.3,
-   "p3m": 26.5,
-   "p6m": 100.9,
-   "py": 64.2,
-   "sector": "Distribution Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 8.4,
-   "rvol": 2.37
-  },
-  {
-   "symbol": "CRL",
-   "price": 345.66,
-   "rs": 95,
-   "p1m": 4.1,
-   "p3m": 22.9,
-   "p6m": 88.2,
-   "py": 75.2,
-   "sector": "Commercial Services",
-   "inTopSector": true,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 8.9,
    "rvol": 1.16
   },
   {
-   "symbol": "BOX",
-   "price": 45.36,
-   "rs": 95,
-   "p1m": 5.6,
-   "p3m": 30.3,
-   "p6m": 83.6,
-   "py": 50.3,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 11.2,
-   "rvol": 1.76
-  },
-  {
-   "symbol": "HLF",
-   "price": 17.85,
-   "rs": 95,
-   "p1m": 15.6,
-   "p3m": 54.1,
-   "p6m": 53.1,
-   "py": 23.2,
-   "sector": "Consumer Non-Durables",
-   "inTopSector": true,
-   "tags": [
-    "B"
-   ],
-   "offHigh": 12.5,
-   "rvol": 1.47
-  },
-  {
-   "symbol": "SEZL",
-   "price": 160.45,
-   "rs": 95,
-   "p1m": 2.7,
-   "p3m": 41.5,
-   "p6m": 4.8,
-   "py": 122.8,
-   "sector": "Finance",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 18,
-   "rvol": 1.21
-  },
-  {
-   "symbol": "RELY",
-   "price": 26.69,
+   "symbol": "U",
+   "price": 54.13,
    "rs": 94,
-   "p1m": 31.2,
+   "p1m": 17.7,
    "p3m": 23.6,
-   "p6m": 28.7,
-   "py": 83.8,
-   "sector": "Commercial Services",
-   "inTopSector": true,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 4.7,
-   "rvol": 2.11
-  },
-  {
-   "symbol": "BBNX",
-   "price": 25.08,
-   "rs": 94,
-   "p1m": 70.6,
-   "p3m": 17.7,
-   "p6m": 84.5,
-   "py": -16.5,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A",
-    "B"
-   ],
-   "offHigh": 23,
-   "rvol": 1.15
-  },
-  {
-   "symbol": "FROG",
-   "price": 120.49,
-   "rs": 94,
-   "p1m": 12.7,
-   "p3m": 26.9,
-   "p6m": 49,
-   "py": 83.2,
+   "p6m": 96.2,
+   "py": 20.2,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A"
    ],
-   "offHigh": 2.9,
-   "rvol": 1.07
-  },
-  {
-   "symbol": "REGN",
-   "price": 1029.9,
-   "rs": 94,
-   "p1m": 7.6,
-   "p3m": 30.8,
-   "p6m": 68.3,
-   "py": 37.8,
-   "sector": "Health Technology",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 3.6,
-   "rvol": 1.81
+   "offHigh": 3.7,
+   "rvol": 1.83
   },
   {
    "symbol": "BAH",
-   "price": 107.1,
+   "price": 107.32,
    "rs": 94,
-   "p1m": 26.3,
-   "p3m": 35.9,
-   "p6m": 52.4,
-   "py": 24.3,
+   "p1m": 29.9,
+   "p3m": 37.6,
+   "p6m": 67.7,
+   "py": 24.7,
    "sector": "Commercial Services",
    "inTopSector": true,
    "tags": [
     "B"
    ],
-   "offHigh": 4.9,
-   "rvol": 1.79
+   "offHigh": 4.7,
+   "rvol": 0.58
   },
   {
    "symbol": "VAC",
-   "price": 123.74,
+   "price": 122.97,
    "rs": 94,
-   "p1m": 8,
-   "p3m": 18.2,
-   "p6m": 30.2,
-   "py": 110.3,
+   "p1m": 13.2,
+   "p3m": 16.7,
+   "p6m": 24.7,
+   "py": 114.1,
    "sector": "Consumer Services",
    "inTopSector": true,
    "tags": [
     "A"
    ],
-   "offHigh": 5.8,
-   "rvol": 0.9
+   "offHigh": 6.4,
+   "rvol": 0.55
   },
   {
-   "symbol": "XMTR",
-   "price": 119.86,
+   "symbol": "GTLB",
+   "price": 53.65,
    "rs": 94,
-   "p1m": 3.3,
-   "p3m": 22.7,
-   "p6m": 31.7,
-   "py": 99,
+   "p1m": 23.9,
+   "p3m": 6.3,
+   "p6m": 98,
+   "py": 41,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A"
    ],
-   "offHigh": 6,
-   "rvol": 0.99
+   "offHigh": 8.3,
+   "rvol": 1.18
   },
   {
-   "symbol": "INSM",
-   "price": 170.4,
+   "symbol": "TBBB",
+   "price": 64.29,
    "rs": 94,
-   "p1m": 39.7,
-   "p3m": 37.5,
-   "p6m": 70.2,
-   "py": 1.6,
-   "sector": "Health Technology",
+   "p1m": -3.1,
+   "p3m": 23.6,
+   "p6m": 52.7,
+   "py": 93.4,
+   "sector": "Retail Trade",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 8.5,
+   "rvol": 0.74
+  },
+  {
+   "symbol": "PCOR",
+   "price": 74.56,
+   "rs": 94,
+   "p1m": 3.4,
+   "p3m": 41.9,
+   "p6m": 91.6,
+   "py": 0,
+   "sector": "Technology Services",
+   "inTopSector": false,
+   "tags": [
+    "A"
+   ],
+   "offHigh": 10.1,
+   "rvol": 0.73
+  },
+  {
+   "symbol": "HLF",
+   "price": 18.27,
+   "rs": 94,
+   "p1m": 18.5,
+   "p3m": 50,
+   "p6m": 47,
+   "py": 29.1,
+   "sector": "Consumer Non-Durables",
    "inTopSector": false,
    "tags": [
     "B"
    ],
-   "offHigh": 8.5,
-   "rvol": 0.86
-  },
-  {
-   "symbol": "PCOR",
-   "price": 74.85,
-   "rs": 94,
-   "p1m": -0.2,
-   "p3m": 44,
-   "p6m": 88.3,
-   "py": 1.1,
-   "sector": "Technology Services",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 9.8,
-   "rvol": 1.36
+   "offHigh": 10.4,
+   "rvol": 0.92
   },
   {
    "symbol": "CRWD",
-   "price": 255.14,
+   "price": 256.12,
    "rs": 94,
-   "p1m": 14,
-   "p3m": 3.3,
-   "p6m": 48.6,
-   "py": 112.7,
+   "p1m": 7.9,
+   "p3m": 3.2,
+   "p6m": 50.6,
+   "py": 113.4,
    "sector": "Technology Services",
    "inTopSector": false,
    "tags": [
     "A"
    ],
-   "offHigh": 11.1,
-   "rvol": 2.49
-  },
-  {
-   "symbol": "ULCC",
-   "price": 8.43,
-   "rs": 94,
-   "p1m": 9.2,
-   "p3m": 44.3,
-   "p6m": 21.3,
-   "py": 63.1,
-   "sector": "Transportation",
-   "inTopSector": false,
-   "tags": [
-    "A"
-   ],
-   "offHigh": 12.1,
-   "rvol": 0.67
+   "offHigh": 10.8,
+   "rvol": 0.86
   }
  ]
 }
