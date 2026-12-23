@@ -6,6 +6,7 @@
  */
 import { askBrain, brainStatus, cleanAsk, type BrainEnv } from './lib/brainServer'
 import { practiceCycle, yahoo15m, type WorkerEnv as PracticeEnv } from './worker/practiceCycle'
+import { restoreHistory } from './worker/restoreHistory'
 import { cryptoTrendGuarded } from './worker/cryptoTrend'
 import { SHADOW_CRON, shadowGuarded } from './worker/shadowLeads'
 import { leadsReport, parseLeads } from './lib/shadowLeads'
@@ -906,6 +907,7 @@ export default {
     if (event?.cron === SHADOW_CRON) {
       // own invocation = own subrequest budget (the live cycle in the main trigger uses all 50)
       if (utcDay >= 1 && utcDay <= 5) {
+        await restoreHistory(env, now.getTime())
         await cryptoTrendGuarded(env, now.getTime(), DEFAULT_AI_RULES)
         await shadowGuarded(env, now.getTime(), DEFAULT_AI_RULES)
       }

@@ -33,8 +33,8 @@ export const LONG_WIDTH = 2
 /** Day trades are closed this long before the market closes, and none open in the last LAST_ENTRY_MS. */
 const CLOSE_BUFFER_MS = 5 * 60_000
 const LAST_ENTRY_MS = 15 * 60_000
-const MAX_TRADES = 500
-const MAX_EVENTS = 200
+export const MAX_TRADES = 500
+export const MAX_EVENTS = 200
 /** Daily reports kept in the practice file. */
 export const REPORT_DAYS = 30
 
