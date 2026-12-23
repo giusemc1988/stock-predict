@@ -1,61 +1,6 @@
 {
  "pullback": {
-  "today": [
-   {
-    "symbol": "MBX",
-    "day": "2026-12-21",
-    "close": 69.86,
-    "rs": 96,
-    "rsi2": 3.8,
-    "spyDip": false,
-    "rsRank": 1
-   },
-   {
-    "symbol": "SG",
-    "day": "2026-12-21",
-    "close": 12.28,
-    "rs": 96,
-    "rsi2": 7.1,
-    "spyDip": false,
-    "rsRank": 2
-   },
-   {
-    "symbol": "BBIO",
-    "day": "2026-12-21",
-    "close": 88.71,
-    "rs": 89,
-    "rsi2": 8.4,
-    "spyDip": false,
-    "rsRank": 3
-   },
-   {
-    "symbol": "ELF",
-    "day": "2026-12-21",
-    "close": 101.29,
-    "rs": 82,
-    "rsi2": 7,
-    "spyDip": false,
-    "rsRank": 4
-   },
-   {
-    "symbol": "HAS",
-    "day": "2026-12-21",
-    "close": 105.07,
-    "rs": 81,
-    "rsi2": 2.7,
-    "spyDip": false,
-    "rsRank": 5
-   },
-   {
-    "symbol": "IPAR",
-    "day": "2026-12-21",
-    "close": 124.63,
-    "rs": 81,
-    "rsi2": 6.4,
-    "spyDip": false,
-    "rsRank": 6
-   }
-  ],
+  "today": [],
   "history": [
    {
     "symbol": "SLS",
@@ -1046,138 +991,25 @@
    "avgVsSpy": -0.28
   }
  },
- "generated": "2026-12-22T02:52:52.829Z",
- "asOf": "2026-12-21",
+ "generated": "2026-12-23T01:45:48.624Z",
+ "asOf": "2026-12-22",
  "shadowOnly": true,
  "regime": false,
  "today": {
-  "day": "2026-12-21",
-  "scored": 750,
+  "day": "2026-12-22",
+  "scored": 0,
   "counts": [
-   220,
-   196,
-   135,
-   152,
-   39,
-   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
   ],
-  "picks": [
-   {
-    "symbol": "RLAY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "catalyst",
-     "nearHigh"
-    ],
-    "close": 25.37,
-    "stop": 22.72,
-    "rs": 99
-   },
-   {
-    "symbol": "TWST",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "tight"
-    ],
-    "close": 139.03,
-    "stop": 120.15,
-    "rs": 99
-   },
-   {
-    "symbol": "SAIL",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "catalyst",
-     "nearHigh"
-    ],
-    "close": 28.73,
-    "stop": 24.48,
-    "rs": 97
-   },
-   {
-    "symbol": "NET",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "catalyst",
-     "nearHigh"
-    ],
-    "close": 398,
-    "stop": 341.91,
-    "rs": 96
-   },
-   {
-    "symbol": "RELY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 27.49,
-    "stop": 25.24,
-    "rs": 95
-   },
-   {
-    "symbol": "SHOP",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 173.65,
-    "stop": 155.97,
-    "rs": 90
-   },
-   {
-    "symbol": "SONO",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 20.88,
-    "stop": 18.96,
-    "rs": 90
-   },
-   {
-    "symbol": "RAL",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "volume",
-     "nearHigh"
-    ],
-    "close": 79.77,
-    "stop": 73.74,
-    "rs": 88
-   }
-  ]
+  "picks": []
  },
  "history": [
   {
@@ -2072,6 +1904,22 @@
      "rs": 88
     }
    ]
+  },
+  {
+   "day": "2026-12-22",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
   }
  ],
  "graded": {
@@ -6664,14 +6512,56 @@
     ],
     "retPct": -0.58,
     "forward": true
+   },
+   {
+    "id": "mxyu53ku2",
+    "symbol": "ANT",
+    "day": "2026-12-22",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.56,
+    "forward": true
+   },
+   {
+    "id": "mxyt2ivs0",
+    "symbol": "EVC",
+    "day": "2026-12-22",
+    "n": -1,
+    "factors": [],
+    "retPct": -3,
+    "forward": true
+   },
+   {
+    "id": "mxyt2ivs3",
+    "symbol": "HAWK",
+    "day": "2026-12-22",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.13,
+    "forward": true
+   },
+   {
+    "id": "mxxdmo850",
+    "symbol": "RPD",
+    "day": "2026-12-21",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "volume",
+     "nearHigh"
+    ],
+    "retPct": -3.95,
+    "forward": true
    }
   ],
   "forward": {
    "hi": {
-    "n": 5,
+    "n": 6,
     "winRate": 0,
     "profitFactor": 0,
-    "expectancy": -1.06,
+    "expectancy": -1.54,
     "avgR": 0,
     "avgDays": 0
    },
