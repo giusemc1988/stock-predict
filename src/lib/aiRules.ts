@@ -120,6 +120,7 @@ export interface AiRules {
   atlasControl: boolean // Atlas control panel on top: health lights, "Check the system", to-do with ready prompts for Claude, 6-step map, learner leaderboard, upgrade ideas
   atlasSignals: boolean // Atlas signal board: verdict, learning progress, signals with TP/SL and real win rate (display only)
   ideaFactory: boolean // Atlas idea factory card: rules Atlas invented and tested itself, with the trial counter and a manual run button (lab only)
+  cryptoTrendSignal: boolean // paper-only BTC+ETH trend signal: Telegram message when its exposure changes; never trades
   shadowLeads: boolean // record-only shadow runs of the replay-lab leads (D1+VIX gate, hold winners overnight, ETF trend core, overnight winners); never trades
   adjustableTimeRange: boolean // custom time range input on the Trading desk chart (beyond the preset 1D/1W/1M/1Y/All buttons)
   localModelName: string // local LLM name: llama3.2, gemma4:e2b, qwen3-coder:30b (default: llama3.2)
@@ -278,6 +279,7 @@ export const DEFAULT_AI_RULES: AiRules = {
   atlasControl: true,
   atlasSignals: true,
   ideaFactory: true,
+  cryptoTrendSignal: true,
   shadowLeads: true,
   adjustableTimeRange: true,
   localModelName: 'llama3.2',
@@ -377,6 +379,7 @@ export const RULE_FIELDS: RuleField[] = [
   { group: 'modules', key: 'atlasControl', en: 'Atlas control panel: health lights, a "Check the system" button, a to-do list with ready prompts for Claude, the 6-step map, the learner leaderboard and upgrade ideas', vi: 'Bảng điều khiển Atlas: đèn sức khoẻ, nút "Kiểm tra hệ thống", việc cần xử lý có prompt viết sẵn cho Claude, bản đồ 6 bước, bảng xếp hạng học viên và gợi ý nâng cấp' },
   { group: 'modules', key: 'atlasSignals', en: 'Atlas signal board: honest verdict, learning progress and each signal with entry, TP, SL and its real win rate (display only)', vi: 'Bảng tín hiệu Atlas: kết luận thật, tiến độ học và mỗi tín hiệu có giá vào, TP, SL và % thắng thật (chỉ hiển thị)' },
   { group: 'modules', key: 'ideaFactory', en: 'Atlas idea factory: Atlas invents its own rules, tests them on years it never saw and shows the survivors with the trial counter (lab only, never trades)', vi: 'Xưởng ý tưởng Atlas: Atlas tự nghĩ luật, tự thi trên những năm chưa từng thấy và hiện luật sống sót cùng bộ đếm lượt thử (chỉ nghiên cứu, không trade)' },
+  { group: 'modules', key: 'cryptoTrendSignal', en: 'BTC + ETH trend signal on paper: a Telegram message when it goes up or down, tracked against just holding (never trades)', vi: 'Tín hiệu xu hướng BTC + ETH trên giấy: báo Telegram khi tăng hoặc giảm, so với chỉ giữ coin (không bao giờ đặt lệnh)' },
   { group: 'modules', key: 'shadowLeads', en: 'Shadow-run the four replay-lab leads (record only, never places or changes a trade)', vi: 'Chạy bóng bốn hướng từ phòng lab replay (chỉ ghi lại, không bao giờ đặt hay đổi lệnh)' },
   { group: 'modules', key: 'practiceServer', en: 'Practice 24/7 on the server (keeps trading while the app is closed)', vi: 'Luyện tập 24/7 trên máy chủ (vẫn giao dịch khi đóng ứng dụng)' },
   { group: 'modules', key: 'practiceWatchlist', en: 'Show what practice is watching and trading at the top of the watchlist', vi: 'Hiện các mã luyện tập đang theo dõi và giao dịch ở đầu danh sách' },
