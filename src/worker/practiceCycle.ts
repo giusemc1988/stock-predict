@@ -110,7 +110,7 @@ async function coingeckoMovers(top = 8): Promise<Mover[]> {
 // why a Telegram send failed this run; shown in cronLast so a missing alert is visible (a failed send never stops the cycle)
 let telegramErrors: string[] = []
 
-async function sendTelegram(text: string, token: string, chatId: string): Promise<boolean> {
+export async function sendTelegram(text: string, token: string, chatId: string): Promise<boolean> {
   try {
     const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: 'POST',

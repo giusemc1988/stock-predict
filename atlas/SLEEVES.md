@@ -9,6 +9,7 @@ Rules are fixed in advance so a lucky or unlucky streak cannot move the goalpost
 | L2 | Hold intraday winners overnight | >= 30 trades and delta vs closing > 0 | >= 30 trades and delta <= 0 |
 | L3 | ETF trend core | Beats SPY drawdown after 3 months | Worse return AND drawdown than SPY after 3 months |
 | L4 | Overnight winners (high-vol names excluded) | Average > 0 after 30 trades | Average < 0 after 30 trades. At 16 trades live it is -0.39% per trade: expect to retire it. Record-only, so it costs nothing to wait |
+| Crypto trend | BTC+ETH against 4 averages (atlas/CRYPTO-TREND.md), forward test from 2026-12-23 | After 6 months: smaller drawdown AND higher Sharpe than holding | Either one fails after 6 months |
 
 No new idea rounds in the replay labs (400+ ideas, none passed). A new idea may enter only as a shadow tag on live trades and goes through the same rows above.
 

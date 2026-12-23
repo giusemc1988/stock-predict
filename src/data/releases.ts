@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.56'
+export const APP_VERSION = '2.0.57'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.57',
+    date: '2026-12-23',
+    changes: ['Atlas: new BTC + ETH trend signal, on paper only. Each weekday it checks each coin against its 20, 50, 100 and 200-day averages and sends a Telegram message only when the suggested share changes, with its running result next to simply holding the coins. In tests from 2023 to 2026 it fell less than holding (39% against 68% at worst), but its edge is not proven, so it is being tested forward. It never places a trade. Off switch in Settings > AI rules.'],
+    changesVi: ['Atlas: thêm tín hiệu xu hướng BTC + ETH, chỉ trên giấy. Mỗi ngày trong tuần, tín hiệu so giá từng coin với đường trung bình 20, 50, 100 và 200 ngày, chỉ nhắn Telegram khi tỉ lệ đề xuất thay đổi, kèm kết quả đang chạy so với chỉ giữ coin. Khi test 2023-2026, tín hiệu giảm ít hơn giữ coin (lúc tệ nhất 39% so với 68%), nhưng chưa chứng minh có lợi thế nên đang chạy thử tiếp. Không bao giờ đặt lệnh. Có công tắc tắt trong Cài đặt > Quy tắc AI.'],
+  },
   {
     version: '2.0.56',
     date: '2026-12-21',
