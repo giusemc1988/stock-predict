@@ -1,3 +1,5 @@
+import { emptyPractice, type PracticeState } from '../src/lib/practice'
+import { mergeHistory, RESTORE_FLAG, restoreHistory } from '../src/worker/restoreHistory'
 import assert from 'node:assert/strict'
 import { DEFAULT_AI_RULES, RULE_FIELDS } from '../src/lib/aiRules'
 import { parseTrend, TREND_COST, trendStep, trendText, trendWeight } from '../src/lib/cryptoTrend'
@@ -68,4 +70,25 @@ assert.equal((await loadState(store({}))).trades.length, 0) // true first run
 await assert.rejects(loadState(store({ state: new Error('KV down'), cronLast: '{}' })), /KV down/)
 await assert.rejects(loadState(store({ cronLast: '{}' })), /missing/)
 await assert.rejects(loadState(store({ state: '{"v":9}', cronLast: '{}' })), /not readable/)
+
+// one-time merge of the lost history: nothing new is dropped, a lost write is tried again, then it stops
+const acct = (ids: string[], realized: number, at: number) => ({ ...emptyPractice(), realized, trades: ids.map((id) => ({ id })), curve: [{ t: at, equity: 100_000 }, { t: at + 1, equity: 100_000 + realized }] }) as unknown as PracticeState
+const oldAcct = acct(['a', 'b'], -600, 1)
+const newAcct = acct(['c'], -50, 10)
+const m = mergeHistory(oldAcct, newAcct)
+assert.deepEqual(m.trades.map((t) => t.id), ['a', 'b', 'c'])
+assert.ok(m.realized === -650 && m.curve.length === 3 && m.curve[2].equity === 99_350 && m.peak === 100_000)
+const rs = new Map([['state', JSON.stringify(newAcct)]])
+const renv = { PRACTICE: { get: async (k: string) => rs.get(k) ?? null, put: async (k: string, v: string) => void rs.set(k, v) } } as unknown as WorkerEnv
+let gets = 0
+const rf = (async () => (gets++, Response.json({ state: JSON.stringify(oldAcct) }))) as unknown as typeof fetch
+await restoreHistory(renv, 1, (async () => new Response('', { status: 500 })) as unknown as typeof fetch)
+assert.equal(JSON.parse(rs.get('state')!).trades.length, 1)
+await restoreHistory(renv, 1, rf)
+assert.ok(JSON.parse(rs.get('state')!).trades.length === 3 && !rs.has(RESTORE_FLAG) && JSON.parse(rs.get('state:before-restore')!).trades.length === 1)
+rs.set('state', JSON.stringify(newAcct)) // a live cycle saved over it
+await restoreHistory(renv, 2, rf)
+await restoreHistory(renv, 3, rf)
+await restoreHistory(renv, 4, rf)
+assert.ok(JSON.parse(rs.get('state')!).trades.length === 3 && rs.has(RESTORE_FLAG) && gets === 3)
 console.log('crypto trend ok')
