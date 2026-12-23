@@ -9,15 +9,29 @@ import { sendTelegram, type WorkerEnv } from './practiceCycle'
 const DAY = 86_400_000
 type Fetch = typeof fetch
 
-/** Finished daily closes and the price now. The last kline is today's unfinished one, so its close is the live price. */
+async function yahoo(f: Fetch, coin: TrendCoin, query: string): Promise<[number, number][]> {
+  const res = await f(`https://query1.finance.yahoo.com/v8/finance/chart/${coin}-USD?${query}`, { headers: { 'User-Agent': 'Mozilla/5.0 (arc-analyst practice)' }, signal: AbortSignal.timeout(8000) })
+  if (!res.ok) throw new Error(`Yahoo ${coin} ${res.status}`)
+  const r = ((await res.json()) as { chart?: { result?: { timestamp?: number[]; indicators: { quote: { close: (number | null)[] }[] } }[] } }).chart?.result?.[0]
+  const close = r?.indicators.quote[0]?.close ?? []
+  return (r?.timestamp ?? []).flatMap((t, i): [number, number][] => (close[i] != null ? [[t * 1000, close[i] as number]] : []))
+}
+
+/**
+ * Finished daily closes (UTC days) and the price now. Yahoo, because Binance answers 403 to our server. Its daily feed
+ * leaves the newest finished day empty, so the last days come from the hourly feed (close of the 23:00 bar).
+ */
 async function daily(f: Fetch, coin: TrendCoin, now: number): Promise<{ closes: number[]; price: number }> {
-  const res = await f(`https://data-api.binance.vision/api/v3/klines?symbol=${coin}USDT&interval=1d&limit=210`, { signal: AbortSignal.timeout(8000) })
-  if (!res.ok) throw new Error(`Binance ${coin} ${res.status}`)
-  const rows = (await res.json()) as [number, string, string, string, string][]
-  const today = Math.floor(now / DAY) * DAY
-  const last = rows[rows.length - 1]
-  if (last?.[0] !== today || rows[rows.length - 2]?.[0] !== today - DAY) throw new Error(`Binance ${coin}: bars not current`)
-  return { closes: rows.slice(0, -1).map((r) => Number(r[4])), price: Number(last[4]) }
+  const [days, hours] = await Promise.all([yahoo(f, coin, 'interval=1d&range=1y'), yahoo(f, coin, 'interval=1h&range=5d')])
+  const today = Math.floor(now / DAY)
+  const byDay = new Map(days.map(([t, c]) => [Math.floor(t / DAY), c]))
+  for (const [t, c] of hours) if (new Date(t).getUTCHours() === 23) byDay.set(Math.floor(t / DAY), c)
+  const last = hours[hours.length - 1]
+  if (!last || now - last[0] > 2 * 3_600_000) throw new Error(`Yahoo ${coin}: price not current`)
+  const closes = Array.from({ length: 200 }, (_, i) => byDay.get(today - 200 + i))
+  const missing = closes.filter((c) => c == null).length
+  if (missing) throw new Error(`Yahoo ${coin}: ${missing} daily closes missing`)
+  return { closes: closes as number[], price: last[1] }
 }
 
 export async function cryptoTrendStep(env: WorkerEnv, now: number, rules: Pick<AiRules, 'cryptoTrendSignal' | 'telegramNotifications'>, f: Fetch = fetch, send = sendTelegram): Promise<string | null> {

@@ -261,16 +261,25 @@ async function sendDailySummary(env: WorkerEnv, s: PracticeState, now: number, c
   if (sent) await env.PRACTICE.put('telegramSummaryDay', day)
 }
 
+/**
+ * The saved account. Starts a new one only on a true first run. A failed read, a broken value or a missing `state` on a
+ * server that has already run stops the cycle instead: starting fresh there would overwrite the whole trade history.
+ */
+export async function loadState(env: WorkerEnv): Promise<PracticeState> {
+  const stored = await env.PRACTICE.get('state')
+  if (stored) {
+    const s = parsePractice(JSON.parse(stored))
+    if (!s) throw new Error('practice state is not readable: stopped so the history is not overwritten')
+    return s
+  }
+  if (await env.PRACTICE.get('cronLast')) throw new Error('practice state is missing but the server has run before: stopped so a new account does not replace it')
+  return emptyPractice()
+}
+
 export async function practiceCycle(env: WorkerEnv): Promise<{ state: PracticeState; message: string; alerts?: TradeAlert[] }> {
   telegramErrors = []
 
-  let prev: PracticeState = emptyPractice()
-  try {
-    const stored = await env.PRACTICE.get('state')
-    if (stored) prev = parsePractice(JSON.parse(stored)) ?? prev
-  } catch {
-    /* first run: start fresh */
-  }
+  const prev = await loadState(env)
 
   let journal: JournalEntry[] = []
   try {

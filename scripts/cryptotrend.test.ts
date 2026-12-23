@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { DEFAULT_AI_RULES, RULE_FIELDS } from '../src/lib/aiRules'
 import { parseTrend, TREND_COST, trendStep, trendText, trendWeight } from '../src/lib/cryptoTrend'
 import { cryptoTrendGuarded, cryptoTrendStep } from '../src/worker/cryptoTrend'
-import type { WorkerEnv } from '../src/worker/practiceCycle'
+import { loadState, type WorkerEnv } from '../src/worker/practiceCycle'
 
 assert.equal(DEFAULT_AI_RULES.cryptoTrendSignal, true)
 assert.ok(RULE_FIELDS.some((f) => f.key === 'cryptoTrendSignal' && f.en !== f.vi))
@@ -32,9 +32,14 @@ const now = Date.UTC(2027, 0, 4, 20, 1)
 const today = Math.floor(now / DAY) * DAY
 let calls = 0
 let shift = 0
-const f = (async () => {
+// like Yahoo: the daily feed has no value for yesterday, the hourly feed does
+const f = (async (url: string) => {
   calls++
-  return Response.json(Array.from({ length: 210 }, (_, i) => [today - (209 - i + shift) * DAY, '1', '1', '1', String(i === 209 ? 1 : 100 + i)]))
+  const [step, n] = url.includes('interval=1d') ? [DAY, 366] : [3_600_000, 5 * 24]
+  const end = (step === DAY ? today : now - (now % step)) - shift * DAY
+  const ts = Array.from({ length: n }, (_, i) => end - (n - 1 - i) * step)
+  const close = ts.map((t) => (step === DAY && t === today - DAY ? null : t >= today ? 1 : 1000 + (t - today) / DAY))
+  return Response.json({ chart: { result: [{ timestamp: ts.map((t) => t / 1000), indicators: { quote: [{ close }] } }] } })
 }) as unknown as typeof fetch
 const kv = new Map<string, string>([['telegramConfig', '{"token":"t","chatId":"c"}']])
 const env = { PRACTICE: { get: async (k: string) => kv.get(k) ?? null, put: async (k: string, v: string) => void kv.set(k, v), delete: async (k: string) => void kv.delete(k) } } as WorkerEnv
@@ -44,11 +49,11 @@ const send = async (t: string) => (sent.push(t), ok)
 const rules = { cryptoTrendSignal: true, telegramNotifications: true }
 await cryptoTrendStep(env, now, rules, f, send)
 assert.equal(parseTrend(kv.get('crypto:trend')!)!.weights.BTC, 0.5) // today's crash to 1 is not a finished close
-assert.ok(parseTrend(kv.get('crypto:trend')!)!.unsent && calls === 2)
+assert.ok(parseTrend(kv.get('crypto:trend')!)!.unsent && calls === 4)
 ok = true
 await cryptoTrendStep(env, now + 300_000, rules, f, send)
 await cryptoTrendStep(env, now + 600_000, rules, f, send)
-assert.ok(sent.length === 2 && calls === 2 && !parseTrend(kv.get('crypto:trend')!)!.unsent)
+assert.ok(sent.length === 2 && calls === 4 && !parseTrend(kv.get('crypto:trend')!)!.unsent)
 shift = 1
 await assert.rejects(cryptoTrendStep(env, now + DAY, rules, f, send), /not current/)
 kv.set('crypto:trend', '{bad')
@@ -56,4 +61,11 @@ await cryptoTrendGuarded(env, now, DEFAULT_AI_RULES)
 assert.equal(kv.get('crypto:trend'), '{bad')
 assert.ok(kv.get('cryptoTrendLast')!.includes('unreadable'))
 assert.equal(await cryptoTrendStep(env, now, { ...rules, cryptoTrendSignal: false }, f, send), null)
+// the account is never replaced by a new one when its saved state cannot be read
+const store = (m: Record<string, string | Error>) =>
+  ({ PRACTICE: { get: async (k: string) => { const v = m[k]; if (v instanceof Error) throw v; return v ?? null } } }) as unknown as WorkerEnv
+assert.equal((await loadState(store({}))).trades.length, 0) // true first run
+await assert.rejects(loadState(store({ state: new Error('KV down'), cronLast: '{}' })), /KV down/)
+await assert.rejects(loadState(store({ cronLast: '{}' })), /missing/)
+await assert.rejects(loadState(store({ state: '{"v":9}', cronLast: '{}' })), /not readable/)
 console.log('crypto trend ok')
