@@ -2,7 +2,7 @@
  * Version and "What's new". Bump APP_VERSION and add an entry to the top of RELEASES
  * with each update. The banner shows once per version, then stays dismissed.
  */
-export const APP_VERSION = '2.0.57'
+export const APP_VERSION = '2.0.58'
 
 export interface Release {
   version: string
@@ -13,6 +13,12 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
+  {
+    version: '2.0.58',
+    date: '2026-12-23',
+    changes: ['Atlas fixes: the BTC + ETH trend signal now gets its prices from Yahoo (the first source refused our server, so no message was sent). If the practice account cannot be read, the cycle stops instead of starting a new account over the old history. Telegram messages show enough decimals for coins under $1, say "coin" for crypto, and use Chicago time.'],
+    changesVi: ['Sửa Atlas: tín hiệu xu hướng BTC + ETH giờ lấy giá từ Yahoo (nguồn đầu tiên từ chối máy chủ nên không có tin nào được gửi). Nếu không đọc được tài khoản tập, Atlas dừng lượt đó thay vì mở tài khoản mới đè lên lịch sử cũ. Tin Telegram hiện đủ số lẻ cho coin dưới $1, ghi "coin" cho crypto và dùng giờ Chicago.'],
+  },
   {
     version: '2.0.57',
     date: '2026-12-23',

@@ -65,8 +65,12 @@ const EXIT_VI: Record<ExitCode, string> = {
 }
 export const exitVi = (r: string) => EXIT_VI[r as ExitCode] ?? r
 
-const vnTime = (ms: number) => new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Ho_Chi_Minh', hour: '2-digit', minute: '2-digit', hour12: false }).format(ms)
+/** Chanh's own clock, Chicago. */
+const localTime = (ms: number) => new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Chicago', hour: '2-digit', minute: '2-digit', hour12: false }).format(ms)
 const usd = (n: number) => `$${Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+/** A price: coins under $1 need more decimals, or entry, target and stop all read $0.26. */
+const px = (n: number) => (Math.abs(n) >= 1 ? usd(n) : `$${n.toLocaleString('en-US', { maximumSignificantDigits: 4 })}`)
+const unit = (symbol: string) => (symbol.includes('/') ? 'coin' : 'cổ')
 const signed = (n: number) => `${n >= 0 ? '+' : '−'}${usd(n)}`
 const pct = (n: number, d = 1) => `${n >= 0 ? '+' : '−'}${Math.abs(n).toFixed(d)}%`
 const qty = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(4).replace(/0+$/, ''))
@@ -75,22 +79,22 @@ const clip = (s: string, max = 90) => (s.length > max ? `${s.slice(0, max - 1)}�
 export const buyText = (b: BuyInfo) =>
   [
     `🟢 MUA ${b.symbol}${b.kind === 'long' ? ' (dài hạn)' : ' (trong ngày)'}${b.strong ? ' ⭐' : ''}`,
-    `Số lượng ${qty(b.qty)} cổ @ ${usd(b.entry)} (≈ ${usd(b.qty * b.entry)})`,
+    `Số lượng ${qty(b.qty)} ${unit(b.symbol)} @ ${px(b.entry)} (≈ ${usd(b.qty * b.entry)})`,
     `⚖️ Nếu cắt lỗ mất tối đa ≈ ${usd(b.qty * (b.entry - b.stop))}, nếu chốt lời được ≈ ${usd(b.qty * (b.target - b.entry))}`,
-    `🎯 Chốt lời ${usd(b.target)} (${pct(((b.target - b.entry) / b.entry) * 100)})`,
-    `🛑 Cắt lỗ ${usd(b.stop)} (${pct(((b.stop - b.entry) / b.entry) * 100)})`,
+    `🎯 Chốt lời ${px(b.target)} (${pct(((b.target - b.entry) / b.entry) * 100)})`,
+    `🛑 Cắt lỗ ${px(b.stop)} (${pct(((b.stop - b.entry) / b.entry) * 100)})`,
     ...(b.record ?? []),
     `💬 ${clip(b.reason)}`,
-    `🕐 ${vnTime(b.at)} VN`,
+    `🕐 ${localTime(b.at)} Chicago`,
     ...(b.chart ? [`📈 Xem chart: ${b.chart}`] : []),
   ].join('\n')
 
 export const sellText = (s: SellInfo) =>
   [
     `${s.pnl > 0 ? '✅ THẮNG' : '❌ THUA'} ${s.symbol} ${signed(s.pnl)} (${pct(s.retPct, 2)})`,
-    `${usd(s.entry)} → ${usd(s.exit)} · ${qty(s.qty)} cổ`,
+    `${px(s.entry)} → ${px(s.exit)} · ${qty(s.qty)} ${unit(s.symbol)}`,
     `💬 ${exitVi(s.reason)}`,
-    `🕐 ${vnTime(s.at)} VN`,
+    `🕐 ${localTime(s.at)} Chicago`,
     ...(s.chart ? [`📈 Xem chart: ${s.chart}`] : []),
   ].join('\n')
 
