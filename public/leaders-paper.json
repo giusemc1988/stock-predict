@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T01:44:57.541Z",
- "asOf": "2026-12-21",
+ "generated": "2026-12-24T01:54:10.094Z",
+ "asOf": "2026-12-22",
  "strategy": "leaders-tight-base",
  "score": {
   "graded": 10,
@@ -14,28 +14,12 @@
  },
  "watching": [
   {
-   "symbol": "BRBR",
-   "setupDay": "2026-12-15",
-   "entry": 18,
-   "stop": 16.8,
-   "adr": 6.66,
-   "age": 4
-  },
-  {
-   "symbol": "UFPT",
-   "setupDay": "2026-12-15",
-   "entry": 323.38,
-   "stop": 310,
-   "adr": 4.14,
-   "age": 4
-  },
-  {
    "symbol": "FIGS",
    "setupDay": "2026-12-17",
    "entry": 23.04,
    "stop": 21.9,
    "adr": 4.96,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "PRCH",
@@ -43,7 +27,7 @@
    "entry": 24.18,
    "stop": 22.94,
    "adr": 5.14,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "ANF",
@@ -51,7 +35,7 @@
    "entry": 185.91,
    "stop": 175.89,
    "adr": 5.39,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "LFST",
@@ -59,7 +43,7 @@
    "entry": 15.1,
    "stop": 14.32,
    "adr": 5.16,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "RSKD",
@@ -67,7 +51,7 @@
    "entry": 10.97,
    "stop": 10.45,
    "adr": 4.75,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "GKOS",
@@ -75,15 +59,7 @@
    "entry": 275.05,
    "stop": 263.28,
    "adr": 4.28,
-   "age": 1
-  },
-  {
-   "symbol": "ATRC",
-   "setupDay": "2026-12-18",
-   "entry": 66.05,
-   "stop": 62.48,
-   "adr": 5.41,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "VRDN",
@@ -91,15 +67,7 @@
    "entry": 41.42,
    "stop": 39.37,
    "adr": 4.95,
-   "age": 0
-  },
-  {
-   "symbol": "ADPT",
-   "setupDay": "2026-12-21",
-   "entry": 33.62,
-   "stop": 31.93,
-   "adr": 5.03,
-   "age": 0
+   "age": 1
   }
  ],
  "open": [
@@ -109,9 +77,9 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "days": 15,
-   "lastClose": 15.81,
-   "openPct": 9.03
+   "days": 16,
+   "lastClose": 15.65,
+   "openPct": 7.93
   },
   {
    "symbol": "BB",
@@ -119,9 +87,9 @@
    "entry": 11.49,
    "stop": 10.77,
    "adr": 6.25,
-   "days": 2,
-   "lastClose": 13.39,
-   "openPct": 16.54
+   "days": 3,
+   "lastClose": 13.09,
+   "openPct": 13.93
   },
   {
    "symbol": "HNGE",
@@ -129,9 +97,9 @@
    "entry": 127.11,
    "stop": 118.08,
    "adr": 4.77,
-   "days": 2,
-   "lastClose": 133.05,
-   "openPct": 4.67
+   "days": 3,
+   "lastClose": 131.51,
+   "openPct": 3.46
   }
  ],
  "closed": [
