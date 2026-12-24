@@ -1,5 +1,14 @@
 # Atlas handoff (30/10/2026, 09:30 UTC)
 
+## STATE NOW (2026-12-24, docs only; the sections below are the 30/10 history and are older)
+- Version on main: 2.0.57 (Atlas 1.3.22), merged 2026-12-23 (#322). Newest main commit at the time of writing: 2026-12-24 (Kronos shadow test). Numbers in section 1 below (equity, win rate, trade count) are from 30/10: read the public status JSON for current ones.
+- Everything new is PAPER only. BTC+ETH ensemble trend runs as a forward paper test (rules and the overnight research: `atlas/CRYPTO-TREND.md`). #323 fixed its price source and made the paper account never be recreated; #324 merged 500 lost paper trades back into the account.
+- Runs by itself every day via bot commits: Auto learning cycle, Atlas idea factory, Atlas leaders, Kronos shadow test (`docs/kronos-shadow.md`: 702 forecasts logged, no edge yet at 1 day or 5 days, never touches Atlas or any order).
+- Not done or not decided: nothing is live-money; any go-live change, deploy or cron change needs the owner's go in the main chat (see `AGENTS.md`). Confluence screener, pullback setup and sleeves: `atlas/CONFLUENCE.md`, `atlas/SLEEVES.md`.
+- Gate for any change: `npm test` and `npm run build` (about 50 s total). Check the Deploy Worker run after merge.
+- Holder: none. Where agents claim work is outside this repo (it is public): do not put machine names, addresses or keys in it.
+
+
 This note is for the thread that takes over Atlas from "Atlas: kiểm tra định kỳ Stock Predictor". Earlier summary: `atlas/tom-tat-atlas-2026-10-25.md`.
 
 ## 1. Live state (checked 30/10 09:30 UTC)
