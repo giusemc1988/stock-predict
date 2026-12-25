@@ -1,0 +1,31 @@
+{
+ "source": "tradingview-screener",
+ "generatedAt": 1798241298170,
+ "matched": 3,
+ "rows": [
+  {
+   "symbol": "XIFR",
+   "price": 10.78,
+   "marketCap": 2081128834,
+   "rvol": 8.95,
+   "changePct": 95.64,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AGLT",
+   "price": 17.86,
+   "marketCap": 4323725302,
+   "rvol": 1.76,
+   "changePct": 22.83,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "MP",
+   "price": 41.56,
+   "marketCap": 7408817280,
+   "rvol": 1.61,
+   "changePct": 3.69,
+   "exchange": "NYSE"
+  }
+ ]
+}
