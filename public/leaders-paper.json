@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T01:54:10.094Z",
- "asOf": "2026-12-22",
+ "generated": "2026-12-25T01:48:54.981Z",
+ "asOf": "2026-12-23",
  "strategy": "leaders-tight-base",
  "score": {
   "graded": 10,
@@ -19,7 +19,7 @@
    "entry": 23.04,
    "stop": 21.9,
    "adr": 4.96,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "PRCH",
@@ -27,7 +27,7 @@
    "entry": 24.18,
    "stop": 22.94,
    "adr": 5.14,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "ANF",
@@ -35,7 +35,7 @@
    "entry": 185.91,
    "stop": 175.89,
    "adr": 5.39,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "LFST",
@@ -43,7 +43,7 @@
    "entry": 15.1,
    "stop": 14.32,
    "adr": 5.16,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "RSKD",
@@ -51,7 +51,7 @@
    "entry": 10.97,
    "stop": 10.45,
    "adr": 4.75,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "GKOS",
@@ -59,7 +59,7 @@
    "entry": 275.05,
    "stop": 263.28,
    "adr": 4.28,
-   "age": 2
+   "age": 3
   },
   {
    "symbol": "VRDN",
@@ -67,7 +67,31 @@
    "entry": 41.42,
    "stop": 39.37,
    "adr": 4.95,
-   "age": 1
+   "age": 2
+  },
+  {
+   "symbol": "APPN",
+   "setupDay": "2026-12-23",
+   "entry": 58,
+   "stop": 55.08,
+   "adr": 5.03,
+   "age": 0
+  },
+  {
+   "symbol": "ACHC",
+   "setupDay": "2026-12-23",
+   "entry": 36.66,
+   "stop": 34.94,
+   "adr": 4.7,
+   "age": 0
+  },
+  {
+   "symbol": "BRBR",
+   "setupDay": "2026-12-23",
+   "entry": 18.15,
+   "stop": 17.22,
+   "adr": 5.12,
+   "age": 0
   }
  ],
  "open": [
@@ -77,9 +101,9 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "days": 16,
-   "lastClose": 15.65,
-   "openPct": 7.93
+   "days": 17,
+   "lastClose": 15.15,
+   "openPct": 4.48
   },
   {
    "symbol": "BB",
@@ -87,9 +111,9 @@
    "entry": 11.49,
    "stop": 10.77,
    "adr": 6.25,
-   "days": 3,
-   "lastClose": 13.09,
-   "openPct": 13.93
+   "days": 4,
+   "lastClose": 13.15,
+   "openPct": 14.45
   },
   {
    "symbol": "HNGE",
@@ -97,9 +121,9 @@
    "entry": 127.11,
    "stop": 118.08,
    "adr": 4.77,
-   "days": 3,
-   "lastClose": 131.51,
-   "openPct": 3.46
+   "days": 4,
+   "lastClose": 131.14,
+   "openPct": 3.17
   }
  ],
  "closed": [
