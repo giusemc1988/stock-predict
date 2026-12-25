@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T01:49:35.096Z",
- "seconds": 224,
+ "generated": "2026-12-25T01:44:16.089Z",
+ "seconds": 227,
  "run": 2,
  "periods": {
   "discovery": [
@@ -503,30 +503,6 @@
   }
  ],
  "signals": [
-  {
-   "day": "2026-11-02",
-   "symbol": "CRM",
-   "key": "clv<4&d200>5&r5<2|h3|s0",
-   "close": 226.17999267578125,
-   "sl": null,
-   "hold": 3,
-   "vi": "Mua ở giá mở cửa hôm sau khi giá 5 ngày dưới -2.4% và khoảng cách tới MA200 trên +11% và vị trí giá đóng cửa trong nến (0 = đáy, 1 = đỉnh) dưới 0.52; giữ 3 ngày.",
-   "en": "Buy at the next open when 5-day change below -2.4% and distance to the 200-day average above +11% and where it closed in the day range (0 = low, 1 = high) below 0.52; hold 3 days.",
-   "retPct": -0.095,
-   "exitDay": "2026-11-05"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "PLTR",
-   "key": "clv<4&d200>5&r5<2|h3|s0",
-   "close": 178.33999633789062,
-   "sl": null,
-   "hold": 3,
-   "vi": "Mua ở giá mở cửa hôm sau khi giá 5 ngày dưới -2.4% và khoảng cách tới MA200 trên +11% và vị trí giá đóng cửa trong nến (0 = đáy, 1 = đỉnh) dưới 0.52; giữ 3 ngày.",
-   "en": "Buy at the next open when 5-day change below -2.4% and distance to the 200-day average above +11% and where it closed in the day range (0 = low, 1 = high) below 0.52; hold 3 days.",
-   "retPct": -7.889,
-   "exitDay": "2026-11-05"
-  },
   {
    "day": "2026-11-02",
    "symbol": "SNOW",
@@ -14886,19 +14862,68 @@
    "hold": 5,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days."
+  },
+  {
+   "day": "2026-12-23",
+   "symbol": "DUOL",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 168.7899932861328,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-23",
+   "symbol": "DUOL",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 168.7899932861328,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
   }
  ],
  "mode": "signals",
  "today": {
-  "day": "2026-12-22",
-  "signals": []
+  "day": "2026-12-23",
+  "signals": [
+   {
+    "day": "2026-12-23",
+    "symbol": "DUOL",
+    "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+    "close": 168.7899932861328,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "symbol": "DUOL",
+    "key": "d200>5&rsi2<2|h1|s0",
+    "close": 168.7899932861328,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   }
+  ]
  },
  "score": {
-  "graded": 1192,
+  "graded": 1190,
   "wins": 545,
   "winRate": 46,
   "avgPct": -0.08,
-  "waiting": 8
+  "waiting": 10
  },
  "rules": [
   {
@@ -15386,10 +15411,10 @@
   },
   {
    "key": "clv<4&d200>5&r5<2|h3|s0",
-   "graded": 320,
+   "graded": 318,
    "wins": 146,
    "winRate": 46,
-   "avgPct": -0.47,
+   "avgPct": -0.45,
    "waiting": 3,
    "status": "failing"
   },
@@ -15399,7 +15424,7 @@
    "wins": 85,
    "winRate": 41,
    "avgPct": -0.71,
-   "waiting": 0,
+   "waiting": 1,
    "status": "failing"
   },
   {
@@ -15408,7 +15433,7 @@
    "wins": 156,
    "winRate": 39,
    "avgPct": -0.6,
-   "waiting": 0,
+   "waiting": 1,
    "status": "failing"
   }
  ]
