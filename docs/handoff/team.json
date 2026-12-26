@@ -6,9 +6,9 @@
   },
   "machines": {
     "windows": {
-      "scoutAt": "2026-12-26T15:42:18.818Z",
-      "seen": "2026-12-26T21:32:19.221Z",
-      "note": "idle"
+      "scoutAt": "2026-12-26T21:42:19.477Z",
+      "seen": "2026-12-26T21:42:19.477Z",
+      "note": "scout done"
     },
     "ubuntu": {
       "scoutAt": "2026-12-26T18:50:02.848Z",
