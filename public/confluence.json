@@ -2,13 +2,112 @@
  "pullback": {
   "today": [
    {
-    "symbol": "BEP",
-    "day": "2026-12-24",
-    "close": 34.61,
-    "rs": 80,
-    "rsi2": 9.1,
+    "symbol": "MRNA",
+    "day": "2026-12-28",
+    "close": 234.82,
+    "rs": 100,
+    "rsi2": 9.8,
     "spyDip": false,
     "rsRank": 1
+   },
+   {
+    "symbol": "AMLX",
+    "day": "2026-12-28",
+    "close": 32.02,
+    "rs": 97,
+    "rsi2": 6.3,
+    "spyDip": false,
+    "rsRank": 2
+   },
+   {
+    "symbol": "GCT",
+    "day": "2026-12-28",
+    "close": 63.19,
+    "rs": 95,
+    "rsi2": 5.2,
+    "spyDip": false,
+    "rsRank": 3
+   },
+   {
+    "symbol": "SMMT",
+    "day": "2026-12-28",
+    "close": 22.01,
+    "rs": 95,
+    "rsi2": 6.3,
+    "spyDip": false,
+    "rsRank": 4
+   },
+   {
+    "symbol": "TNGX",
+    "day": "2026-12-28",
+    "close": 25.89,
+    "rs": 95,
+    "rsi2": 6.1,
+    "spyDip": false,
+    "rsRank": 5
+   },
+   {
+    "symbol": "LFST",
+    "day": "2026-12-28",
+    "close": 14.52,
+    "rs": 94,
+    "rsi2": 9.8,
+    "spyDip": false,
+    "rsRank": 6
+   },
+   {
+    "symbol": "ATRC",
+    "day": "2026-12-28",
+    "close": 58.6,
+    "rs": 92,
+    "rsi2": 8.2,
+    "spyDip": false,
+    "rsRank": 7
+   },
+   {
+    "symbol": "CACI",
+    "day": "2026-12-28",
+    "close": 702.52,
+    "rs": 89,
+    "rsi2": 9.6,
+    "spyDip": false,
+    "rsRank": 8
+   },
+   {
+    "symbol": "FRHC",
+    "day": "2026-12-28",
+    "close": 186.37,
+    "rs": 86,
+    "rsi2": 8.8,
+    "spyDip": false,
+    "rsRank": 9
+   },
+   {
+    "symbol": "CGON",
+    "day": "2026-12-28",
+    "close": 75.11,
+    "rs": 85,
+    "rsi2": 6,
+    "spyDip": false,
+    "rsRank": 10
+   },
+   {
+    "symbol": "PVLA",
+    "day": "2026-12-28",
+    "close": 163.05,
+    "rs": 84,
+    "rsi2": 5,
+    "spyDip": false,
+    "rsRank": 11
+   },
+   {
+    "symbol": "BBIO",
+    "day": "2026-12-28",
+    "close": 86.28,
+    "rs": 80,
+    "rsi2": 9.6,
+    "spyDip": false,
+    "rsRank": 12
    }
   ],
   "history": [
@@ -262,7 +361,10 @@
     "rs": 92,
     "rsi2": 2.9,
     "spyDip": true,
-    "rsRank": 22
+    "rsRank": 22,
+    "retPct": -1.71,
+    "days": 9,
+    "vsSpy": -7.05
    },
    {
     "symbol": "CGON",
@@ -283,7 +385,10 @@
     "rs": 91,
     "rsi2": 5.3,
     "spyDip": true,
-    "rsRank": 24
+    "rsRank": 24,
+    "retPct": -3.44,
+    "days": 9,
+    "vsSpy": -8.78
    },
    {
     "symbol": "CERT",
@@ -547,7 +652,10 @@
     "rs": 87,
     "rsi2": 6.1,
     "spyDip": true,
-    "rsRank": 47
+    "rsRank": 47,
+    "retPct": -3.2,
+    "days": 9,
+    "vsSpy": -8.54
    },
    {
     "symbol": "IDXX",
@@ -628,7 +736,10 @@
     "rs": 83,
     "rsi2": 2.8,
     "spyDip": true,
-    "rsRank": 54
+    "rsRank": 54,
+    "retPct": -5.17,
+    "days": 9,
+    "vsSpy": -10.51
    },
    {
     "symbol": "ROP",
@@ -946,7 +1057,10 @@
     "rs": 88,
     "rsi2": 9.8,
     "spyDip": false,
-    "rsRank": 2
+    "rsRank": 2,
+    "retPct": 1.36,
+    "days": 5,
+    "vsSpy": 0.37
    },
    {
     "symbol": "MBX",
@@ -964,7 +1078,10 @@
     "rs": 96,
     "rsi2": 7.1,
     "spyDip": false,
-    "rsRank": 2
+    "rsRank": 2,
+    "retPct": 3.22,
+    "days": 4,
+    "vsSpy": 1.89
    },
    {
     "symbol": "BBIO",
@@ -991,7 +1108,10 @@
     "rs": 81,
     "rsi2": 2.7,
     "spyDip": false,
-    "rsRank": 5
+    "rsRank": 5,
+    "retPct": 1.68,
+    "days": 4,
+    "vsSpy": 0.35
    },
    {
     "symbol": "IPAR",
@@ -1010,39 +1130,147 @@
     "rsi2": 9.1,
     "spyDip": false,
     "rsRank": 1
+   },
+   {
+    "symbol": "MRNA",
+    "day": "2026-12-28",
+    "close": 234.82,
+    "rs": 100,
+    "rsi2": 9.8,
+    "spyDip": false,
+    "rsRank": 1
+   },
+   {
+    "symbol": "AMLX",
+    "day": "2026-12-28",
+    "close": 32.02,
+    "rs": 97,
+    "rsi2": 6.3,
+    "spyDip": false,
+    "rsRank": 2
+   },
+   {
+    "symbol": "GCT",
+    "day": "2026-12-28",
+    "close": 63.19,
+    "rs": 95,
+    "rsi2": 5.2,
+    "spyDip": false,
+    "rsRank": 3
+   },
+   {
+    "symbol": "SMMT",
+    "day": "2026-12-28",
+    "close": 22.01,
+    "rs": 95,
+    "rsi2": 6.3,
+    "spyDip": false,
+    "rsRank": 4
+   },
+   {
+    "symbol": "TNGX",
+    "day": "2026-12-28",
+    "close": 25.89,
+    "rs": 95,
+    "rsi2": 6.1,
+    "spyDip": false,
+    "rsRank": 5
+   },
+   {
+    "symbol": "LFST",
+    "day": "2026-12-28",
+    "close": 14.52,
+    "rs": 94,
+    "rsi2": 9.8,
+    "spyDip": false,
+    "rsRank": 6
+   },
+   {
+    "symbol": "ATRC",
+    "day": "2026-12-28",
+    "close": 58.6,
+    "rs": 92,
+    "rsi2": 8.2,
+    "spyDip": false,
+    "rsRank": 7
+   },
+   {
+    "symbol": "CACI",
+    "day": "2026-12-28",
+    "close": 702.52,
+    "rs": 89,
+    "rsi2": 9.6,
+    "spyDip": false,
+    "rsRank": 8
+   },
+   {
+    "symbol": "FRHC",
+    "day": "2026-12-28",
+    "close": 186.37,
+    "rs": 86,
+    "rsi2": 8.8,
+    "spyDip": false,
+    "rsRank": 9
+   },
+   {
+    "symbol": "CGON",
+    "day": "2026-12-28",
+    "close": 75.11,
+    "rs": 85,
+    "rsi2": 6,
+    "spyDip": false,
+    "rsRank": 10
+   },
+   {
+    "symbol": "PVLA",
+    "day": "2026-12-28",
+    "close": 163.05,
+    "rs": 84,
+    "rsi2": 5,
+    "spyDip": false,
+    "rsRank": 11
+   },
+   {
+    "symbol": "BBIO",
+    "day": "2026-12-28",
+    "close": 86.28,
+    "rs": 80,
+    "rsi2": 9.6,
+    "spyDip": false,
+    "rsRank": 12
    }
   ],
   "graded": {
-   "n": 69,
-   "winRate": 68.12,
-   "profitFactor": 2.55,
-   "expectancy": 1.31,
+   "n": 76,
+   "winRate": 65.79,
+   "profitFactor": 2.16,
+   "expectancy": 1.09,
    "avgR": 0,
-   "avgDays": 3.07,
-   "avgVsSpy": -0.58
+   "avgDays": 3.43,
+   "avgVsSpy": -0.95
   }
  },
- "generated": "2026-12-26T01:46:28.485Z",
- "asOf": "2026-12-24",
+ "generated": "2026-12-29T04:00:17.206Z",
+ "asOf": "2026-12-28",
  "shadowOnly": true,
  "regime": true,
  "today": {
-  "day": "2026-12-24",
-  "scored": 828,
+  "day": "2026-12-28",
+  "scored": 819,
   "counts": [
    0,
-   241,
-   180,
-   189,
-   167,
-   49,
+   223,
+   212,
+   161,
+   179,
+   42,
    2,
    0,
    0
   ],
   "picks": [
    {
-    "symbol": "ADT",
+    "symbol": "ARMK",
     "n": 6,
     "factors": [
      "trend",
@@ -1052,9 +1280,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 10,
-    "stop": 9.96,
-    "rs": 94
+    "close": 61.37,
+    "stop": 58.79,
+    "rs": 86
    },
    {
     "symbol": "AMT",
@@ -1067,9 +1295,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 204.29,
-    "stop": 197.12,
-    "rs": 82
+    "close": 204.34,
+    "stop": 197.58,
+    "rs": 84
    },
    {
     "symbol": "NTSK",
@@ -1081,23 +1309,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 40.01,
-    "stop": 34.94,
+    "close": 40.38,
+    "stop": 35.53,
     "rs": 100
-   },
-   {
-    "symbol": "RPD",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 21.83,
-    "stop": 18.52,
-    "rs": 99
    },
    {
     "symbol": "ORKA",
@@ -1109,22 +1323,8 @@
      "regime",
      "nearHigh"
     ],
-    "close": 120.19,
-    "stop": 104.89,
-    "rs": 99
-   },
-   {
-    "symbol": "RLAY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 25.74,
-    "stop": 23.14,
+    "close": 119.57,
+    "stop": 104.68,
     "rs": 99
    },
    {
@@ -1137,23 +1337,23 @@
      "regime",
      "nearHigh"
     ],
-    "close": 56.62,
-    "stop": 50.4,
+    "close": 57.96,
+    "stop": 51.94,
     "rs": 99
    },
    {
-    "symbol": "SGRY",
+    "symbol": "RLAY",
     "n": 5,
     "factors": [
      "trend",
      "rs",
-     "tight",
+     "catalyst",
      "regime",
      "nearHigh"
     ],
-    "close": 27.75,
-    "stop": 26.93,
-    "rs": 98
+    "close": 25.21,
+    "stop": 22.68,
+    "rs": 99
    },
    {
     "symbol": "BRZE",
@@ -1165,9 +1365,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 46.69,
-    "stop": 46.36,
-    "rs": 98
+    "close": 46.65,
+    "stop": 46.33,
+    "rs": 99
    },
    {
     "symbol": "ALKS",
@@ -1179,8 +1379,22 @@
      "regime",
      "nearHigh"
     ],
-    "close": 66.95,
-    "stop": 60.85,
+    "close": 66.84,
+    "stop": 60.76,
+    "rs": 98
+   },
+   {
+    "symbol": "SGRY",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 27.53,
+    "stop": 26.72,
     "rs": 98
    },
    {
@@ -1193,36 +1407,36 @@
      "regime",
      "nearHigh"
     ],
-    "close": 40.37,
-    "stop": 40.18,
+    "close": 40.38,
+    "stop": 40.19,
     "rs": 98
    },
    {
-    "symbol": "AXGN",
+    "symbol": "KNSA",
     "n": 5,
     "factors": [
      "trend",
      "rs",
-     "breakout",
+     "tight",
      "regime",
      "nearHigh"
     ],
-    "close": 67.41,
-    "stop": 63.08,
-    "rs": 97
+    "close": 103.92,
+    "stop": 96.64,
+    "rs": 98
    },
    {
-    "symbol": "RBRK",
+    "symbol": "OKTA",
     "n": 5,
     "factors": [
      "trend",
      "rs",
-     "breakout",
+     "tight",
      "regime",
      "nearHigh"
     ],
-    "close": 142.82,
-    "stop": 126.16,
+    "close": 230.97,
+    "stop": 207.42,
     "rs": 97
    },
    {
@@ -1235,8 +1449,36 @@
      "regime",
      "nearHigh"
     ],
-    "close": 26.63,
-    "stop": 24.21,
+    "close": 26.53,
+    "stop": 24.46,
+    "rs": 97
+   },
+   {
+    "symbol": "CON",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 46.1,
+    "stop": 43.86,
+    "rs": 97
+   },
+   {
+    "symbol": "RBRK",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 143.73,
+    "stop": 128.33,
     "rs": 96
    },
    {
@@ -1249,12 +1491,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 396.92,
-    "stop": 349.46,
-    "rs": 95
+    "close": 393.82,
+    "stop": 348.24,
+    "rs": 96
    },
    {
-    "symbol": "LFST",
+    "symbol": "ADT",
     "n": 5,
     "factors": [
      "trend",
@@ -1263,8 +1505,36 @@
      "regime",
      "nearHigh"
     ],
-    "close": 14.85,
-    "stop": 13.97,
+    "close": 9.97,
+    "stop": 9.93,
+    "rs": 95
+   },
+   {
+    "symbol": "TRMD",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 39.51,
+    "stop": 37.07,
+    "rs": 95
+   },
+   {
+    "symbol": "BHC",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 8.61,
+    "stop": 7.98,
     "rs": 95
    },
    {
@@ -1277,12 +1547,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 360.28,
-    "stop": 336.63,
-    "rs": 95
+    "close": 361.4,
+    "stop": 339.94,
+    "rs": 94
    },
    {
-    "symbol": "FROG",
+    "symbol": "LFST",
     "n": 5,
     "factors": [
      "trend",
@@ -1291,12 +1561,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 117.46,
-    "stop": 104.01,
+    "close": 14.52,
+    "stop": 13.68,
     "rs": 94
    },
    {
-    "symbol": "ANET",
+    "symbol": "DHT",
     "n": 5,
     "factors": [
      "trend",
@@ -1305,23 +1575,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 234.54,
-    "stop": 214.35,
+    "close": 24.35,
+    "stop": 22.4,
     "rs": 94
-   },
-   {
-    "symbol": "ATI",
-    "n": 5,
-    "factors": [
-     "rs",
-     "breakout",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 224.32,
-    "stop": 210.12,
-    "rs": 93
    },
    {
     "symbol": "BILL",
@@ -1333,8 +1589,36 @@
      "regime",
      "nearHigh"
     ],
-    "close": 61.71,
-    "stop": 61.23,
+    "close": 61.67,
+    "stop": 61.25,
+    "rs": 93
+   },
+   {
+    "symbol": "FROG",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 116.29,
+    "stop": 103.8,
+    "rs": 93
+   },
+   {
+    "symbol": "PTC",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 196.95,
+    "stop": 195.67,
     "rs": 93
    },
    {
@@ -1347,8 +1631,22 @@
      "regime",
      "nearHigh"
     ],
-    "close": 175.26,
-    "stop": 167.07,
+    "close": 177.35,
+    "stop": 169.34,
+    "rs": 93
+   },
+   {
+    "symbol": "TGTX",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 64.76,
+    "stop": 60,
     "rs": 92
    },
    {
@@ -1361,12 +1659,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 184.79,
-    "stop": 170.29,
-    "rs": 91
+    "close": 187.38,
+    "stop": 173.84,
+    "rs": 92
    },
    {
-    "symbol": "SHOP",
+    "symbol": "TLN",
     "n": 5,
     "factors": [
      "trend",
@@ -1375,26 +1673,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 179.99,
-    "stop": 161.78,
+    "close": 444.7,
+    "stop": 413.98,
     "rs": 91
    },
    {
-    "symbol": "AHR",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 66.31,
-    "stop": 63.7,
-    "rs": 90
-   },
-   {
-    "symbol": "IDXX",
+    "symbol": "LH",
     "n": 5,
     "factors": [
      "trend",
@@ -1403,12 +1687,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 732.14,
-    "stop": 704.1,
-    "rs": 89
+    "close": 382.61,
+    "stop": 370.14,
+    "rs": 91
    },
    {
-    "symbol": "DIS",
+    "symbol": "MCK",
     "n": 5,
     "factors": [
      "trend",
@@ -1417,9 +1701,37 @@
      "regime",
      "nearHigh"
     ],
-    "close": 136.27,
-    "stop": 130.9,
-    "rs": 89
+    "close": 1098.5,
+    "stop": 1058.9,
+    "rs": 91
+   },
+   {
+    "symbol": "NUE",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 278.66,
+    "stop": 262.88,
+    "rs": 90
+   },
+   {
+    "symbol": "VRSN",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 343.37,
+    "stop": 330.98,
+    "rs": 90
    },
    {
     "symbol": "KNTK",
@@ -1431,22 +1743,36 @@
      "regime",
      "nearHigh"
     ],
-    "close": 59.14,
-    "stop": 57.2,
+    "close": 59.22,
+    "stop": 57.29,
     "rs": 89
    },
    {
-    "symbol": "MSGK",
+    "symbol": "LIVN",
     "n": 5,
     "factors": [
      "trend",
      "rs",
-     "breakout",
+     "tight",
      "regime",
      "nearHigh"
     ],
-    "close": 338.85,
-    "stop": 322.43,
+    "close": 96.16,
+    "stop": 91.9,
+    "rs": 89
+   },
+   {
+    "symbol": "IDXX",
+    "n": 5,
+    "factors": [
+     "trend",
+     "rs",
+     "tight",
+     "regime",
+     "nearHigh"
+    ],
+    "close": 730.1,
+    "stop": 703.04,
     "rs": 88
    },
    {
@@ -1459,12 +1785,12 @@
      "regime",
      "nearHigh"
     ],
-    "close": 158.55,
-    "stop": 150.19,
+    "close": 158.08,
+    "stop": 149.9,
     "rs": 88
    },
    {
-    "symbol": "RAL",
+    "symbol": "COKE",
     "n": 5,
     "factors": [
      "trend",
@@ -1473,68 +1799,26 @@
      "regime",
      "nearHigh"
     ],
-    "close": 80.6,
-    "stop": 75.18,
+    "close": 232.42,
+    "stop": 217.93,
     "rs": 88
    },
    {
-    "symbol": "VRSN",
+    "symbol": "DRI",
     "n": 5,
     "factors": [
      "trend",
      "rs",
-     "tight",
+     "catalyst",
      "regime",
      "nearHigh"
     ],
-    "close": 342.37,
-    "stop": 327.95,
-    "rs": 87
-   },
-   {
-    "symbol": "NUE",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 275.76,
-    "stop": 259.63,
-    "rs": 87
-   },
-   {
-    "symbol": "V",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 447.41,
-    "stop": 432.71,
-    "rs": 87
-   },
-   {
-    "symbol": "MA",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 685.49,
-    "stop": 662.67,
+    "close": 245.98,
+    "stop": 233.15,
     "rs": 85
    },
    {
-    "symbol": "BCO",
+    "symbol": "MOH",
     "n": 5,
     "factors": [
      "trend",
@@ -1543,65 +1827,9 @@
      "regime",
      "nearHigh"
     ],
-    "close": 130.87,
-    "stop": 123.01,
+    "close": 230.78,
+    "stop": 212.47,
     "rs": 85
-   },
-   {
-    "symbol": "OUT",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 34.63,
-    "stop": 33.08,
-    "rs": 85
-   },
-   {
-    "symbol": "CCI",
-    "n": 5,
-    "factors": [
-     "rs",
-     "breakout",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 91.89,
-    "stop": 87.88,
-    "rs": 84
-   },
-   {
-    "symbol": "RYTM",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 127.55,
-    "stop": 123.62,
-    "rs": 84
-   },
-   {
-    "symbol": "BATRK",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 59.44,
-    "stop": 56.73,
-    "rs": 84
    }
   ]
  },
@@ -1634,7 +1862,9 @@
      ],
      "close": 9.17,
      "stop": 7.91,
-     "rs": 97
+     "rs": 97,
+     "r10": -11.58,
+     "x10": -15.76
     },
     {
      "symbol": "LIND",
@@ -1648,7 +1878,9 @@
      ],
      "close": 40.37,
      "stop": 37.93,
-     "rs": 99
+     "rs": 99,
+     "r10": -0.35,
+     "x10": -4.53
     },
     {
      "symbol": "NAVN",
@@ -1662,7 +1894,9 @@
      ],
      "close": 32.21,
      "stop": 28.41,
-     "rs": 99
+     "rs": 99,
+     "r10": -2.29,
+     "x10": -6.47
     },
     {
      "symbol": "VAC",
@@ -1676,7 +1910,9 @@
      ],
      "close": 127.36,
      "stop": 117.92,
-     "rs": 96
+     "rs": 96,
+     "r10": -1.81,
+     "x10": -6
     },
     {
      "symbol": "RELY",
@@ -1690,7 +1926,9 @@
      ],
      "close": 25.34,
      "stop": 23.04,
-     "rs": 92
+     "rs": 92,
+     "r10": 5.46,
+     "x10": 1.28
     },
     {
      "symbol": "CPA",
@@ -1704,7 +1942,9 @@
      ],
      "close": 158.18,
      "stop": 147.74,
-     "rs": 86
+     "rs": 86,
+     "r10": -1.34,
+     "x10": -5.52
     }
    ]
   },
@@ -3109,17 +3349,596 @@
      "rs": 84
     }
    ]
+  },
+  {
+   "day": "2026-12-28",
+   "scored": 819,
+   "counts": [
+    0,
+    223,
+    212,
+    161,
+    179,
+    42,
+    2,
+    0,
+    0
+   ],
+   "picks": [
+    {
+     "symbol": "ARMK",
+     "n": 6,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 61.37,
+     "stop": 58.79,
+     "rs": 86
+    },
+    {
+     "symbol": "AMT",
+     "n": 6,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 204.34,
+     "stop": 197.58,
+     "rs": 84
+    },
+    {
+     "symbol": "NTSK",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 40.38,
+     "stop": 35.53,
+     "rs": 100
+    },
+    {
+     "symbol": "ORKA",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 119.57,
+     "stop": 104.68,
+     "rs": 99
+    },
+    {
+     "symbol": "TENB",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 57.96,
+     "stop": 51.94,
+     "rs": 99
+    },
+    {
+     "symbol": "RLAY",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 25.21,
+     "stop": 22.68,
+     "rs": 99
+    },
+    {
+     "symbol": "BRZE",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 46.65,
+     "stop": 46.33,
+     "rs": 99
+    },
+    {
+     "symbol": "ALKS",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 66.84,
+     "stop": 60.76,
+     "rs": 98
+    },
+    {
+     "symbol": "SGRY",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 27.53,
+     "stop": 26.72,
+     "rs": 98
+    },
+    {
+     "symbol": "LIND",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 40.38,
+     "stop": 40.19,
+     "rs": 98
+    },
+    {
+     "symbol": "KNSA",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 103.92,
+     "stop": 96.64,
+     "rs": 98
+    },
+    {
+     "symbol": "OKTA",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 230.97,
+     "stop": 207.42,
+     "rs": 97
+    },
+    {
+     "symbol": "CRTO",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 26.53,
+     "stop": 24.46,
+     "rs": 97
+    },
+    {
+     "symbol": "CON",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 46.1,
+     "stop": 43.86,
+     "rs": 97
+    },
+    {
+     "symbol": "RBRK",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 143.73,
+     "stop": 128.33,
+     "rs": 96
+    },
+    {
+     "symbol": "NET",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 393.82,
+     "stop": 348.24,
+     "rs": 96
+    },
+    {
+     "symbol": "ADT",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 9.97,
+     "stop": 9.93,
+     "rs": 95
+    },
+    {
+     "symbol": "TRMD",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 39.51,
+     "stop": 37.07,
+     "rs": 95
+    },
+    {
+     "symbol": "BHC",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 8.61,
+     "stop": 7.98,
+     "rs": 95
+    },
+    {
+     "symbol": "CRL",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 361.4,
+     "stop": 339.94,
+     "rs": 94
+    },
+    {
+     "symbol": "LFST",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 14.52,
+     "stop": 13.68,
+     "rs": 94
+    },
+    {
+     "symbol": "DHT",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 24.35,
+     "stop": 22.4,
+     "rs": 94
+    },
+    {
+     "symbol": "BILL",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 61.67,
+     "stop": 61.25,
+     "rs": 93
+    },
+    {
+     "symbol": "FROG",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 116.29,
+     "stop": 103.8,
+     "rs": 93
+    },
+    {
+     "symbol": "PTC",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 196.95,
+     "stop": 195.67,
+     "rs": 93
+    },
+    {
+     "symbol": "PLMR",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 177.35,
+     "stop": 169.34,
+     "rs": 93
+    },
+    {
+     "symbol": "TGTX",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 64.76,
+     "stop": 60,
+     "rs": 92
+    },
+    {
+     "symbol": "CVLT",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 187.38,
+     "stop": 173.84,
+     "rs": 92
+    },
+    {
+     "symbol": "TLN",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 444.7,
+     "stop": 413.98,
+     "rs": 91
+    },
+    {
+     "symbol": "LH",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 382.61,
+     "stop": 370.14,
+     "rs": 91
+    },
+    {
+     "symbol": "MCK",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 1098.5,
+     "stop": 1058.9,
+     "rs": 91
+    },
+    {
+     "symbol": "NUE",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 278.66,
+     "stop": 262.88,
+     "rs": 90
+    },
+    {
+     "symbol": "VRSN",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 343.37,
+     "stop": 330.98,
+     "rs": 90
+    },
+    {
+     "symbol": "KNTK",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 59.22,
+     "stop": 57.29,
+     "rs": 89
+    },
+    {
+     "symbol": "LIVN",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 96.16,
+     "stop": 91.9,
+     "rs": 89
+    },
+    {
+     "symbol": "IDXX",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 730.1,
+     "stop": 703.04,
+     "rs": 88
+    },
+    {
+     "symbol": "RVTY",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "tight",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 158.08,
+     "stop": 149.9,
+     "rs": 88
+    },
+    {
+     "symbol": "COKE",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 232.42,
+     "stop": 217.93,
+     "rs": 88
+    },
+    {
+     "symbol": "DRI",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "catalyst",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 245.98,
+     "stop": 233.15,
+     "rs": 85
+    },
+    {
+     "symbol": "MOH",
+     "n": 5,
+     "factors": [
+      "trend",
+      "rs",
+      "breakout",
+      "regime",
+      "nearHigh"
+     ],
+     "close": 230.78,
+     "stop": 212.47,
+     "rs": 85
+    }
+   ]
   }
  ],
  "graded": {
   "h10": {
-   "n": 0,
-   "winRate": 0,
-   "profitFactor": 0,
-   "expectancy": 0,
+   "n": 6,
+   "winRate": 16.67,
+   "profitFactor": 0.31,
+   "expectancy": -1.98,
    "avgR": 0,
-   "avgDays": 0,
-   "avgVsSpy": 0
+   "avgDays": 10,
+   "avgVsSpy": -6.17
   },
   "h21": {
    "n": 0,
@@ -7794,6 +8613,18 @@
     "factors": [],
     "retPct": 3.45,
     "forward": true
+   },
+   {
+    "id": "my7fbip32",
+    "symbol": "IREN",
+    "day": "2026-12-28",
+    "n": 2,
+    "factors": [
+     "tight",
+     "regime"
+    ],
+    "retPct": -2.77,
+    "forward": true
    }
   ],
   "forward": {
@@ -7806,8 +8637,8 @@
     "avgDays": 0
    },
    "lo": {
-    "n": 17,
-    "winRate": 5.88,
+    "n": 18,
+    "winRate": 5.56,
     "profitFactor": 0.13,
     "expectancy": -2.77,
     "avgR": 0,

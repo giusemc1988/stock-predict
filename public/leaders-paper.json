@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T01:45:23.662Z",
- "asOf": "2026-12-24",
+ "generated": "2026-12-29T03:59:20.697Z",
+ "asOf": "2026-12-28",
  "strategy": "leaders-tight-base",
  "score": {
   "graded": 10,
@@ -14,28 +14,12 @@
  },
  "watching": [
   {
-   "symbol": "RSKD",
-   "setupDay": "2026-12-18",
-   "entry": 10.97,
-   "stop": 10.45,
-   "adr": 4.75,
-   "age": 4
-  },
-  {
-   "symbol": "GKOS",
-   "setupDay": "2026-12-18",
-   "entry": 275.05,
-   "stop": 263.28,
-   "adr": 4.28,
-   "age": 4
-  },
-  {
    "symbol": "VRDN",
    "setupDay": "2026-12-21",
    "entry": 41.42,
    "stop": 39.37,
    "adr": 4.95,
-   "age": 3
+   "age": 4
   },
   {
    "symbol": "APPN",
@@ -43,7 +27,7 @@
    "entry": 58,
    "stop": 55.08,
    "adr": 5.03,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "ACHC",
@@ -51,15 +35,7 @@
    "entry": 36.66,
    "stop": 34.94,
    "adr": 4.7,
-   "age": 1
-  },
-  {
-   "symbol": "BRBR",
-   "setupDay": "2026-12-23",
-   "entry": 18.15,
-   "stop": 17.22,
-   "adr": 5.12,
-   "age": 1
+   "age": 2
   },
   {
    "symbol": "ERAS",
@@ -67,7 +43,7 @@
    "entry": 20.16,
    "stop": 18.91,
    "adr": 6.21,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "TENB",
@@ -75,15 +51,7 @@
    "entry": 58.72,
    "stop": 55.31,
    "adr": 5.81,
-   "age": 0
-  },
-  {
-   "symbol": "FIGS",
-   "setupDay": "2026-12-24",
-   "entry": 23.44,
-   "stop": 22.39,
-   "adr": 4.48,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "PRCH",
@@ -91,7 +59,7 @@
    "entry": 24.3,
    "stop": 23.23,
    "adr": 4.4,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "VIA",
@@ -99,15 +67,7 @@
    "entry": 42.91,
    "stop": 40.48,
    "adr": 5.66,
-   "age": 0
-  },
-  {
-   "symbol": "SYRE",
-   "setupDay": "2026-12-24",
-   "entry": 111.13,
-   "stop": 106.46,
-   "adr": 4.21,
-   "age": 0
+   "age": 1
   },
   {
    "symbol": "QLYS",
@@ -115,14 +75,38 @@
    "entry": 247.76,
    "stop": 232.63,
    "adr": 6.1,
+   "age": 1
+  },
+  {
+   "symbol": "CRTO",
+   "setupDay": "2026-12-28",
+   "entry": 26.73,
+   "stop": 26.43,
+   "adr": 5,
    "age": 0
   },
   {
-   "symbol": "LFST",
-   "setupDay": "2026-12-24",
-   "entry": 15.36,
-   "stop": 14.67,
-   "adr": 4.47,
+   "symbol": "VSTS",
+   "setupDay": "2026-12-28",
+   "entry": 17.36,
+   "stop": 16.65,
+   "adr": 4.11,
+   "age": 0
+  },
+  {
+   "symbol": "NSIT",
+   "setupDay": "2026-12-28",
+   "entry": 178.23,
+   "stop": 168.68,
+   "adr": 5.36,
+   "age": 0
+  },
+  {
+   "symbol": "PRCT",
+   "setupDay": "2026-12-28",
+   "entry": 31.7,
+   "stop": 29.94,
+   "adr": 5.54,
    "age": 0
   }
  ],
@@ -133,9 +117,9 @@
    "entry": 14.5,
    "stop": 13.57,
    "adr": 6.41,
-   "days": 18,
-   "lastClose": 15.37,
-   "openPct": 6
+   "days": 19,
+   "lastClose": 15.44,
+   "openPct": 6.48
   },
   {
    "symbol": "BB",
@@ -143,9 +127,9 @@
    "entry": 11.49,
    "stop": 10.77,
    "adr": 6.25,
-   "days": 5,
-   "lastClose": 13.06,
-   "openPct": 13.66
+   "days": 6,
+   "lastClose": 13.04,
+   "openPct": 13.49
   },
   {
    "symbol": "HNGE",
@@ -153,9 +137,9 @@
    "entry": 127.11,
    "stop": 118.08,
    "adr": 4.77,
-   "days": 5,
-   "lastClose": 131.26,
-   "openPct": 3.26
+   "days": 6,
+   "lastClose": 130.76,
+   "openPct": 2.87
   }
  ],
  "closed": [
