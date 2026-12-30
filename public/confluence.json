@@ -1,115 +1,6 @@
 {
  "pullback": {
-  "today": [
-   {
-    "symbol": "MRNA",
-    "day": "2026-12-28",
-    "close": 234.82,
-    "rs": 100,
-    "rsi2": 9.8,
-    "spyDip": false,
-    "rsRank": 1
-   },
-   {
-    "symbol": "AMLX",
-    "day": "2026-12-28",
-    "close": 32.02,
-    "rs": 97,
-    "rsi2": 6.3,
-    "spyDip": false,
-    "rsRank": 2
-   },
-   {
-    "symbol": "GCT",
-    "day": "2026-12-28",
-    "close": 63.19,
-    "rs": 95,
-    "rsi2": 5.2,
-    "spyDip": false,
-    "rsRank": 3
-   },
-   {
-    "symbol": "SMMT",
-    "day": "2026-12-28",
-    "close": 22.01,
-    "rs": 95,
-    "rsi2": 6.3,
-    "spyDip": false,
-    "rsRank": 4
-   },
-   {
-    "symbol": "TNGX",
-    "day": "2026-12-28",
-    "close": 25.89,
-    "rs": 95,
-    "rsi2": 6.1,
-    "spyDip": false,
-    "rsRank": 5
-   },
-   {
-    "symbol": "LFST",
-    "day": "2026-12-28",
-    "close": 14.52,
-    "rs": 94,
-    "rsi2": 9.8,
-    "spyDip": false,
-    "rsRank": 6
-   },
-   {
-    "symbol": "ATRC",
-    "day": "2026-12-28",
-    "close": 58.6,
-    "rs": 92,
-    "rsi2": 8.2,
-    "spyDip": false,
-    "rsRank": 7
-   },
-   {
-    "symbol": "CACI",
-    "day": "2026-12-28",
-    "close": 702.52,
-    "rs": 89,
-    "rsi2": 9.6,
-    "spyDip": false,
-    "rsRank": 8
-   },
-   {
-    "symbol": "FRHC",
-    "day": "2026-12-28",
-    "close": 186.37,
-    "rs": 86,
-    "rsi2": 8.8,
-    "spyDip": false,
-    "rsRank": 9
-   },
-   {
-    "symbol": "CGON",
-    "day": "2026-12-28",
-    "close": 75.11,
-    "rs": 85,
-    "rsi2": 6,
-    "spyDip": false,
-    "rsRank": 10
-   },
-   {
-    "symbol": "PVLA",
-    "day": "2026-12-28",
-    "close": 163.05,
-    "rs": 84,
-    "rsi2": 5,
-    "spyDip": false,
-    "rsRank": 11
-   },
-   {
-    "symbol": "BBIO",
-    "day": "2026-12-28",
-    "close": 86.28,
-    "rs": 80,
-    "rsi2": 9.6,
-    "spyDip": false,
-    "rsRank": 12
-   }
-  ],
+  "today": [],
   "history": [
    {
     "symbol": "SLS",
@@ -1250,588 +1141,25 @@
    "avgVsSpy": -0.95
   }
  },
- "generated": "2026-12-29T04:00:17.206Z",
- "asOf": "2026-12-28",
+ "generated": "2026-12-30T02:15:26.153Z",
+ "asOf": "2026-12-29",
  "shadowOnly": true,
- "regime": true,
+ "regime": false,
  "today": {
-  "day": "2026-12-28",
-  "scored": 819,
+  "day": "2026-12-29",
+  "scored": 0,
   "counts": [
    0,
-   223,
-   212,
-   161,
-   179,
-   42,
-   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
-  "picks": [
-   {
-    "symbol": "ARMK",
-    "n": 6,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 61.37,
-    "stop": 58.79,
-    "rs": 86
-   },
-   {
-    "symbol": "AMT",
-    "n": 6,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 204.34,
-    "stop": 197.58,
-    "rs": 84
-   },
-   {
-    "symbol": "NTSK",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 40.38,
-    "stop": 35.53,
-    "rs": 100
-   },
-   {
-    "symbol": "ORKA",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 119.57,
-    "stop": 104.68,
-    "rs": 99
-   },
-   {
-    "symbol": "TENB",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 57.96,
-    "stop": 51.94,
-    "rs": 99
-   },
-   {
-    "symbol": "RLAY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 25.21,
-    "stop": 22.68,
-    "rs": 99
-   },
-   {
-    "symbol": "BRZE",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 46.65,
-    "stop": 46.33,
-    "rs": 99
-   },
-   {
-    "symbol": "ALKS",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 66.84,
-    "stop": 60.76,
-    "rs": 98
-   },
-   {
-    "symbol": "SGRY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 27.53,
-    "stop": 26.72,
-    "rs": 98
-   },
-   {
-    "symbol": "LIND",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 40.38,
-    "stop": 40.19,
-    "rs": 98
-   },
-   {
-    "symbol": "KNSA",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 103.92,
-    "stop": 96.64,
-    "rs": 98
-   },
-   {
-    "symbol": "OKTA",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 230.97,
-    "stop": 207.42,
-    "rs": 97
-   },
-   {
-    "symbol": "CRTO",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 26.53,
-    "stop": 24.46,
-    "rs": 97
-   },
-   {
-    "symbol": "CON",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 46.1,
-    "stop": 43.86,
-    "rs": 97
-   },
-   {
-    "symbol": "RBRK",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 143.73,
-    "stop": 128.33,
-    "rs": 96
-   },
-   {
-    "symbol": "NET",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 393.82,
-    "stop": 348.24,
-    "rs": 96
-   },
-   {
-    "symbol": "ADT",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 9.97,
-    "stop": 9.93,
-    "rs": 95
-   },
-   {
-    "symbol": "TRMD",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 39.51,
-    "stop": 37.07,
-    "rs": 95
-   },
-   {
-    "symbol": "BHC",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 8.61,
-    "stop": 7.98,
-    "rs": 95
-   },
-   {
-    "symbol": "CRL",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 361.4,
-    "stop": 339.94,
-    "rs": 94
-   },
-   {
-    "symbol": "LFST",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 14.52,
-    "stop": 13.68,
-    "rs": 94
-   },
-   {
-    "symbol": "DHT",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 24.35,
-    "stop": 22.4,
-    "rs": 94
-   },
-   {
-    "symbol": "BILL",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 61.67,
-    "stop": 61.25,
-    "rs": 93
-   },
-   {
-    "symbol": "FROG",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 116.29,
-    "stop": 103.8,
-    "rs": 93
-   },
-   {
-    "symbol": "PTC",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 196.95,
-    "stop": 195.67,
-    "rs": 93
-   },
-   {
-    "symbol": "PLMR",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 177.35,
-    "stop": 169.34,
-    "rs": 93
-   },
-   {
-    "symbol": "TGTX",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 64.76,
-    "stop": 60,
-    "rs": 92
-   },
-   {
-    "symbol": "CVLT",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 187.38,
-    "stop": 173.84,
-    "rs": 92
-   },
-   {
-    "symbol": "TLN",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 444.7,
-    "stop": 413.98,
-    "rs": 91
-   },
-   {
-    "symbol": "LH",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 382.61,
-    "stop": 370.14,
-    "rs": 91
-   },
-   {
-    "symbol": "MCK",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 1098.5,
-    "stop": 1058.9,
-    "rs": 91
-   },
-   {
-    "symbol": "NUE",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 278.66,
-    "stop": 262.88,
-    "rs": 90
-   },
-   {
-    "symbol": "VRSN",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 343.37,
-    "stop": 330.98,
-    "rs": 90
-   },
-   {
-    "symbol": "KNTK",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 59.22,
-    "stop": 57.29,
-    "rs": 89
-   },
-   {
-    "symbol": "LIVN",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 96.16,
-    "stop": 91.9,
-    "rs": 89
-   },
-   {
-    "symbol": "IDXX",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 730.1,
-    "stop": 703.04,
-    "rs": 88
-   },
-   {
-    "symbol": "RVTY",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "tight",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 158.08,
-    "stop": 149.9,
-    "rs": 88
-   },
-   {
-    "symbol": "COKE",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 232.42,
-    "stop": 217.93,
-    "rs": 88
-   },
-   {
-    "symbol": "DRI",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "catalyst",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 245.98,
-    "stop": 233.15,
-    "rs": 85
-   },
-   {
-    "symbol": "MOH",
-    "n": 5,
-    "factors": [
-     "trend",
-     "rs",
-     "breakout",
-     "regime",
-     "nearHigh"
-    ],
-    "close": 230.78,
-    "stop": 212.47,
-    "rs": 85
-   }
-  ]
+  "picks": []
  },
  "history": [
   {
@@ -3928,6 +3256,22 @@
      "rs": 85
     }
    ]
+  },
+  {
+   "day": "2026-12-29",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
   }
  ],
  "graded": {
@@ -8625,6 +7969,120 @@
     ],
     "retPct": -2.77,
     "forward": true
+   },
+   {
+    "id": "my8tv7qo0",
+    "symbol": "ASTS",
+    "day": "2026-12-29",
+    "n": 2,
+    "factors": [
+     "catalyst",
+     "regime"
+    ],
+    "retPct": -2.24,
+    "forward": true
+   },
+   {
+    "id": "my8tos256",
+    "symbol": "IONQ",
+    "day": "2026-12-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -0.22,
+    "forward": true
+   },
+   {
+    "id": "my8tos251",
+    "symbol": "RGTI",
+    "day": "2026-12-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -1.08,
+    "forward": true
+   },
+   {
+    "id": "my8tos253",
+    "symbol": "IREN",
+    "day": "2026-12-29",
+    "n": 2,
+    "factors": [
+     "tight",
+     "regime"
+    ],
+    "retPct": -2.46,
+    "forward": true
+   },
+   {
+    "id": "my8tos258",
+    "symbol": "QNT",
+    "day": "2026-12-29",
+    "n": -1,
+    "factors": [],
+    "retPct": -2.4,
+    "forward": true
+   },
+   {
+    "id": "my8vanst0",
+    "symbol": "RGTI",
+    "day": "2026-12-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.52,
+    "forward": true
+   },
+   {
+    "id": "my8urcwh2",
+    "symbol": "ASTS",
+    "day": "2026-12-29",
+    "n": 2,
+    "factors": [
+     "catalyst",
+     "regime"
+    ],
+    "retPct": -2.59,
+    "forward": true
+   },
+   {
+    "id": "my8vanst2",
+    "symbol": "IONQ",
+    "day": "2026-12-29",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.64,
+    "forward": true
+   },
+   {
+    "id": "my8ukxfu0",
+    "symbol": "YOU",
+    "day": "2026-12-29",
+    "n": 2,
+    "factors": [
+     "rs",
+     "regime"
+    ],
+    "retPct": -2.61,
+    "forward": true
+   },
+   {
+    "id": "my8t5hzp3",
+    "symbol": "MP",
+    "day": "2026-12-29",
+    "n": 3,
+    "factors": [
+     "volume",
+     "catalyst",
+     "regime"
+    ],
+    "retPct": -1.61,
+    "forward": true
    }
   ],
   "forward": {
@@ -8637,10 +8095,10 @@
     "avgDays": 0
    },
    "lo": {
-    "n": 18,
-    "winRate": 5.56,
-    "profitFactor": 0.13,
-    "expectancy": -2.77,
+    "n": 27,
+    "winRate": 3.7,
+    "profitFactor": 0.1,
+    "expectancy": -2.51,
     "avgR": 0,
     "avgDays": 0
    }
