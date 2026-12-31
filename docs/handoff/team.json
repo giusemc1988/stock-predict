@@ -7,8 +7,8 @@
   "machines": {
     "windows": {
       "scoutAt": "2026-12-31T23:02:21.290Z",
-      "seen": "2026-12-31T23:02:21.290Z",
-      "note": "scout done"
+      "seen": "2026-12-31T23:37:20.059Z",
+      "note": "idle"
     },
     "ubuntu": {
       "scoutAt": "2026-12-31T21:20:02.114Z",
