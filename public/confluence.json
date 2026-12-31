@@ -81,7 +81,10 @@
     "rs": 96,
     "rsi2": 3.7,
     "spyDip": true,
-    "rsRank": 7
+    "rsRank": 7,
+    "retPct": -6.23,
+    "days": 10,
+    "vsSpy": -11.24
    },
    {
     "symbol": "RNG",
@@ -114,7 +117,10 @@
     "rs": 96,
     "rsi2": 5.7,
     "spyDip": true,
-    "rsRank": 10
+    "rsRank": 10,
+    "retPct": -0.31,
+    "days": 10,
+    "vsSpy": -5.32
    },
    {
     "symbol": "CRL",
@@ -207,7 +213,10 @@
     "rs": 93,
     "rsi2": 1,
     "spyDip": true,
-    "rsRank": 18
+    "rsRank": 18,
+    "retPct": -4.29,
+    "days": 10,
+    "vsSpy": -9.3
    },
    {
     "symbol": "SAIC",
@@ -324,7 +333,10 @@
     "rs": 91,
     "rsi2": 8.1,
     "spyDip": true,
-    "rsRank": 28
+    "rsRank": 28,
+    "retPct": -0.34,
+    "days": 10,
+    "vsSpy": -5.35
    },
    {
     "symbol": "MSGK",
@@ -345,7 +357,10 @@
     "rs": 90,
     "rsi2": 2.9,
     "spyDip": true,
-    "rsRank": 30
+    "rsRank": 30,
+    "retPct": -2.02,
+    "days": 10,
+    "vsSpy": -7.03
    },
    {
     "symbol": "EXEL",
@@ -366,7 +381,10 @@
     "rs": 89,
     "rsi2": 4.2,
     "spyDip": true,
-    "rsRank": 32
+    "rsRank": 32,
+    "retPct": -2.15,
+    "days": 10,
+    "vsSpy": -7.16
    },
    {
     "symbol": "EXLS",
@@ -711,7 +729,10 @@
     "rs": 82,
     "rsi2": 2.5,
     "spyDip": true,
-    "rsRank": 61
+    "rsRank": 61,
+    "retPct": -8.93,
+    "days": 10,
+    "vsSpy": -13.94
    },
    {
     "symbol": "MAR",
@@ -990,7 +1011,10 @@
     "rs": 82,
     "rsi2": 7,
     "spyDip": false,
-    "rsRank": 4
+    "rsRank": 4,
+    "retPct": -0.83,
+    "days": 5,
+    "vsSpy": -1.84
    },
    {
     "symbol": "HAS",
@@ -1020,7 +1044,10 @@
     "rs": 80,
     "rsi2": 9.1,
     "spyDip": false,
-    "rsRank": 1
+    "rsRank": 1,
+    "retPct": 9.15,
+    "days": 2,
+    "vsSpy": 9.19
    },
    {
     "symbol": "MRNA",
@@ -1029,7 +1056,10 @@
     "rs": 100,
     "rsi2": 9.8,
     "spyDip": false,
-    "rsRank": 1
+    "rsRank": 1,
+    "retPct": 6.47,
+    "days": 1,
+    "vsSpy": 6.66
    },
    {
     "symbol": "AMLX",
@@ -1132,21 +1162,21 @@
    }
   ],
   "graded": {
-   "n": 76,
-   "winRate": 65.79,
-   "profitFactor": 2.16,
-   "expectancy": 1.09,
+   "n": 86,
+   "winRate": 60.47,
+   "profitFactor": 1.76,
+   "expectancy": 0.86,
    "avgR": 0,
-   "avgDays": 3.43,
-   "avgVsSpy": -0.95
+   "avgDays": 3.94,
+   "avgVsSpy": -1.37
   }
  },
- "generated": "2026-12-30T02:15:26.153Z",
- "asOf": "2026-12-29",
+ "generated": "2026-12-31T01:57:29.102Z",
+ "asOf": "2026-12-30",
  "shadowOnly": true,
  "regime": false,
  "today": {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "scored": 0,
   "counts": [
    0,
@@ -1303,7 +1333,9 @@
      ],
      "close": 109.37,
      "stop": 95.75,
-     "rs": 99
+     "rs": 99,
+     "r10": 6.12,
+     "x10": 1.31
     },
     {
      "symbol": "SHOP",
@@ -1317,7 +1349,9 @@
      ],
      "close": 164.23,
      "stop": 146.87,
-     "rs": 93
+     "rs": 93,
+     "r10": 6.49,
+     "x10": 1.68
     },
     {
      "symbol": "RYTM",
@@ -1331,7 +1365,9 @@
      ],
      "close": 127.75,
      "stop": 119.17,
-     "rs": 91
+     "rs": 91,
+     "r10": 0.25,
+     "x10": -4.56
     }
    ]
   },
@@ -3272,17 +3308,33 @@
     0
    ],
    "picks": []
+  },
+  {
+   "day": "2026-12-30",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
   }
  ],
  "graded": {
   "h10": {
-   "n": 6,
-   "winRate": 16.67,
-   "profitFactor": 0.31,
-   "expectancy": -1.98,
+   "n": 9,
+   "winRate": 44.44,
+   "profitFactor": 1.05,
+   "expectancy": 0.11,
    "avgR": 0,
    "avgDays": 10,
-   "avgVsSpy": -6.17
+   "avgVsSpy": -4.29
   },
   "h21": {
    "n": 0,
@@ -8083,21 +8135,60 @@
     ],
     "retPct": -1.61,
     "forward": true
+   },
+   {
+    "id": "mya8lc753",
+    "symbol": "YOU",
+    "day": "2026-12-30",
+    "n": 4,
+    "factors": [
+     "rs",
+     "breakout",
+     "volume",
+     "catalyst"
+    ],
+    "retPct": -0.38,
+    "forward": true
+   },
+   {
+    "id": "mya94mpl0",
+    "symbol": "RBRK",
+    "day": "2026-12-30",
+    "n": 4,
+    "factors": [
+     "trend",
+     "rs",
+     "breakout",
+     "nearHigh"
+    ],
+    "retPct": -0.06,
+    "forward": true
+   },
+   {
+    "id": "my7e8x9i7",
+    "symbol": "OLLI",
+    "day": "2026-12-28",
+    "n": 1,
+    "factors": [
+     "regime"
+    ],
+    "retPct": -2.46,
+    "forward": true
    }
   ],
   "forward": {
    "hi": {
-    "n": 6,
+    "n": 8,
     "winRate": 0,
     "profitFactor": 0,
-    "expectancy": -1.54,
+    "expectancy": -1.21,
     "avgR": 0,
     "avgDays": 0
    },
    "lo": {
-    "n": 27,
-    "winRate": 3.7,
-    "profitFactor": 0.1,
+    "n": 28,
+    "winRate": 3.57,
+    "profitFactor": 0.09,
     "expectancy": -2.51,
     "avgR": 0,
     "avgDays": 0
