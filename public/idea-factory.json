@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T02:10:43.753Z",
- "seconds": 222,
+ "generated": "2026-12-31T01:56:34.338Z",
+ "seconds": 231,
  "run": 2,
  "periods": {
   "discovery": [
@@ -503,174 +503,6 @@
   }
  ],
  "signals": [
-  {
-   "day": "2026-11-02",
-   "symbol": "ELV",
-   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-   "close": 413.6000061035156,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
-   "retPct": 0.125,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "EL",
-   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-   "close": 104.7699966430664,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
-   "retPct": -0.399,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "TEAM",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 187.0800018310547,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 4.626,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "ZS",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 223.7899932861328,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 1.846,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "OKTA",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 184.8699951171875,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 3.124,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "HPQ",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 28.43000030517578,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": -0.312,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "DELL",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 392.7799987792969,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 1.812,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "NTAP",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 185.25999450683594,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 1.428,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "APA",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 48.81999969482422,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": -1.048,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "TMO",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 682.6500244140625,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 2.909,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "DHR",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 227.97000122070312,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 0.395,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "ILMN",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 226.5800018310547,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 1.95,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "ELV",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 413.6000061035156,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 0.125,
-   "exitDay": "2026-11-03"
-  },
-  {
-   "day": "2026-11-02",
-   "symbol": "CNC",
-   "key": "d200>5&rsi2<2|h1|s0",
-   "close": 66.52999877929688,
-   "sl": null,
-   "hold": 1,
-   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
-   "retPct": 1.833,
-   "exitDay": "2026-11-03"
-  },
   {
    "day": "2026-11-02",
    "symbol": "EL",
@@ -14707,7 +14539,9 @@
    "sl": null,
    "hold": 5,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days.",
+   "retPct": 1.217,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-23",
@@ -14741,7 +14575,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+   "retPct": 6.566,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14751,7 +14587,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+   "retPct": -0.335,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14761,7 +14599,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+   "retPct": 0.3,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14771,7 +14611,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+   "retPct": 0.015,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14781,7 +14623,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+   "retPct": 6.566,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14791,7 +14635,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+   "retPct": -0.335,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14801,7 +14647,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+   "retPct": 0.3,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14811,7 +14659,9 @@
    "sl": null,
    "hold": 1,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
-   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+   "retPct": 0.015,
+   "exitDay": "2026-12-29"
   },
   {
    "day": "2026-12-28",
@@ -14872,17 +14722,157 @@
    "hold": 5,
    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "ABNB",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 182.1199951171875,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CHWY",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 26.010000228881836,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CVNA",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 79.76000213623047,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "EW",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 105.30000305175781,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "EL",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 102.36000061035156,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CCL",
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "close": 29.850000381469727,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "ABNB",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 182.1199951171875,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CHWY",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 26.010000228881836,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CVNA",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 79.76000213623047,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "EW",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 105.30000305175781,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "EL",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 102.36000061035156,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CCL",
+   "key": "d200>5&rsi2<2|h1|s0",
+   "close": 29.850000381469727,
+   "sl": null,
+   "hold": 1,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CHWY",
+   "key": "d200>5&r5<2&rsi2<2|h5|s0",
+   "close": 26.010000228881836,
+   "sl": null,
+   "hold": 5,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days."
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CCL",
+   "key": "d200>5&r5<2&rsi2<2|h5|s0",
+   "close": 29.850000381469727,
+   "sl": null,
+   "hold": 5,
+   "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
+   "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days."
   }
  ],
  "mode": "signals",
  "today": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "signals": [
    {
-    "day": "2026-12-28",
-    "symbol": "MRNA",
+    "day": "2026-12-29",
+    "symbol": "ABNB",
     "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 234.82000732421875,
+    "close": 182.1199951171875,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
@@ -14893,10 +14883,10 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "symbol": "CHWY",
     "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 26.18000030517578,
+    "close": 26.010000228881836,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
@@ -14907,10 +14897,38 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
+    "symbol": "CVNA",
+    "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+    "close": 79.76000213623047,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   },
+   {
+    "day": "2026-12-29",
+    "symbol": "EW",
+    "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+    "close": 105.30000305175781,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change minus SPY below -1.2%; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   },
+   {
+    "day": "2026-12-29",
     "symbol": "EL",
     "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 102.30000305175781,
+    "close": 102.36000061035156,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
@@ -14921,10 +14939,10 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "symbol": "CCL",
     "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-    "close": 29.920000076293945,
+    "close": 29.850000381469727,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày trừ SPY (mạnh hơn thị trường) dưới -1.2%; giữ 1 ngày.",
@@ -14935,10 +14953,10 @@
     }
    },
    {
-    "day": "2026-12-28",
-    "symbol": "MRNA",
+    "day": "2026-12-29",
+    "symbol": "ABNB",
     "key": "d200>5&rsi2<2|h1|s0",
-    "close": 234.82000732421875,
+    "close": 182.1199951171875,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
@@ -14949,10 +14967,10 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "symbol": "CHWY",
     "key": "d200>5&rsi2<2|h1|s0",
-    "close": 26.18000030517578,
+    "close": 26.010000228881836,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
@@ -14963,10 +14981,38 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
+    "symbol": "CVNA",
+    "key": "d200>5&rsi2<2|h1|s0",
+    "close": 79.76000213623047,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   },
+   {
+    "day": "2026-12-29",
+    "symbol": "EW",
+    "key": "d200>5&rsi2<2|h1|s0",
+    "close": 105.30000305175781,
+    "sl": null,
+    "hold": 1,
+    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
+    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19; hold 1 day.",
+    "why": {
+     "en": "A market-wide flush: everything is sold together, good or bad.",
+     "vi": "Thị trường xả hàng đồng loạt: tốt xấu đều bị bán cùng lúc."
+    }
+   },
+   {
+    "day": "2026-12-29",
     "symbol": "EL",
     "key": "d200>5&rsi2<2|h1|s0",
-    "close": 102.30000305175781,
+    "close": 102.36000061035156,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
@@ -14977,10 +15023,10 @@
     }
    },
    {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "symbol": "CCL",
     "key": "d200>5&rsi2<2|h1|s0",
-    "close": 29.920000076293945,
+    "close": 29.850000381469727,
     "sl": null,
     "hold": 1,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19; giữ 1 ngày.",
@@ -14991,52 +15037,10 @@
     }
    },
    {
-    "day": "2026-12-28",
-    "symbol": "MRNA",
-    "key": "clv<4&d200>5&r5<2|h3|s0",
-    "close": 234.82000732421875,
-    "sl": null,
-    "hold": 3,
-    "vi": "Mua ở giá mở cửa hôm sau khi giá 5 ngày dưới -2.4% và khoảng cách tới MA200 trên +11% và vị trí giá đóng cửa trong nến (0 = đáy, 1 = đỉnh) dưới 0.52; giữ 3 ngày.",
-    "en": "Buy at the next open when 5-day change below -2.4% and distance to the 200-day average above +11% and where it closed in the day range (0 = low, 1 = high) below 0.52; hold 3 days.",
-    "why": {
-     "en": "Pulling back on almost no volume: nobody is really selling, it just drifts.",
-     "vi": "Giá lùi mà gần như không có khối lượng: không ai thật sự bán, chỉ trôi nhẹ."
-    }
-   },
-   {
-    "day": "2026-12-28",
-    "symbol": "EL",
-    "key": "clv<4&d200>5&r5<2|h3|s0",
-    "close": 102.30000305175781,
-    "sl": null,
-    "hold": 3,
-    "vi": "Mua ở giá mở cửa hôm sau khi giá 5 ngày dưới -2.4% và khoảng cách tới MA200 trên +11% và vị trí giá đóng cửa trong nến (0 = đáy, 1 = đỉnh) dưới 0.52; giữ 3 ngày.",
-    "en": "Buy at the next open when 5-day change below -2.4% and distance to the 200-day average above +11% and where it closed in the day range (0 = low, 1 = high) below 0.52; hold 3 days.",
-    "why": {
-     "en": "Pulling back on almost no volume: nobody is really selling, it just drifts.",
-     "vi": "Giá lùi mà gần như không có khối lượng: không ai thật sự bán, chỉ trôi nhẹ."
-    }
-   },
-   {
-    "day": "2026-12-28",
-    "symbol": "KSS",
-    "key": "clv<4&d200>5&r5<2|h3|s0",
-    "close": 22.6200008392334,
-    "sl": null,
-    "hold": 3,
-    "vi": "Mua ở giá mở cửa hôm sau khi giá 5 ngày dưới -2.4% và khoảng cách tới MA200 trên +11% và vị trí giá đóng cửa trong nến (0 = đáy, 1 = đỉnh) dưới 0.52; giữ 3 ngày.",
-    "en": "Buy at the next open when 5-day change below -2.4% and distance to the 200-day average above +11% and where it closed in the day range (0 = low, 1 = high) below 0.52; hold 3 days.",
-    "why": {
-     "en": "Pulling back on almost no volume: nobody is really selling, it just drifts.",
-     "vi": "Giá lùi mà gần như không có khối lượng: không ai thật sự bán, chỉ trôi nhẹ."
-    }
-   },
-   {
-    "day": "2026-12-28",
-    "symbol": "MRNA",
+    "day": "2026-12-29",
+    "symbol": "CHWY",
     "key": "d200>5&r5<2&rsi2<2|h5|s0",
-    "close": 234.82000732421875,
+    "close": 26.010000228881836,
     "sl": null,
     "hold": 5,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
@@ -15047,24 +15051,10 @@
     }
    },
    {
-    "day": "2026-12-28",
-    "symbol": "EL",
-    "key": "d200>5&r5<2&rsi2<2|h5|s0",
-    "close": 102.30000305175781,
-    "sl": null,
-    "hold": 5,
-    "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
-    "en": "Buy at the next open when distance to the 200-day average above +11% and RSI(2) below 19 and 5-day change below -2.4%; hold 5 days.",
-    "why": {
-     "en": "Pulling back on almost no volume: nobody is really selling, it just drifts.",
-     "vi": "Giá lùi mà gần như không có khối lượng: không ai thật sự bán, chỉ trôi nhẹ."
-    }
-   },
-   {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "symbol": "CCL",
     "key": "d200>5&r5<2&rsi2<2|h5|s0",
-    "close": 29.920000076293945,
+    "close": 29.850000381469727,
     "sl": null,
     "hold": 5,
     "vi": "Mua ở giá mở cửa hôm sau khi khoảng cách tới MA200 trên +11% và RSI(2) dưới 19 và giá 5 ngày dưới -2.4%; giữ 5 ngày.",
@@ -15077,11 +15067,11 @@
   ]
  },
  "score": {
-  "graded": 1185,
-  "wins": 542,
+  "graded": 1180,
+  "wins": 538,
   "winRate": 46,
   "avgPct": -0.05,
-  "waiting": 15
+  "waiting": 20
  },
  "rules": [
   {
@@ -15560,11 +15550,11 @@
  "slots": [
   {
    "key": "d200>5&r5<2&rsi2<2|h5|s0",
-   "graded": 269,
-   "wins": 162,
+   "graded": 270,
+   "wins": 163,
    "winRate": 60,
    "avgPct": 1.68,
-   "waiting": 4,
+   "waiting": 5,
    "status": "working"
   },
   {
@@ -15577,21 +15567,21 @@
    "status": "failing"
   },
   {
-   "key": "d200>5&rsi2<2|h1|s0",
-   "graded": 400,
-   "wins": 156,
-   "winRate": 39,
-   "avgPct": -0.6,
-   "waiting": 4,
+   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
+   "graded": 203,
+   "wins": 81,
+   "winRate": 40,
+   "avgPct": -0.76,
+   "waiting": 6,
    "status": "failing"
   },
   {
-   "key": "d200>5&rel5<3&rsi2<2|h1|s0",
-   "graded": 201,
-   "wins": 79,
-   "winRate": 39,
-   "avgPct": -0.8,
-   "waiting": 4,
+   "key": "d200>5&rsi2<2|h1|s0",
+   "graded": 392,
+   "wins": 149,
+   "winRate": 38,
+   "avgPct": -0.64,
+   "waiting": 6,
    "status": "failing"
   }
  ]
