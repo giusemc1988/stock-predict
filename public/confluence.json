@@ -1104,7 +1104,10 @@
     "rs": 94,
     "rsi2": 9.8,
     "spyDip": false,
-    "rsRank": 6
+    "rsRank": 6,
+    "retPct": 1.04,
+    "days": 2,
+    "vsSpy": 2.13
    },
    {
     "symbol": "ATRC",
@@ -1113,7 +1116,10 @@
     "rs": 92,
     "rsi2": 8.2,
     "spyDip": false,
-    "rsRank": 7
+    "rsRank": 7,
+    "retPct": 3.35,
+    "days": 2,
+    "vsSpy": 4.44
    },
    {
     "symbol": "CACI",
@@ -1122,7 +1128,10 @@
     "rs": 89,
     "rsi2": 9.6,
     "spyDip": false,
-    "rsRank": 8
+    "rsRank": 8,
+    "retPct": 2.77,
+    "days": 2,
+    "vsSpy": 3.86
    },
    {
     "symbol": "FRHC",
@@ -1162,21 +1171,21 @@
    }
   ],
   "graded": {
-   "n": 86,
-   "winRate": 60.47,
-   "profitFactor": 1.76,
-   "expectancy": 0.86,
+   "n": 89,
+   "winRate": 61.8,
+   "profitFactor": 1.83,
+   "expectancy": 0.91,
    "avgR": 0,
-   "avgDays": 3.94,
-   "avgVsSpy": -1.37
+   "avgDays": 3.88,
+   "avgVsSpy": -1.2
   }
  },
- "generated": "2026-12-31T01:57:29.102Z",
- "asOf": "2026-12-30",
+ "generated": "2027-01-01T02:08:39.020Z",
+ "asOf": "2026-12-31",
  "shadowOnly": true,
  "regime": false,
  "today": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "scored": 0,
   "counts": [
    0,
@@ -3311,6 +3320,22 @@
   },
   {
    "day": "2026-12-30",
+   "scored": 0,
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picks": []
+  },
+  {
+   "day": "2026-12-31",
    "scored": 0,
    "counts": [
     0,
@@ -8174,6 +8199,17 @@
     ],
     "retPct": -2.46,
     "forward": true
+   },
+   {
+    "id": "mybokheb0",
+    "symbol": "BMNR",
+    "day": "2026-12-31",
+    "n": 1,
+    "factors": [
+     "tight"
+    ],
+    "retPct": -2.11,
+    "forward": true
    }
   ],
   "forward": {
@@ -8186,10 +8222,10 @@
     "avgDays": 0
    },
    "lo": {
-    "n": 28,
-    "winRate": 3.57,
+    "n": 29,
+    "winRate": 3.45,
     "profitFactor": 0.09,
-    "expectancy": -2.51,
+    "expectancy": -2.5,
     "avgR": 0,
     "avgDays": 0
    }
