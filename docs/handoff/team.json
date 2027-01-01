@@ -11,9 +11,9 @@
       "note": "idle"
     },
     "ubuntu": {
-      "scoutAt": "2027-01-01T15:30:02.690Z",
-      "seen": "2027-01-01T21:30:02.220Z",
-      "note": "idle"
+      "scoutAt": "2027-01-01T21:35:02.945Z",
+      "seen": "2027-01-01T21:35:02.945Z",
+      "note": "scout done"
     }
   },
   "tasks": [
