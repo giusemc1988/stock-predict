@@ -1,0 +1,167 @@
+{
+ "source": "tradingview-screener",
+ "generatedAt": 1798854214228,
+ "matched": 20,
+ "rows": [
+  {
+   "symbol": "TGB",
+   "price": 7.19,
+   "marketCap": 2634652204,
+   "rvol": 8.9,
+   "changePct": 24.18,
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "OLN",
+   "price": 14.71,
+   "marketCap": 1677024288,
+   "rvol": 4.53,
+   "changePct": 5.98,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "FCX",
+   "price": 56.3,
+   "marketCap": 80786897685,
+   "rvol": 3.99,
+   "changePct": 12.53,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "HBM",
+   "price": 20.44,
+   "marketCap": 9080539225,
+   "rvol": 3.42,
+   "changePct": 13.05,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "JLHL",
+   "price": 19.79,
+   "marketCap": 483838454,
+   "rvol": 3.4,
+   "changePct": 3.5,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "IE",
+   "price": 6.16,
+   "marketCap": 983300315,
+   "rvol": 2.84,
+   "changePct": 16.67,
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "HUN",
+   "price": 8.09,
+   "marketCap": 1418454923,
+   "rvol": 2.34,
+   "changePct": 6.59,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "ERO",
+   "price": 20.19,
+   "marketCap": 2106693622,
+   "rvol": 1.96,
+   "changePct": 4.99,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "KMTS",
+   "price": 21.89,
+   "marketCap": 1317549931,
+   "rvol": 1.96,
+   "changePct": 1.86,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "VTS",
+   "price": 13.28,
+   "marketCap": 559509149,
+   "rvol": 1.88,
+   "changePct": 1.61,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RBRK",
+   "price": 167.97,
+   "marketCap": 35141497707,
+   "rvol": 1.87,
+   "changePct": 2.03,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "PUMP",
+   "price": 6.81,
+   "marketCap": 836692496,
+   "rvol": 1.75,
+   "changePct": 1.04,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CRK",
+   "price": 10.5,
+   "marketCap": 3082943298,
+   "rvol": 1.72,
+   "changePct": 3.55,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "YSWY",
+   "price": 23.39,
+   "marketCap": 1478125052,
+   "rvol": 1.71,
+   "changePct": 1.26,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CVX",
+   "price": 215.87,
+   "marketCap": 424275557857,
+   "rvol": 1.65,
+   "changePct": 1.29,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "SCCO",
+   "price": 145.92,
+   "marketCap": 124512561875,
+   "rvol": 1.64,
+   "changePct": 4.53,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "GBDC",
+   "price": 11.6,
+   "marketCap": 2994103895,
+   "rvol": 1.58,
+   "changePct": 1.22,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "WEN",
+   "price": 10.2,
+   "marketCap": 1950677591,
+   "rvol": 1.56,
+   "changePct": 3.03,
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "FSM",
+   "price": 7.95,
+   "marketCap": 2354892612,
+   "rvol": 1.56,
+   "changePct": 1.27,
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "XOM",
+   "price": 163.73,
+   "marketCap": 667891068106,
+   "rvol": 1.55,
+   "changePct": 1.19,
+   "exchange": "NYSE"
+  }
+ ]
+}
