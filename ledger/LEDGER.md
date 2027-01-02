@@ -1,6 +1,6 @@
 # Atlas ledger (auto, no AI)
 
-As of 2027-01-01T01:29:16.984Z. All: 500 trades, WR 35.2%, PF 0.68, net $-1295.15, costs $285.99. Last 50: WR 12%, PF 0.17, net $-843.59.
+As of 2027-01-02T01:24:16.051Z. All: 500 trades, WR 35.2%, PF 0.68, net $-1295.15, costs $285.99. Last 50: WR 12%, PF 0.17, net $-843.59.
 
 Buckets under 30 trades are noise. Sorted worst net first.
 
